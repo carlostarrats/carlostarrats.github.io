@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261204-pp6'
+CSS_V = '20261204-pp7'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -66,7 +66,7 @@ EXTRA_SECTIONS = {
     # 20 of the 22 (Haze and Shimmer left out) so the rows come out even.
     'surface': '''      <section class="pp-col" style="--gap:40px;--pb:96px;width:100%">
         <h2 class="pp-h2">App icons</h2>
-        <p class="pp-body" style="width:100%;max-width:680px;--w:680px">A fun extra: a set of app icons to choose from in Settings, from splatter paint to 8-bit hearts.</p>
+        <p class="pp-body" style="width:100%">A fun extra: a set of app icons to choose from in Settings, from splatter paint to 8-bit hearts.</p>
         <div class="pp-row pp-panel" style="--pt:40px;--pr:16px;--pb:40px;--pl:16px;justify-content:center;width:100%">
           <picture style="display:block;flex:0 1 984px;min-width:0;--w:984px">
             <source media="(max-width: 799px)" srcset="../images/surface/v3/surface-icons-mobile.webp" width="504" height="408">

@@ -19,9 +19,19 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
         Text "Web + iOS · Brand" (1B4-0) 200×21 "Web + iOS · Brand"
   Frame "Lead image" (1BJ-0) 1032×700
     Rectangle "Fashion website layout" (1BK-0) 896×560
-  Frame "Story" (1AW-0) 1032×540
-    Frame "The plot" (1AX-0) 1032×388
-      Frame "Frame" (1AY-0) 1032×388
+  Frame "Story" (1AW-0) 1032×958
+    Text "Story title" (1I3-0) 1032×30 "The story"
+    Frame "Premise / Reality" (1I4-0) 1032×174
+      Frame "Frame" (1I8-0) 504×174
+        Text "The premise" (1IA-0) 504×14 "The premise"
+        Text "Eloquii’s mission wa…" (1I9-0) 504×150 "Eloquii’s mission was “fashion is transformative,” and leade"...
+      Frame "Frame" (1I5-0) 504×174
+        Text "The reality" (1I7-0) 504×14 "The reality"
+        Text "Eloquii wasn’t desig…" (1I6-0) 504×120 "Eloquii wasn’t design-led. Design was told what to make inst"...
+    Frame "The plot" (1AX-0) 1032×490
+      Frame "Frame" (1IB-0) 504×20
+        Text "How it went" (1IC-0) 504×14 "How it went"
+      Frame "Frame" (1AY-0) 1032×456
         Text "Eloquii sold fashion…" (1B0-0) 1032×102 "Eloquii sold fashion in sizes 14 to 28, mostly online. As De"...
         Text "We started with cust…" (1AZ-0) 1032×102 "We started with customer interviews, observation and persona"...
         Text "The old site had so …" (1G6-0) 1032×136 "The old site had so few slots that brand had to fight for ev"...
@@ -36,13 +46,16 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
         Frame "Frame" (1FW-0) 259×592
           Rectangle "Clothing brand website" (1FX-0) 259×560
           Text "Launch day: one imag…" (1FY-0) 259×18 "Launch day: one image across"
-    Frame "Desktop pair" (1H6-0) 1032×1161
-      Text "Desktop worked the s…" (1H7-0) 680×52 "Desktop worked the same way: an everyday homepage with sever"...
-      Frame "Panel – desktop pairs" (1H8-0) 1032×361
-        Rectangle "Eloquii phone screens" (1H9-0) 952×281
-      Text "One image across cou…" (1HA-0) 680×52 "One image across could carry two, three or four shop links, "...
-      Frame "Panel – one image across" (1HB-0) 1032×576
-        Rectangle "Fashion website screenshots" (1HC-0) 896×496
+    Frame "Desktop pair" (1H6-0) 1032×906
+      Text "On desktop the banne…" (1H7-0) 680×52 "On desktop the banner took three quarters of the width most "...
+      Frame "Panel – desktop pairs" (1H8-0) 1032×402
+        Rectangle "Everyday desktop homepage" (1H9-0) 432×322
+        Rectangle "Takeover desktop homepage" (1IZ-0) 432×322
+      Text "A takeover image cou…" (1HA-0) 680×52 "A takeover image could carry up to four shop links, so one s"...
+      Frame "Panel – one image across" (1HB-0) 1032×280
+        Rectangle "Takeover with two shop links" (1HC-0) 280×200
+        Rectangle "Takeover with three shop links" (1J0-0) 280×200
+        Rectangle "Takeover with four shop links" (1J1-0) 280×200
     Text "The promo bar used t…" (1FZ-0) 680×78 "The promo bar used to be a graphic. We rebuilt it so the bus"...
     Frame "Panel – promo bar" (1G0-0) 1032×608
       Frame "Frame" (1G1-0) 896×512
@@ -104,12 +117,14 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
         Rectangle "Elquii clothing brand" (1GC-0) 212×265
         Rectangle "Clothing store sign-up form" (1CS-0) 212×265
         Rectangle "Online clothing store page" (1CT-0) 212×265
-  Frame "Part – iOS" (1CV-0) 1032×839
+  Frame "Part – iOS" (1CV-0) 1032×754
     Text "The iOS app" (1CW-0) 1032×30 "The iOS app"
-    Frame "Panel – iOS" (1CX-0) 1032×673
-      Frame "Frame" (1HE-0) 952×561
-        Rectangle "Smiling woman on phone" (1HF-0) 259×560
-        Rectangle "Mobile fashion app" (1HG-0) 259×561
+    Frame "Panel – iOS" (1CX-0) 1032×588
+      Frame "Frame" (1HE-0) 952×476
+        Rectangle "Smiling woman on phone" (1HF-0) 220×476
+        Rectangle "App home screen" (1J2-0) 220×476
+        Rectangle "Mobile fashion app" (1HG-0) 220×476
+        Rectangle "App product page" (1J3-0) 220×476
   Frame "Part – email" (1D3-0) 1032×838
     Text "Email" (1D4-0) 1032×30 "Email"
     Frame "Panel – email" (1D5-0) 1032×672
@@ -117,6 +132,16 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
         Rectangle "Eloquii promotional ad" (1D7-0) 252×560
         Rectangle "Young woman in coat" (1D8-0) 252×560
         Rectangle "Pink and black fashion" (1D9-0) 252×560
+  Frame "Part – stores" (1J4-0) 1032×812
+    Text "Stores and advertisi…" (1JA-0) 1032×30 "Stores and advertising"
+    Frame "Panel – stores" (1J5-0) 1032×646
+      Frame "Frame" (1J6-0) 952×201
+        Rectangle "Eloquii storefront" (1J9-0) 301×201
+        Rectangle "Eloquii store floor" (1J8-0) 301×201
+        Rectangle "In-store screen" (1J7-0) 301×201
+      Frame "Frame" (1JB-0) 952×309
+        Rectangle "Eloquii billboard" (1JE-0) 464×309
+        Rectangle "Eloquii metro station ad" (1JD-0) 464×309
   Frame "Part – catalogs" (1DB-0) 1032×2224
     Text "Catalogs" (1DC-0) 1032×30 "Catalogs"
     Frame "Panel – catalog spreads" (1EJ-0) 1032×684

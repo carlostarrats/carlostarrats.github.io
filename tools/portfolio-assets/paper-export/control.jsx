@@ -78,7 +78,7 @@
               The reality
             </div>
             <div id="KA-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Small models can do less than the plan needed. Over 234 commits, the plan got smaller.
+              Small models can do far less than I hoped. Many are quantized by hobbyists to fit on a phone, they’re rarely updated, and their knowledge often stops in 2023 or 2024.
             </div>
           </div>
         </div>
@@ -90,13 +90,13 @@
           </div>
           <div id="K2-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="K5-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I wanted to learn firsthand what small local models can and can’t do. Most AI apps needed an account and sent conversations to a server, and none were simple and free and fully on the phone.
+              I wanted to learn about on-device AI firsthand. Privacy is going to matter more as people worry about where their information goes, and a model on the phone keeps it there. Most AI apps needed an account and sent conversations to a server, and none were simple, free and fully on the phone.
             </div>
             <div id="K4-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              It started bigger: speech input, avatars that reacted to your voice, full PDF comprehension. Speech-to-text was unreliable at small model sizes, the avatars took processing the phone needed for inference, and PDFs became on-device summaries. Underneath is an Objective-C++ bridge to llama.cpp that streams tokens.
+              It started bigger: speech input, avatars that reacted to your voice, and reading whole PDFs. Speech-to-text was unreliable at small model sizes, and reactive avatars took processing the phone needed for the model, so the avatars became a cosmetic choice. Summarizing PDFs and uploads stayed hard; text from images comes through on-device OCR.
             </div>
             <div id="K3-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              What shipped is text only. Gemma 3 and Qwen3 handle conversation well; deep reasoning and long context break down fast. Conversations reset within 24 hours, and the source is public, so the privacy claim can be checked.
+              Underneath is a bridge to llama.cpp. In 2025 it was the most stable option I found for what I wanted and the models available then, though it limits which models can run. Gemma 3 and Qwen3 handle conversation well; deep reasoning and long context break down fast. Saved history and recall slowed the app, so conversations reset within 24 hours, which also helps privacy. The source is public, so the privacy claim can be checked.
             </div>
           </div>
         </div>
@@ -112,7 +112,7 @@
         <div id="S9-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="SA-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '48px', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
             <div id="SC-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7QK0MM4WRMMPF1Y04H5AXKSB96.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
-            <div id="SB-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/06N40DPPJDWJQKW0CRJDSAAQ77.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="SB-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/291GDWWDC8RW573N536VES13VJ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
             <div id="SO-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5A7603E5NN7J1Z48E83ZF7VS5B.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
           </div>
         </div>

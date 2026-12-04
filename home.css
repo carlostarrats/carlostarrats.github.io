@@ -214,6 +214,16 @@ body.home {
   flex: 0 0 440px;
 }
 
+/* Personal projects: the same yellow as the hero marker, so they're easy to tell apart */
+.home .work__personal {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 3px 6px 2px;
+  border-radius: 3px;
+  background-color: #F2FF66;
+  color: #151515;
+}
+
 .home .work__side-copy .work__tag { padding-top: 0; }
 .home .work--side .work__media { flex: 1 1 auto; min-width: 0; }
 

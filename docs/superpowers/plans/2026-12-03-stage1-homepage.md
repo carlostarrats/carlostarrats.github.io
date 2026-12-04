@@ -25,8 +25,8 @@
 - No shadows, no device frames, no tinted or gradient card backgrounds.
 - Gray-backed screenshot tiles are square-cornered. Phone screens and web screenshots share one small radius.
 - The headline is copied verbatim from `index.html:168`.
-- The paragraph under it is exactly: "I work across product, brand, and code. Since 2021, most of my work is classified or confidential. What's here is what I can share, not the limit of what I can do." The second sentence has a marker highlight.
-- The pinned card's text is exactly: "A note for portfolio reviews. I'm very limited in what I can show. My recent work is classified or confidential, so reviews focus on personal projects and earlier work."
+- The paragraph under it is exactly: "I work across product, brand, and code. Since 2021, most of my work spans secure and confidential systems. What's here is what I can share, not the limit of what I can do." The second sentence has a marker highlight.
+- The pinned card's text is exactly: "A note for portfolio reviews. I'm very limited in what I can show. My recent work spans secure and confidential systems, so reviews focus on personal projects and earlier work."
 - Featured order:
   1. Eloquii
   2. DDS

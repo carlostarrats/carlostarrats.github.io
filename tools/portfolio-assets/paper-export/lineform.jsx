@@ -76,7 +76,7 @@
               The reality
             </div>
             <div id="IF-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              A little over a week to the first release, built alone. It has kept growing since.
+              Months of steady work since May 2026, and still going: the Mac app first, then the iPhone app in fall 2026, refined release after release.
             </div>
           </div>
         </div>
@@ -88,13 +88,13 @@
           </div>
           <div id="I7-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="IA-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I wasn’t happy with TextEdit and wanted a Markdown editor that felt fast and easy to use. Lineform opens ordinary .md and .txt files and leaves them in Finder, iCloud Drive or Git. There is no account, no upload and no analytics.
+              I wasn’t happy with TextEdit and wanted a Markdown app that felt fast and easy to use, so I built one for myself: a reader first, then an editor. Lineform opens ordinary .md and .txt files and leaves them in Finder, iCloud Drive or Git. There is no account, no upload and no analytics.
             </div>
             <div id="I9-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              While building it I came across a Reddit thread from dyslexic readers about fonts and editor friction. That led to the reading controls: Atkinson Hyperlegible and OpenDyslexic, a reading ruler, line focus, spacing, and themes modeled on Apple Books.
+              Because it’s a reader first, the reading view borrows from Apple Books, its themes and its calm page. Patterns people already know from Apple’s own apps make a new one feel familiar and easy to trust. A Reddit thread from dyslexic readers about fonts and editor friction also shaped the reading controls: Atkinson Hyperlegible and OpenDyslexic, a reading ruler, line focus and spacing.
             </div>
             <div id="I8-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Then the focus shifted to the Markdown AI agents write: plans, specs, CLAUDE.md files that people skim as raw text in a terminal. The controls made for dyslexic readers turned out to be what that text needed too.
+              Then came the iPhone app, and I’ve kept refining both since. There’s a small AI feature now, but the focus has always been reading and writing.
             </div>
           </div>
         </div>
@@ -103,7 +103,7 @@
         <div id="SL-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
           <div id="SM-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
             <div id="SN-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              On iPhone, with your own AI
+              On iPhone, with AI if you want it
             </div>
           </div>
         </div>

@@ -32,14 +32,14 @@ Frame "Project – Control – Desktop" (J8-0) 1440×3965
         Text "An AI app that runs …" (KD-0) 504×90 "An AI app that runs open-source models on the phone itself. "...
       Frame "Frame" (K9-0) 504×114
         Text "The reality" (KB-0) 504×14 "The reality"
-        Text "Small models can do …" (KA-0) 504×60 "Small models can do less than the plan needed. Over 234 comm"...
+        Text "Small models can do …" (KA-0) 504×60 "Small models can do far less than I hoped. Many are quantize"...
     Frame "The plot" (K1-0) 1032×388
       Frame "Frame" (K6-0) 504×20
         Text "How it went" (K7-0) 504×14 "How it went"
       Frame "Frame" (K2-0) 1032×354
-        Text "I wanted to learn fi…" (K5-0) 1032×68 "I wanted to learn firsthand what small local models can and "...
+        Text "I wanted to learn fi…" (K5-0) 1032×68 "I wanted to learn about on-device AI firsthand. Privacy is g"...
         Text "It started bigger: s…" (K4-0) 1032×136 "It started bigger: speech input, avatars that reacted to you"...
-        Text "What shipped is text…" (K3-0) 1032×102 "What shipped is text only. Gemma 3 and Qwen3 handle conversa"...
+        Text "What shipped is text…" (K3-0) 1032×102 "Underneath is a bridge to llama.cpp. In 2025 it was the most"...
   Frame "Part 2" (S8-0) 1032×903
     Frame "Part header" (SD-0) 1032×30
       Frame "Frame" (SE-0) 504×30
@@ -47,7 +47,7 @@ Frame "Project – Control – Desktop" (J8-0) 1440×3965
     Frame "Panel – orders" (S9-0) 1032×693
       Frame "Panel – editor" (SA-0) 1032×693
         Rectangle "Models" (SC-0) 260×565
-        Rectangle "Installing" (SB-0) 260×565
+        Rectangle "Mycroft unit in purple" (SB-0) 260×565
         Rectangle "Installing" (SO-0) 260×565
   Frame "Part 2" (JE-0) 1032×903
     Frame "Part header" (JK-0) 1032×30

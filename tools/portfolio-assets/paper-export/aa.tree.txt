@@ -6,7 +6,7 @@ Frame "Project – American Apparel – Desktop" (TJ-0) 1440×8058
       Text "About" (V7-0) 40×15 "About"
       Text "Contact" (V6-0) 52×15 "Contact"
   Frame "Header" (UP-0) 1032×313
-    Text "American Apparel — P…" (V3-0) 1032×54 "American Apparel — Print for stores worldwide"
+    Text "American Apparel — P…" (V3-0) 1032×54 "American Apparel — In-house design for stores worldwide"
     Frame "Meta" (UQ-0) 1032×43
       Frame "Frame" (V0-0) 200×43
         Text "Role" (V2-0) 200×14 "Role"

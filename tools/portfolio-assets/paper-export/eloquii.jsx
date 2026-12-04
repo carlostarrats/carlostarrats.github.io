@@ -51,16 +51,42 @@
         <div id="1BK-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/2VBRJG1BZ236AB75MX303NNMEC.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '896px' }} />
       </div>
       <div id="1AW-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '56px', paddingBottom: '96px', paddingTop: '56px', width: '100%' }}>
+        <div id="1I3-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+          The story
+        </div>
+        <div id="1I4-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
+          <div id="1I8-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="1IA-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              The premise
+            </div>
+            <div id="1I9-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              Eloquii’s mission was “fashion is transformative,” and leadership wanted a site and brand that lived up to it. The CMO, a former colleague, asked me in to meet the team. It turned out to be an interview.
+            </div>
+          </div>
+          <div id="1I5-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="1I7-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              The reality
+            </div>
+            <div id="1I6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              Eloquii wasn’t design-led. Design was told what to make instead of treated as a partner, the site and its infrastructure were in rough shape, and for a while there was no CTO.
+            </div>
+          </div>
+        </div>
         <div id="1AX-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+            <div id="1IB-0" style={{ boxSizing: 'border-box', flexShrink: '0', paddingTop: '6px', width: '504px' }}>
+              <div id="1IC-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+                How it went
+              </div>
+            </div>
           <div id="1AY-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="1B0-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
+              Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I was in practice the head of design, covering product and brand. I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
             </div>
             <div id="1AZ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
               We started with customer interviews, observation and personas. Many of our customers didn’t think fashion was for them, because most clothes aren’t made for plus-size women. So the type and language had to read as fashion without scaring off someone new.
             </div>
             <div id="1G6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. Brand got space, and marketing could launch campaigns without engineering. Walmart later acquired the company.
+              The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team could run promotions and on-site placements without engineering. Walmart later acquired the company.
             </div>
           </div>
         </div>
@@ -70,36 +96,39 @@
           A homepage for everyday and for big days
         </div>
         <div id="1FQ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
-          Most days the homepage stacked several stories, and each slot could hold one wide image or up to three cards. On takeover and sale days a single image ran across instead, so the people who came back every day for the fashion could tell something important was happening.
+          Most days the top of the homepage was a banner with a smaller image beside it. On takeover days one image took the whole top. On mobile, where much of our traffic was, takeover days got their own tall image.
         </div>
         <div id="1FR-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '32px', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
           <div id="1FS-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '40px', justifyContent: 'center', width: '100%' }}>
             <div id="1FT-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', width: '259px' }}>
               <div id="1FU-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3MY6K8QE5NSAQPS2AYCFRCV8Q7.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '259px' }} />
               <div id="1FV-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '14px', letterSpacing: '-0.01em', lineHeight: '18px' }}>
-                Everyday
+                Everyday: a short, wide banner
               </div>
             </div>
             <div id="1FW-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', width: '259px' }}>
               <div id="1FX-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5Y5X25T6JBE1WJDXVCCQH76E71.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '259px' }} />
               <div id="1FY-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '14px', letterSpacing: '-0.01em', lineHeight: '18px' }}>
-                Launch day: one image across
+                Takeover day: a tall image for mobile
               </div>
             </div>
           </div>
         </div>
         <div id="1H6-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', width: '100%' }}>
           <div id="1H7-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
-            Desktop worked the same way. On an everyday homepage the hero is one banner, with a separate smaller image beside it. On a big day one image runs across the whole hero.
+            On desktop the banner took three quarters of the width most days, and all of it on takeover days.
           </div>
-          <div id="1H8-0" style={{ backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', padding: '40px', width: '100%' }}>
-            <div id="1H9-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1FMR4Y1YV2CMPCEFP1F19XNZA4.jpg)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', boxSizing: 'border-box', flexShrink: '0', height: '281px', width: '952px' }} />
+          <div id="1H8-0" style={{ backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', padding: '40px', width: '100%' }}>
+            <div id="1H9-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1NWVHJ9892ZWGCTQMVKJWQMDZR.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '322px', width: '432px' }} />
+            <div id="1IZ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/2XTKNQN6B0MXB5AV23JB8QGFYE.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '322px', width: '432px' }} />
           </div>
           <div id="1HA-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
-            One image across could carry two, three or four shop links, so a single shoot could point to up to four categories. On mobile the links stack as buttons.
+            A takeover image could carry up to four shop links, so one shoot could point to several categories.
           </div>
-          <div id="1HB-0" style={{ backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', padding: '40px', width: '100%' }}>
-            <div id="1HC-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/4N5AZZ90DPBC87VCK7BJ4HW8XR.jpg)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', boxSizing: 'border-box', flexShrink: '0', height: '496px', width: '896px' }} />
+          <div id="1HB-0" style={{ backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', padding: '40px', width: '100%' }}>
+            <div id="1HC-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7NPTZQ1MFJQCE4TKJQ90MWM4VM.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '200px', width: '280px' }} />
+            <div id="1J0-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1T24P56XHD70QS4JE4SCQ8AC27.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '200px', width: '280px' }} />
+            <div id="1J1-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3FT12NCWZM37X6FA5XDT5PRWBJ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '200px', width: '280px' }} />
           </div>
         </div>
         <div id="1FZ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
@@ -221,9 +250,11 @@
           The iOS app
         </div>
         <div id="1CX-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '20px', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
-          <div id="1HE-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '40px', justifyContent: 'center', width: '100%' }}>
-            <div id="1HF-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/06FXP1VTKK40RVWXX4TM12QP59.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '259px' }} />
-            <div id="1HG-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/58EXXF3X23YTPM13TJ57PBQ3H5.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '561px', width: '259px' }} />
+          <div id="1HE-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '24px', justifyContent: 'center', width: '100%' }}>
+            <div id="1HF-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/06FXP1VTKK40RVWXX4TM12QP59.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
+            <div id="1J2-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7TPMWFPXN1PJVS5K8GEDQ7JV1F.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
+            <div id="1HG-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/58EXXF3X23YTPM13TJ57PBQ3H5.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
+            <div id="1J3-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/46SDRBT8QQFK4YXWWRGM59YS2H.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
           </div>
         </div>
       </div>
@@ -236,6 +267,22 @@
             <div id="1D7-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/203FH8AH4FCTCQHMYTBQY6FZPH.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '252px' }} />
             <div id="1D8-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/0NH8SQ1YCEWZJCT0QBH08YDFXW.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '252px' }} />
             <div id="1D9-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1541HKDRCCNZ12VA2BQT4H85SA.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '560px', width: '252px' }} />
+          </div>
+        </div>
+      </div>
+      <div id="1J4-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '96px', width: '100%' }}>
+        <div id="1JA-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+          Stores and advertising
+        </div>
+        <div id="1J5-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '24px', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
+          <div id="1J6-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '24px', justifyContent: 'center', width: '100%' }}>
+            <div id="1J9-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/784NDAE7399SNZ0382XX2D3XKK.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '201px', width: '301px' }} />
+            <div id="1J8-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/71C1NSNXCMNYQFJP43EAPRR1W6.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '201px', width: '301px' }} />
+            <div id="1J7-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1QT12WD2R436D5YY6DSTSRS8D2.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '201px', width: '301px' }} />
+          </div>
+          <div id="1JB-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '24px', justifyContent: 'center', width: '100%' }}>
+            <div id="1JE-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7RACNFVX7ZEVMP06XJ8MY4F7NH.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '309px', width: '464px' }} />
+            <div id="1JD-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5PQ788QMHN5JBQW89REEDBTX2Z.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '309px', width: '464px' }} />
           </div>
         </div>
       </div>
@@ -280,10 +327,10 @@
           </div>
         </div>
         <div id="1EG-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-          Eloquii wasn’t a design-led company when I joined, so a lot of the job was winning people over. I presented the work to senior leadership and partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
+          When a new CTO arrived, he found the same problems I had, and at first thought design was one of them. Once he saw where they came from, we became close partners. We set up processes together, he rebuilt engineering with a team in Pakistan, and I worked with that team directly on calls. He and I workshopped ideas, then I presented them to the wider company and folded in their feedback, so the teams owned the work too. I partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
         </div>
         <div id="1EH-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-          I hired, managed and mentored a team of up to four designers and ran critique. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
+          I coached the designers I inherited, replaced two along the way and ran critique. At its largest the team was two designers and a freelancer. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
         </div>
       </div>
       <div id="16J-0" style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between', width: '100%' }}>

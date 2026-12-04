@@ -27,21 +27,21 @@ Frame "Project – RankBee – Desktop" (L5-0) 1440×5990
     Frame "Premise / Reality" (M1-0) 1032×114
       Frame "Frame" (M5-0) 504×114
         Text "The premise" (M7-0) 504×14 "The premise"
-        Text "When someone asks Ch…" (M6-0) 504×90 "When someone asks ChatGPT for a recommendation, the answer a"...
+        Text "When someone asks Ch…" (M6-0) 504×90 "AI assistants are a new way to search. Rankings still matter"...
       Frame "Frame" (M2-0) 504×114
         Text "The reality" (M4-0) 504×14 "The reality"
-        Text "There was never data…" (M3-0) 504×60 "There was never data to go on. We tried things quickly and k"...
+        Text "As a part-time advis…" (M3-0) 504×120 "As a part-time advisor, I didn’t see user data myself. The f"...
     Frame "The plot" (LU-0) 1032×354
       Frame "Frame" (LZ-0) 504×20
         Text "How it went" (M0-0) 504×14 "How it went"
       Frame "Frame" (LV-0) 1032×320
-        Text "I started with RankB…" (LY-0) 1032×102 "I started with RankBee in 2024, when it was an angel-backed "...
-        Text "It’s a founding desi…" (LX-0) 1032×68 "It’s a founding designer role. We talk things out, I try som"...
-        Text "The hard part was sh…" (LW-0) 1032×102 "The hard part was showing data most marketers had never seen"...
+        Text "I started with RankB…" (LY-0) 1032×102 "I started with RankBee in 2024, when it was a small, angel-b"...
+        Text "It’s a founding desi…" (LX-0) 1032×68 "Early on we worked in Figma: I’d try ideas, show them, and w"...
+        Text "The hard part was sh…" (LW-0) 1032×102 "The hard part was making dense information make sense: promp"...
   Frame "Part 1" (LL-0) 1032×613
     Frame "Part header" (LQ-0) 1032×30
       Frame "Frame" (LR-0) 504×30
-        Text "Coverage and competi…" (LS-0) 504×30 "Coverage and competitors"
+        Text "Coverage and competi…" (LS-0) 504×30 "Attributes and competitors"
     Frame "Panel – two shops" (LM-0) 1032×403
       Frame "Frame" (LN-0) 1032×403
         Rectangle "Attributes" (LP-0) 466×291
@@ -49,7 +49,7 @@ Frame "Project – RankBee – Desktop" (L5-0) 1440×5990
   Frame "Part 2" (LB-0) 1032×1626
     Frame "Part header" (LI-0) 1032×30
       Frame "Frame" (LJ-0) 504×30
-        Text "What to do about it" (LK-0) 504×30 "What to do about it"
+        Text "What to do about it" (LK-0) 504×30 "Recommendations, and asking RankBee AI"
     Frame "Panel – orders" (LF-0) 1032×688
       Frame "Frame" (LG-0) 1032×688
         Rectangle "Recommendations" (LH-0) 896×560
@@ -59,7 +59,7 @@ Frame "Project – RankBee – Desktop" (L5-0) 1440×5990
   Frame "Part 2" (T9-0) 1032×1626
     Frame "Part header" (TG-0) 1032×30
       Frame "Frame" (TH-0) 504×30
-        Text "One bill, a limit fo…" (TI-0) 504×30 "One bill, a limit for each client"
+        Text "One bill, a limit fo…" (TI-0) 504×30 "Credits and spend for each client"
     Frame "Panel – orders" (TD-0) 1032×688
       Frame "Frame" (TE-0) 1032×688
         Rectangle "Recommendations" (TF-0) 896×560

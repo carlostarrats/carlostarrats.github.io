@@ -1,6 +1,6 @@
 # Carlos Tarrats
 
-> Product designer making complex systems feel clear, useful, and human. Based in Los Angeles. Works across product, brand, and code, and builds prototypes and shipped apps with AI-assisted development. Since 2021 most of his professional work is classified or confidential, so this site shows what he can share, not the limit of what he can do.
+> Product designer making complex systems feel clear, useful, and human. Based in Los Angeles. Works across product, brand, and code, and builds prototypes and shipped apps with AI-assisted development. Since 2021 most of his professional work spans secure and confidential systems he can’t show, so this site shows what he can share, not the limit of what he can do.
 
 Site: https://tarrats.xyz
 Full text of every project page: https://tarrats.xyz/llms-full.txt
@@ -8,7 +8,7 @@ Notes for AI agents: https://tarrats.xyz/agents.md
 
 ## About
 
-- Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work is classified.
+- Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work spans secure systems he can’t share.
 - Earlier: UI/UX lead at Sourceability (2021–2022), Design Director at ELOQUII (2016–2019), designer at Droga5 (2016), Senior Visual Designer at Amazon (2011–2015), graphic designer at American Apparel (2007–2011).
 - Ongoing: design advisor to LoCA (since 2020) and RankBee (since 2024).
 - Focus: 0 → 1 products, product strategy, complex workflows, design systems, visual direction, AI-assisted prototyping.
@@ -27,20 +27,20 @@ URL: https://tarrats.xyz/projects/adaptiveshop.html
 
 ### The story
 
-**The premise:** A shop anyone could open in an afternoon, that looks good before they touch a setting.
+**The premise:** A shop anyone can start without plugins or add-ons, with what a small seller needs already built in, for far less than the big platforms.
 
-**The reality:** Four months, one person, and every part of a real store: payments, returns, security, legal.
+**The reality:** About six months, on and off, one person, and an MVP I’m still refining.
 
 **How it went**
 
-Most store builders hand a first-time seller a pile of decisions before they’ve sold anything. I wanted to make the opposite: a shop that looks finished the moment you sign up.
+Most store builders hand a first-time seller a pile of decisions, then an app store to fill the gaps. I wanted the opposite: a simple shop with the essentials built in, at a price well below the big platforms.
 
-I built it alone over four months with Claude Code. I started with the parts nobody sees: sign-in, Stripe onboarding, checkout. The storefront came next, quiet and minimal, in the spirit of Everlane. Then everything a store needs before anyone trusts it with money: returns, refunds, MFA, twelve legal pages, and 264 end-to-end tests.
+I built it myself with Claude Code. I started with the storefronts, the part shoppers see, because knowing the output first told me what everything behind it had to connect to. Then I worked backwards to what a seller needs: sign-in, products and inventory tracking, promo codes and automatic discounts, email capture, in-person sales, and print-on-demand integration. Payments and refunds run on Stripe, which I chose for its security.
 
-It’s live at adaptiveshop.ai. It costs under $30 a month to run, so it pays for itself from its second or third customer.
+It’s live at adaptiveshop.ai, with plans from $7.99 a month.
 
 
-### A shop that looks good on day one
+### Simple to start, no plugins needed
 
 - Image: Woman with skincare products
 - Image: Elan Studio website
@@ -63,23 +63,23 @@ URL: https://tarrats.xyz/projects/dds.html
 
 - Role: Product design lead
 - When: Nearly 4 years, to Oct 2025
-- Type: Government · Classified
+- Type: Government
 - Live: Archived site (https://defensedigitalservice-org.github.io/dds-mil/)
 - Image: United States Capitol
 
 ### The story
 
-**The premise:** Bring private-sector product design into the Department of Defense.
+**The premise:** DDS’s mandate: bring private-sector product design and engineering into the Department of Defense.
 
-**The reality:** Most of the work is classified, and DDS shut down in October 2025.
+**The reality:** Building software in an organization built around hardware: limited tools, policy that had to change before people could get the software they needed, and careers tied to programs, so pointing out what could be better often met pushback.
 
 **How it went**
 
-DDS brought engineers, designers and product people from the private sector into the Department of Defense. I spent nearly four years there as a lead designer, in product trios with a product manager and an engineer, on AI, cyber, operational tooling and digital infrastructure.
+The Defense Digital Service (DDS), part of the DoD’s Chief Digital and Artificial Intelligence Office (CDAO), brought engineers, designers and product people from the private sector into the Department of Defense. I spent nearly four years there as a lead designer on AI, cyber, operational tooling and digital infrastructure. Every project had its own team, usually a product manager, a designer and an engineer, sometimes more or fewer.
 
-Discovery meant going where the work happened. I traveled overseas to military bases to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
+Discovery meant going where the work happened. I traveled to military bases in the US and overseas to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
 
-I also led the design guild, the link between our designers and the DDS director. DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
+I also led the design guild, the link between our designers and the DDS director. The work spanned several security environments, and DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
 
 
 ### How we worked
@@ -91,7 +91,16 @@ I also led the design guild, the link between our designers and the DDS director
 ### The public work
 
 - Image: Cybersecurity summary
-- Image: Drone technology presentation
+- Image: Counter-UAS
+- Image: Desert Architect
+- Image: Combee
+- Image: Code.mil
+- Image: Bastion
+- Image: Move.mil
+- Image: 82nd Airborne AmmoOps
+- Image: Magic Manifest
+- Image: Hack the Pentagon
+- Image: DDS at DEF CON
 
 ### AI readiness
 
@@ -115,19 +124,20 @@ URL: https://tarrats.xyz/projects/surface-camera.html
 
 **The premise:** A camera that shows the film look in the viewfinder, before you take the photo.
 
-**The reality:** Built alone in about a month: nearly 500 commits in July 2026.
+**The reality:** Since July 2026, a steady run of releases, and I’m still refining it: in December 2026 I redid the camera’s controls.
 
 **How it went**
 
-Surface is a camera, not a filter. You pick a film profile, one of four color and four black-and-white, and shoot through it.
+I wanted the film look to be the photograph, not a filter laid over one. So you choose the film before the shutter, it’s locked to the photo, and edits afterwards adjust the picture rather than restyle it.
 
-The surface of the photo is the point: blur you place and set by hand, and light leaks you can randomize until one lands. Exposure, focus peaking, flash, a timer and slow shutter stay close at hand.
+The first looks were close but invented. I rebuilt them from the film makers’ own published response curves for each stock, then tuned them by eye until they held up on real photos.
 
-Everything is processed on the iPhone and saved to Apple Photos, with no accounts, ads or tracking. It’s on the App Store in eight languages.
+The surface of the photo is the point: blur you place and set by hand, and light leaks you can randomize until one lands. Since launch I’ve kept going, with a faster start and a set of alternate app icons. There are no accounts, ads or tracking, and it’s on the App Store in eight languages.
 
 
 ### In the camera
 
+- Image: Surface Camera screen: In the camera
 - Image: Surface Camera screen: In the camera
 - Image: Surface Camera screen: In the camera
 - Image: Surface Camera screen: In the camera
@@ -161,25 +171,25 @@ URL: https://tarrats.xyz/projects/lineform.html
 
 **The premise:** A Mac and iPhone app for reading and editing Markdown that feels fast and calm, and leaves files where they are.
 
-**The reality:** A little over a week to the first release, built alone. It has kept growing since.
+**The reality:** Months of steady work since May 2026, and still going: the Mac app first, then the iPhone app in fall 2026, refined release after release.
 
 **How it went**
 
-I wasn’t happy with TextEdit and wanted a Markdown editor that felt fast and easy to use. Lineform opens ordinary .md and .txt files and leaves them in Finder, iCloud Drive or Git. There is no account, no upload and no analytics.
+I wasn’t happy with TextEdit and wanted a Markdown app that felt fast and easy to use, so I built one for myself: a reader first, then an editor. Lineform opens ordinary .md and .txt files and leaves them in Finder, iCloud Drive or Git. There is no account, no upload and no analytics.
 
-While building it I came across a Reddit thread from dyslexic readers about fonts and editor friction. That led to the reading controls: Atkinson Hyperlegible and OpenDyslexic, a reading ruler, line focus, spacing, and themes modeled on Apple Books.
+Because it’s a reader first, the reading view borrows from Apple Books, its themes and its calm page. Patterns people already know from Apple’s own apps make a new one feel familiar and easy to trust. A Reddit thread from dyslexic readers about fonts and editor friction also shaped the reading controls: Atkinson Hyperlegible and OpenDyslexic, a reading ruler, line focus and spacing.
 
-Then the focus shifted to the Markdown AI agents write: plans, specs, CLAUDE.md files that people skim as raw text in a terminal. The controls made for dyslexic readers turned out to be what that text needed too.
+Then came the iPhone app, and I’ve kept refining both since. There’s a small AI feature now, but the focus has always been reading and writing.
 
 
-### On iPhone, with your own AI
+### On iPhone, with AI if you want it
 
-- Image: Lineform screen: On iPhone, with your own AI
-- Image: Lineform screen: On iPhone, with your own AI
-- Image: Lineform screen: On iPhone, with your own AI
-- Image: Lineform screen: On iPhone, with your own AI
-- Image: Lineform screen: On iPhone, with your own AI
-- Image: Lineform screen: On iPhone, with your own AI
+- Image: Lineform screen: On iPhone, with AI if you want it
+- Image: Lineform screen: On iPhone, with AI if you want it
+- Image: Lineform screen: On iPhone, with AI if you want it
+- Image: Lineform screen: On iPhone, with AI if you want it
+- Image: Lineform screen: On iPhone, with AI if you want it
+- Image: Lineform screen: On iPhone, with AI if you want it
 
 ### Reading, basics and export
 
@@ -209,21 +219,21 @@ URL: https://tarrats.xyz/projects/control.html
 
 **The premise:** An AI app that runs open-source models on the phone itself. No account, no server, nothing sent anywhere.
 
-**The reality:** Small models can do less than the plan needed. Over 234 commits, the plan got smaller.
+**The reality:** Small models can do far less than I hoped. Many are quantized by hobbyists to fit on a phone, they’re rarely updated, and their knowledge often stops in 2023 or 2024.
 
 **How it went**
 
-I wanted to learn firsthand what small local models can and can’t do. Most AI apps needed an account and sent conversations to a server, and none were simple and free and fully on the phone.
+I wanted to learn about on-device AI firsthand. Privacy is going to matter more as people worry about where their information goes, and a model on the phone keeps it there. Most AI apps needed an account and sent conversations to a server, and none were simple, free and fully on the phone.
 
-It started bigger: speech input, avatars that reacted to your voice, full PDF comprehension. Speech-to-text was unreliable at small model sizes, the avatars took processing the phone needed for inference, and PDFs became on-device summaries. Underneath is an Objective-C++ bridge to llama.cpp that streams tokens.
+It started bigger: speech input, avatars that reacted to your voice, and reading whole PDFs. Speech-to-text was unreliable at small model sizes, and reactive avatars took processing the phone needed for the model, so the avatars became a cosmetic choice. Summarizing PDFs and uploads stayed hard; text from images comes through on-device OCR.
 
-What shipped is text only. Gemma 3 and Qwen3 handle conversation well; deep reasoning and long context break down fast. Conversations reset within 24 hours, and the source is public, so the privacy claim can be checked.
+Underneath is a bridge to llama.cpp. In 2025 it was the most stable option I found for what I wanted and the models available then, though it limits which models can run. Gemma 3 and Qwen3 handle conversation well; deep reasoning and long context break down fast. Saved history and recall slowed the app, so conversations reset within 24 hours, which also helps privacy. The source is public, so the privacy claim can be checked.
 
 
 ### Control units and colors
 
 - Image: Models
-- Image: Installing
+- Image: Mycroft unit in purple
 - Image: Installing
 
 ### Models, downloaded once
@@ -244,30 +254,30 @@ URL: https://tarrats.xyz/projects/rankbee.html
 
 ### The story
 
-**The premise:** When someone asks ChatGPT for a recommendation, the answer a brand gets matters the way search ranking once did.
+**The premise:** AI assistants are a new way to search. Rankings still matter, since the models draw on the same sources, but showing up in an AI answer needs its own approach.
 
-**The reality:** There was never data to go on. We tried things quickly and kept what held up.
+**The reality:** As a part-time advisor, I didn’t see user data myself. The founder talked to customers and brought their insights back to me, so we tried things quickly and kept what held up.
 
 **How it went**
 
-I started with RankBee in 2024, when it was an angel-backed team of five in London. It didn’t raise enough to keep everyone or get into the accelerators it wanted, so now it’s the founder and me. It’s profitable, and it works well enough for him to keep pushing.
+I started with RankBee in 2024, when it was a small, angel-backed team in London. I advise on design part-time, alongside the founder.
 
-It’s a design advisor role. We talk things out, I try something, and I hand it to him. Now that AI does more of the building, it’s mostly talking ideas through every so often.
+Early on we worked in Figma: I’d try ideas, show them, and we’d talk them through, before they went in front of users. Now that AI does more of the building, it’s mostly talking ideas through every so often.
 
-The hard part was showing data most marketers had never seen: how a brand comes across in several AI models, how it does prompt by prompt, and how it compares with competitors, when “ranking” is no longer a fixed spot on a results page. These screens are the latest iteration.
+The hard part was making dense information make sense: prompts, keywords and attributes, how a brand comes across in several AI models, and how it compares with competitors. Then giving people the tools to write content that means something for their own goals. These screens are the latest iteration.
 
 
-### Coverage and competitors
+### Attributes and competitors
 
 - Image: Attributes
 - Image: Competitors
 
-### What to do about it
+### Recommendations, and asking RankBee AI
 
 - Image: Recommendations
 - Image: RankBee AI
 
-### One bill, a limit for each client
+### Credits and spend for each client
 
 - Image: Recommendations
 - Image: RankBee AI
@@ -281,25 +291,37 @@ URL: https://tarrats.xyz/projects/eloquii.html
 - When: 2016–2019
 - Type: Web + iOS · Brand
 - Image: Fashion website layout
-Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
+
+### The story
+
+**The premise:** Eloquii’s mission was “fashion is transformative,” and leadership wanted a site and brand that lived up to it. The CMO, a former colleague, asked me in to meet the team. It turned out to be an interview.
+
+**The reality:** Eloquii wasn’t design-led. Design was told what to make instead of treated as a partner, the site and its infrastructure were in rough shape, and for a while there was no CTO.
+
+**How it went**
+
+Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I was in practice the head of design, covering product and brand. I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
 
 We started with customer interviews, observation and personas. Many of our customers didn’t think fashion was for them, because most clothes aren’t made for plus-size women. So the type and language had to read as fashion without scaring off someone new.
 
-The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. Brand got space, and marketing could launch campaigns without engineering. Walmart later acquired the company.
+The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team could run promotions and on-site placements without engineering. Walmart later acquired the company.
 
 
 ### A homepage for everyday and for big days
 
-Most days the homepage stacked several stories, and each slot could hold one wide image or up to three cards. On takeover and sale days a single image ran across instead, so the people who came back every day for the fashion could tell something important was happening.
+Most days the top of the homepage was a banner with a smaller image beside it. On takeover days one image took the whole top. On mobile, where much of our traffic was, takeover days got their own tall image.
 
-- Image: Everyday
-- Image: Launch day: one image across
-Desktop worked the same way. On an everyday homepage the hero is one banner, with a separate smaller image beside it. On a big day one image runs across the whole hero.
+- Image: Everyday: a short, wide banner
+- Image: Takeover day: a tall image for mobile
+On desktop the banner took three quarters of the width most days, and all of it on takeover days.
 
-- Image: Eloquii phone screens
-One image across could carry two, three or four shop links, so a single shoot could point to up to four categories. On mobile the links stack as buttons.
+- Image: Everyday desktop homepage
+- Image: Takeover desktop homepage
+A takeover image could carry up to four shop links, so one shoot could point to several categories.
 
-- Image: Fashion website screenshots
+- Image: Takeover with two shop links
+- Image: Takeover with three shop links
+- Image: Takeover with four shop links
 The promo bar used to be a graphic. We rebuilt it so the business team could run one, two or three messages and change offers themselves. On mobile it shows one rotating message.
 
 - Image: Online clothing catalog
@@ -340,13 +362,23 @@ Category pages were built from modules, so editorial images could sit in the pro
 ### The iOS app
 
 - Image: Smiling woman on phone
+- Image: App home screen
 - Image: Mobile fashion app
+- Image: App product page
 
 ### Email
 
 - Image: Eloquii promotional ad
 - Image: Young woman in coat
 - Image: Pink and black fashion
+
+### Stores and advertising
+
+- Image: Eloquii storefront
+- Image: Eloquii store floor
+- Image: In-store screen
+- Image: Eloquii billboard
+- Image: Eloquii metro station ad
 
 ### Catalogs
 
@@ -366,9 +398,9 @@ Category pages were built from modules, so editorial images could sit in the pro
 
 ### Leading design
 
-Eloquii wasn’t a design-led company when I joined, so a lot of the job was winning people over. I presented the work to senior leadership and partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
+When a new CTO arrived, he found the same problems I had, and at first thought design was one of them. Once he saw where they came from, we became close partners. We set up processes together, he rebuilt engineering with a team in Pakistan, and I worked with that team directly on calls. He and I workshopped ideas, then I presented them to the wider company and folded in their feedback, so the teams owned the work too. I partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
 
-I hired, managed and mentored a team of up to four designers and ran critique. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
+I coached the designers I inherited, replaced two along the way and ran critique. At its largest the team was two designers and a freelancer. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
 
 
 ## LoCA — Local art you can buy off the wall
@@ -385,15 +417,15 @@ URL: https://tarrats.xyz/projects/loca.html
 
 **The premise:** See a piece you like in a coffee shop, scan its code, and buy it right off the wall.
 
-**The reality:** Three different people had to say yes: the artist, the space, and the buyer.
+**The reality:** For years we built a three-sided marketplace with very little engineering, so the product lagged behind the idea.
 
 **How it went**
 
-Buying art is intimidating, and artists rarely sell outside galleries. I’ve worked with LoCA since 2020, in an advisory role, on the experience and the interface, and on the e-commerce side: how pages are structured and how people move through buying.
+Buying art can be intimidating, and the gallery system is hard for artists to get into. LoCA connects artists with approved spaces, like coffee shops, where they can hang a show and sell, with a place on LoCA’s own store as well. Artists keep most of each sale and get tools and community, like artist talks. Spaces can join free to bring in artists and visitors, or choose a plan where LoCA curates and manages everything.
 
-I mapped the journeys for artists, spaces and buyers, and designed the purchase flow and onboarding. Each artwork’s QR code links to its listing, so finding a piece starts in a real room instead of a search box. Artist sign-up went from several forms to one guided flow.
+I’ve worked with LoCA since 2020 as a design advisor. We started with the simplest way to sell art in a room: a QR code on each piece that links to its listing. I designed the purchase flow and onboarding, how the three sides talk to each other (invites and automated messages), and the brand: the logo, the look on social, posters and flyers.
 
-LoCA is bootstrapped and growing slowly, from Seattle to Chicago. The site shown here is its newest iteration; the engineering is still underway.
+The live site shows its age. The new site shown here is far better, because AI lets us build more ourselves and there are now real engineers on the team. LoCA is based in Seattle and growing slowly, with footholds in Chicago and Portland.
 
 
 ### For artists and spaces
@@ -407,14 +439,14 @@ LoCA is bootstrapped and growing slowly, from Seattle to Chicago. The site shown
 - Image: Artwork page
 
 
-## American Apparel — Print for stores worldwide
+## American Apparel — In-house design for stores worldwide
 
 URL: https://tarrats.xyz/projects/american-apparel.html
 
 - Role: Graphic designer
 - When: 2007–2011
 - Type: Print · Brand
-For four years I was a graphic designer on American Apparel’s small in-house team. At its height the company had more than 280 stores in 20 countries, and we made the print for them: posters, flyers, catalogs, packaging, in-store signs and advertising.
+For four years I was a graphic designer on American Apparel’s small in-house team. At its height the company had more than 280 stores in 20 countries, and we designed everything they needed: posters, flyers, catalogs, packaging, in-store signs and advertising.
 
 The people I worked with were insanely talented, and I learned a lot about design there. Here is some of the work.
 
@@ -579,11 +611,11 @@ URL: https://tarrats.xyz/projects/frank.html
 
 **How it went**
 
-You start Frank from the terminal and it opens in the browser on your machine. Point it at a URL, drop in a PDF or an image, or start a canvas, then click anything to leave a comment. Comments on a page stay attached through refactors.
+I was building a lot on localhost and wanted a better way to share it. In Frank you enter the address and click, and the page goes up on Vercel with an expiry date; you can take it down anytime. People open the link, look around and leave comments on the page. PDFs and images work too, but sharing websites is the point.
 
-Each comment gets approved or dismissed, and a project brief tells the AI what you’re trying to build, not just a list of notes. Feedback goes to Claude or Cursor over MCP, as a prompt on the clipboard, or as an export.
+Each comment gets approved or dismissed, and a project brief tells the AI what you’re trying to build, not just a list of notes. Feedback goes to Claude or Cursor over MCP, as a prompt on the clipboard, or as an export. Everything stays in ~/.frank on your machine: no accounts, no telemetry, and Frank makes no AI calls of its own.
 
-Everything stays in ~/.frank on your machine. No accounts, no telemetry, and Frank makes no AI calls of its own. Sharing is opt-in and goes through a backend you host.
+Then it grew, honestly too much. I added a canvas for notes and flow charts that AI could read, but Paper and Figma’s MCP now do that better, so I rarely use it.
 
 
 ### Canvas
@@ -608,17 +640,17 @@ URL: https://tarrats.xyz/projects/kikoff.html
 
 ### The story
 
-**The premise:** Kikoff builds credit through small digital purchases. The store behind them should be worth buying from.
+**The premise:** At the time, Kikoff built credit through small digital purchases. The store behind them should be worth buying from.
 
 **The reality:** 40% of new users dropped off at the store. They found the ebooks boring and had no time to read.
 
 **How it went**
 
-Kikoff lets people build credit through low-cost purchases that count as recurring payments. The ebook store existed mostly to make that work. I was one of two designers; we each owned different concepts and compared them together.
+Kikoff let people build credit through low-cost purchases that counted as recurring payments. The ebook store existed mostly to make that work. I was one of two designers; we each owned different concepts and compared them together.
 
-I led discovery through user interviews and stakeholder conversations. People wanted answers that applied to them, not general knowledge, and a sense of progress reading didn’t give them. We prototyped three directions, a conversational guide, quizzes, and modular content, and tested each with real users.
+Discovery was a shared effort. Each week we ran several user interviews, synthesized what we heard at the end of the week, and reworked the prototypes to put in front of people the next week, refining our hypotheses until we trusted a direction for an MVP. People wanted answers that applied to them, not general knowledge, and a sense of progress reading didn’t give them.
 
-The conversational guide met needs best but wasn’t enough on its own, so the final direction combined it with quizzes and multi-format modules. The project was paused before shipping because of payment infrastructure. The Kikoff Store has since grown from ebooks into e-courses.
+We started wide and narrowed to three directions: a conversational guide, quizzes, and modular content. By then they were close to the same thing, mostly AI-driven, positioned three different ways, and each positioning changed the approach. We narrowed to one that combined the guide with quizzes and multi-format modules. The project was paused before shipping because of payment infrastructure. The Kikoff Store has since grown from ebooks into e-courses.
 
 
 ### Early thinking

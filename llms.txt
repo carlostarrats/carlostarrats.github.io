@@ -1,6 +1,6 @@
 # Carlos Tarrats
 
-> Product designer making complex systems feel clear, useful, and human. Based in Los Angeles. Works across product, brand, and code, and builds prototypes and shipped apps with AI-assisted development. Since 2021 most of his professional work is classified or confidential, so this site shows what he can share, not the limit of what he can do.
+> Product designer making complex systems feel clear, useful, and human. Based in Los Angeles. Works across product, brand, and code, and builds prototypes and shipped apps with AI-assisted development. Since 2021 most of his professional work spans secure and confidential systems he can’t show, so this site shows what he can share, not the limit of what he can do.
 
 Site: https://tarrats.xyz
 Full text of every project page: https://tarrats.xyz/llms-full.txt
@@ -8,22 +8,22 @@ Notes for AI agents: https://tarrats.xyz/agents.md
 
 ## About
 
-- Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work is classified.
+- Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work spans secure systems he can’t share.
 - Earlier: UI/UX lead at Sourceability (2021–2022), Design Director at ELOQUII (2016–2019), designer at Droga5 (2016), Senior Visual Designer at Amazon (2011–2015), graphic designer at American Apparel (2007–2011).
 - Ongoing: design advisor to LoCA (since 2020) and RankBee (since 2024).
 - Focus: 0 → 1 products, product strategy, complex workflows, design systems, visual direction, AI-assisted prototyping.
 
 ## Projects
 
-- [AdaptiveShop](https://tarrats.xyz/projects/adaptiveshop.html): A simpler way to sell online. An ecommerce platform he designed and built solo; live at adaptiveshop.ai.
-- [DDS (DoD)](https://tarrats.xyz/projects/dds.html): Modern product design in high-security government systems. Product design lead for nearly four years, to Oct 2025.
+- [AdaptiveShop](https://tarrats.xyz/projects/adaptiveshop.html): A simpler way to sell online. An ecommerce platform (an MVP) he designed and built solo; live at adaptiveshop.ai.
+- [DDS (DoD)](https://tarrats.xyz/projects/dds.html): Modern product design in high-security government systems. Product design lead for nearly four years at the Defense Digital Service (DDS), part of the DoD's Chief Digital and Artificial Intelligence Office (CDAO), to Oct 2025.
 - [Surface Camera](https://tarrats.xyz/projects/surface-camera.html): A film camera for iPhone, designed and built by him; surfacecamera.app.
 - [Lineform](https://tarrats.xyz/projects/lineform.html): Calm Markdown for Mac and iPhone, designed and built by him; lineform.app.
 - [Control](https://tarrats.xyz/projects/control.html): An AI app that runs entirely on iPhone. Free and open source.
 - [RankBee](https://tarrats.xyz/projects/rankbee.html): How AI models see a brand. B2B SaaS startup.
 - [Eloquii](https://tarrats.xyz/projects/eloquii.html): Redesigning plus-size fashion commerce across web and iOS, as Design Director (2016–2019).
 - [LoCA](https://tarrats.xyz/projects/loca.html): Local art you can buy off the wall. Design advisor since 2020.
-- [American Apparel](https://tarrats.xyz/projects/american-apparel.html): Print for stores worldwide: posters, flyers and catalogs (2007–2011).
+- [American Apparel](https://tarrats.xyz/projects/american-apparel.html): In-house design for stores worldwide: posters, flyers and catalogs (2007–2011).
 - [Frank](https://tarrats.xyz/projects/frank.html): Local-first feedback for unfinished work. Open-source developer tool.
 - [Kikoff](https://tarrats.xyz/projects/kikoff.html): A store people want to buy from. Research prototype (2021).
 

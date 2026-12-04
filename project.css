@@ -225,6 +225,12 @@ body.pp {
   .pp .pp-row--many { flex-direction: row; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 12px; }
   .pp .pp-row--many > * { width: calc(50% - 6px) !important; max-width: none !important; }
 
+  /* Stacked rows of many (DDS public projects, AA catalogs) flow as one grid,
+     so an odd row count doesn't leave a lone item after every row. */
+  .pp .pp-col:has(> .pp-row--many + .pp-row--many) { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 12px; }
+  .pp .pp-col:has(> .pp-row--many + .pp-row--many) > .pp-row--many { display: contents; }
+  .pp .pp-col:has(> .pp-row--many + .pp-row--many) > :not(.pp-row--many) { width: 100%; }
+
   .pp .pp-title { font-size: 34px !important; line-height: 38px !important; }
   .pp .pp-lede { font-size: 20px !important; line-height: 27px !important; }
   .pp .pp-h2 { font-size: 22px !important; line-height: 26px !important; }

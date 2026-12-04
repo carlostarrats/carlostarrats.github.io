@@ -42,7 +42,7 @@
               Type
             </div>
             <div id="DO-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
-              Government · Classified
+              Government
             </div>
           </div>
           <div id="DK-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
@@ -68,7 +68,7 @@
               The premise
             </div>
             <div id="DD-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Bring private-sector product design into the Department of Defense.
+              DDS’s mandate: bring private-sector product design and engineering into the Department of Defense.
             </div>
           </div>
           <div id="D9-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
@@ -76,7 +76,7 @@
               The reality
             </div>
             <div id="DA-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Most of the work is classified, and DDS shut down in October 2025.
+              Building software in an organization built around hardware: limited tools, policy that had to change before people could get the software they needed, and careers tied to programs, so pointing out what could be better often met pushback.
             </div>
           </div>
         </div>
@@ -88,13 +88,13 @@
           </div>
           <div id="D2-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="D5-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              DDS brought engineers, designers and product people from the private sector into the Department of Defense. I spent nearly four years there as a lead designer, in product trios with a product manager and an engineer, on AI, cyber, operational tooling and digital infrastructure.
+              The Defense Digital Service (DDS), part of the DoD’s Chief Digital and Artificial Intelligence Office (CDAO), brought engineers, designers and product people from the private sector into the Department of Defense. I spent nearly four years there as a lead designer on AI, cyber, operational tooling and digital infrastructure. Every project had its own team, usually a product manager, a designer and an engineer, sometimes more or fewer.
             </div>
             <div id="D4-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Discovery meant going where the work happened. I traveled overseas to military bases to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
+              Discovery meant going where the work happened. I traveled to military bases in the US and overseas to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
             </div>
             <div id="D3-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I also led the design guild, the link between our designers and the DDS director. DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
+              I also led the design guild, the link between our designers and the DDS director. The work spanned several security environments, and DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
             </div>
           </div>
         </div>
@@ -134,7 +134,28 @@
         </div>
         <div id="CQ-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="CR-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
-            <div id="E9-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/0N9GKKCGERRFS1TX1F3TMW0TVT.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+            <div id="1HP-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '16px', width: '944px' }}>
+              <div id="1HQ-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px', width: '100%' }}>
+                <div id="1HR-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/126EY1TNQQ818ZMJZMPNQ4YP49.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+                <div id="1HS-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3NST1Y8JB20W4BTXJBXJRJNKZG.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+              </div>
+              <div id="1HW-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px', width: '100%' }}>
+                <div id="1HT-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/35RB5J1Y8P5WJDVEM372RTXSWW.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+                <div id="1HU-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7CAWZ7287BG82Z9ZS6364D62JD.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+              </div>
+              <div id="1IH-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px', width: '100%' }}>
+                <div id="1HV-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/34MMHA6P79EVKHR7CT7ERA23NZ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+                <div id="1HX-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/4W4XKE2E632AYN8FYYV5RBQAPN.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+              </div>
+              <div id="1IN-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px', width: '100%' }}>
+                <div id="1HY-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/26FCMAT8JQCJCRWRWGJPN9Z311.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+                <div id="1HZ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/79DT7M8FEJWDW429K77GARN6ZG.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+              </div>
+              <div id="1IT-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px', width: '100%' }}>
+                <div id="1I0-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/2P2F6130NF91EHW6YMF5NDFM75.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+                <div id="1I1-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3PCDAA38QFT0PGWPSCB6D6FT05.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #0000002E 0px 16px 32px -16px', boxSizing: 'border-box', flexShrink: '0', height: '195px', width: '464px' }} />
+              </div>
+            </div>
           </div>
         </div>
       </div>

@@ -76,7 +76,7 @@
               The reality
             </div>
             <div id="NU-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Three different people had to say yes: the artist, the space, and the buyer.
+              For years we built a three-sided marketplace with very little engineering, so the product lagged behind the idea.
             </div>
           </div>
         </div>
@@ -88,13 +88,13 @@
           </div>
           <div id="NM-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="NP-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Buying art is intimidating, and artists rarely sell outside galleries. I’ve worked with LoCA since 2020, in an advisory role, on the experience and the interface, and on the e-commerce side: how pages are structured and how people move through buying.
+              Buying art can be intimidating, and the gallery system is hard for artists to get into. LoCA connects artists with approved spaces, like coffee shops, where they can hang a show and sell, with a place on LoCA’s own store as well. Artists keep most of each sale and get tools and community, like artist talks. Spaces can join free to bring in artists and visitors, or choose a plan where LoCA curates and manages everything.
             </div>
             <div id="NO-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I mapped the journeys for artists, spaces and buyers, and designed the purchase flow and onboarding. Each artwork’s QR code links to its listing, so finding a piece starts in a real room instead of a search box. Artist sign-up went from several forms to one guided flow.
+              I’ve worked with LoCA since 2020 as a design advisor. We started with the simplest way to sell art in a room: a QR code on each piece that links to its listing. I designed the purchase flow and onboarding, how the three sides talk to each other (invites and automated messages), and the brand: the logo, the look on social, posters and flyers.
             </div>
             <div id="NN-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              LoCA is bootstrapped and growing slowly, from Seattle to Chicago. The site shown here is its newest iteration; the engineering is still underway.
+              The live site shows its age. The new site shown here is far better, because AI lets us build more ourselves and there are now real engineers on the team. LoCA is based in Seattle and growing slowly, with footholds in Chicago and Portland.
             </div>
           </div>
         </div>
@@ -139,7 +139,7 @@
             Next
           </div>
           <div id="N0-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-            American Apparel <span style={{ color: '#8B8B8B' }}>— Catalogs, store launches, and printed collateral</span>
+            American Apparel <span style={{ color: '#8B8B8B' }}>— In-house design for stores worldwide</span>
           </div>
         </div>
         <div id="MY-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', lineHeight: '30px' }}>

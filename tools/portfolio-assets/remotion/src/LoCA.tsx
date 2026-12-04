@@ -5,8 +5,8 @@ import {easeInOut, easeOut, prog} from './shared';
 
 // LoCA reel, web only (Carlos: no brand pieces). v2: built from stills of the local app
 // (run.py --fakepay), not a screen recording: the recording scrolled choppily and the cuts jumped
-// back to the top. Home scrolls smoothly down to Featured artists, click Maya Okonkwo, click
-// Rainier Reflection, hover and click Add to cart, then click the LoCA logo back home (the loop). Same browser window, cursor and field as the
+// back to the top. Home scrolls smoothly down to Featured artists, click Rina Patel (the artist
+// the LoCA project page shows), click Summertime dreams, hover and click Add to cart, then click the LoCA logo back home (the loop). Same browser window, cursor and field as the
 // AdaptiveShop and RankBee reels. See docs/portfolio-asset-pipeline.md, "LoCA reel".
 
 export const LOCA_FRAMES = 282;
@@ -22,8 +22,8 @@ const SCROLL_END = 1700;
 const NAV_FLOAT = 250;
 
 // Page changes (crossfade frames) and clicks.
-const TO_MAYA = 124;
-const TO_RAINIER = 172;
+const TO_ARTIST = 124;
+const TO_ARTWORK = 172;
 const HOVER = 208;
 const HOME = 266; // the logo click lands back on the home page, which is frame 0
 const clicks = [120, 168, 222, 262];
@@ -35,11 +35,10 @@ const keys: Array<[number, number, number]> = [
   [0, ...LOGO],
   [22, ...REST],
   [96, ...REST],
-  [116, 310, 380], // Maya Okonkwo card
-  [126, 310, 380],
-  [146, 800, 520],
-  [162, 860, 579], // Rainier Reflection
-  [174, 860, 579],
+  [116, 310, 376], // Rina Patel card
+  [126, 310, 376],
+  [162, 300, 660], // Summertime dreams
+  [174, 300, 660],
   [204, 1074, 432], // Add to cart
   [234, 1074, 432],
   [258, ...LOGO],
@@ -65,8 +64,8 @@ export const LoCAReel: React.FC = () => {
   const f = useCurrentFrame();
   const scroll = scrollAt(f);
   const nav = prog(f, FLOAT_AT, 7, easeOut);
-  const maya = prog(f, TO_MAYA, 5);
-  const rainier = prog(f, TO_RAINIER, 5);
+  const artist = prog(f, TO_ARTIST, 5);
+  const artwork = prog(f, TO_ARTWORK, 5);
   const hover = prog(f, HOVER, 3);
   const home = prog(f, HOME, 5);
 
@@ -93,7 +92,7 @@ export const LoCAReel: React.FC = () => {
       >
         <Chrome url="loca.art" />
         <div style={{position: 'absolute', left: 0, top: CHROME, width: WW, height: PH, overflow: 'hidden', background: '#fff'}}>
-          {f < TO_MAYA + 5 && (
+          {f < TO_ARTIST + 5 && (
             <>
               <Page n="home" y={scroll} />
               {nav > 0 && (
@@ -113,9 +112,9 @@ export const LoCAReel: React.FC = () => {
               )}
             </>
           )}
-          {f >= TO_MAYA && f < TO_RAINIER + 5 && <Page n="maya" opacity={maya} />}
-          {f >= TO_RAINIER && f < HOVER + 3 && <Page n="rainier" opacity={rainier} />}
-          {f >= HOVER && <Page n="rainier_hover" opacity={hover} />}
+          {f >= TO_ARTIST && f < TO_ARTWORK + 5 && <Page n="rina" opacity={artist} />}
+          {f >= TO_ARTWORK && f < HOVER + 3 && <Page n="summertime" opacity={artwork} />}
+          {f >= HOVER && <Page n="summertime_hover" opacity={hover} />}
           {f >= HOME && <Page n="home" opacity={home} />}
         </div>
       </div>

@@ -221,20 +221,21 @@ const Collabs: React.FC = () => {
   );
 };
 
-// 4. the wordmark comes back together on white (and the loop restarts)
+// 4. the wordmark comes back together on the gray field, the same gray as the rest of the reel
+// and the homepage tile (Carlos: the white here read as a different gray). The loop restarts after it.
 const Close: React.FC = () => {
   const f = useCurrentFrame(); // 0..40
   const spread = interpolate(f, [0, 26], [0.5, 0], {easing: easeOut, extrapolateRight: 'clamp'});
   const o = prog(f, 0, 10);
   return (
-    <AbsoluteFill style={{background: '#fff'}}>
+    <AbsoluteFill style={{background: FIELD}}>
       <Wordmark spread={spread} scale={0.62} color="black" opacity={o} />
     </AbsoluteFill>
   );
 };
 
 export const EloquiiReel: React.FC = () => (
-  <AbsoluteFill style={{background: '#fff', fontFamily: 'TASA Orbiter'}}>
+  <AbsoluteFill style={{background: FIELD, fontFamily: 'TASA Orbiter'}}>
     <FontFaces />
     <Sequence from={0} durationInFrames={40}><Open /></Sequence>
     <Sequence from={40} durationInFrames={140}><Shop /></Sequence>

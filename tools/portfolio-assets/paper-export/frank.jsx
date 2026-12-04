@@ -88,13 +88,13 @@
           </div>
           <div id="PD-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="PG-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              You start Frank from the terminal and it opens in the browser on your machine. Point it at a URL, drop in a PDF or an image, or start a canvas, then click anything to leave a comment. Comments on a page stay attached through refactors.
+              I was building a lot on localhost and wanted a better way to share it. In Frank you enter the address and click, and the page goes up on Vercel with an expiry date; you can take it down anytime. People open the link, look around and leave comments on the page. PDFs and images work too, but sharing websites is the point.
             </div>
             <div id="PF-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Each comment gets approved or dismissed, and a project brief tells the AI what you’re trying to build, not just a list of notes. Feedback goes to Claude or Cursor over MCP, as a prompt on the clipboard, or as an export.
+              Each comment gets approved or dismissed, and a project brief tells the AI what you’re trying to build, not just a list of notes. Feedback goes to Claude or Cursor over MCP, as a prompt on the clipboard, or as an export. Everything stays in ~/.frank on your machine: no accounts, no telemetry, and Frank makes no AI calls of its own.
             </div>
             <div id="PE-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Everything stays in ~/.frank on your machine. No accounts, no telemetry, and Frank makes no AI calls of its own. Sharing is opt-in and goes through a backend you host.
+              Then it grew, honestly too much. I added a canvas for notes and flow charts that AI could read, but Paper and Figma’s MCP now do that better, so I rarely use it.
             </div>
           </div>
         </div>

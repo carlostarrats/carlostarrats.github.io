@@ -13,7 +13,7 @@ Frame "Project – AdaptiveShop – Desktop" (8Q-0) 1440×5675
         Text "Designed and built i…" (93-0) 200×21 "Designed and built it, solo"
       Frame "Frame" (94-0) 200×43
         Text "When" (95-0) 200×14 "When"
-        Text "4 months · [Year]" (96-0) 200×21 "4 months · [Year]"
+        Text "Since Oct 2025" (96-0) 200×21 "Since Oct 2025"
       Frame "Frame" (97-0) 200×43
         Text "Type" (98-0) 200×14 "Type"
         Text "Commerce platform" (99-0) 200×21 "Commerce platform"
@@ -27,21 +27,21 @@ Frame "Project – AdaptiveShop – Desktop" (8Q-0) 1440×5675
     Frame "Premise / Reality" (9I-0) 1032×84
       Frame "Frame" (9J-0) 504×84
         Text "The premise" (9K-0) 504×14 "The premise"
-        Text "A shop anyone could …" (9L-0) 504×60 "A shop anyone could open in an afternoon, that looks good be"...
+        Text "A shop anyone could …" (9L-0) 504×60 "A shop anyone can start without plugins or add-ons, with wha"...
       Frame "Frame" (9M-0) 504×84
         Text "The reality" (9N-0) 504×14 "The reality"
-        Text "Four months, one per…" (9O-0) 504×60 "Four months, one person, and every part of a real store: pay"...
+        Text "Four months, one per…" (9O-0) 504×60 "About six months, on and off, one person, and an MVP I’m sti"...
     Frame "The plot" (9Q-0) 1032×354
       Frame "Frame" (9R-0) 504×20
         Text "How it went" (9S-0) 504×14 "How it went"
       Frame "Frame" (9T-0) 1032×320
         Text "Most store builders …" (9U-0) 1032×68 "Most store builders hand a first-time seller a pile of decis"...
-        Text "I built it alone ove…" (9V-0) 1032×136 "I built it alone over four months with Claude Code. I starte"...
-        Text "It’s live at adaptiv…" (9W-0) 1032×68 "It’s live at adaptiveshop.ai. It costs under $30 a month to "...
+        Text "I built it alone ove…" (9V-0) 1032×136 "I built it myself with Claude Code. I started with the store"...
+        Text "It’s live at adaptiv…" (9W-0) 1032×68 "It’s live at adaptiveshop.ai, with plans from $7.99 a month."
   Frame "Part 1" (9Y-0) 1032×1341
     Frame "Part header" (9Z-0) 1032×30
       Frame "Frame" (A0-0) 504×30
-        Text "A shop that looks go…" (A2-0) 504×30 "A shop that looks good on day one"
+        Text "A shop that looks go…" (A2-0) 504×30 "Simple to start, no plugins needed"
     Frame "Panel – two shops" (AB-0) 1032×403
       Frame "Frame" (AD-0) 1032×403
         Rectangle "Woman with skincare products" (AE-0) 466×291

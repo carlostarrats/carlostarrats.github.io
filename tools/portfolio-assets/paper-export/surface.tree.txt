@@ -21,9 +21,9 @@ Frame "Project – Surface Camera – Desktop" (ED-0) 1440×4600
         Text "Live" (FY-0) 200×14 "Live"
         Text "surfacecamera.app ↗" (FX-0) 200×21 "surfacecamera.app ↗"
   Frame "Lead image" (GF-0) 1032×700
-    Rectangle "Hand covers mouth" (GG-0) 280×608
-    Rectangle "Black and white street scene" (GH-0) 280×608
-    Rectangle "Photo editing interface" (GI-0) 280×608
+    Rectangle "Light leak at 5%" (GG-0) 280×608
+    Rectangle "Light leak at 50%" (GH-0) 280×608
+    Rectangle "Light leak at 100%" (GI-0) 280×608
   Frame "Story" (FC-0) 1032×806
     Text "Story title" (FR-0) 1032×30 "The story"
     Frame "Premise / Reality" (FK-0) 1032×84
@@ -32,14 +32,14 @@ Frame "Project – Surface Camera – Desktop" (ED-0) 1440×4600
         Text "A camera that shows …" (FP-0) 504×60 "A camera that shows the film look in the viewfinder, before "...
       Frame "Frame" (FL-0) 504×84
         Text "The reality" (FN-0) 504×14 "The reality"
-        Text "Built alone in about…" (FM-0) 504×60 "Built alone in about a month: nearly 500 commits in July 202"...
+        Text "Built alone in about…" (FM-0) 504×60 "Since July 2026, a steady run of releases, and I’m still ref"...
     Frame "The plot" (FD-0) 1032×320
       Frame "Frame" (FI-0) 504×20
         Text "How it went" (FJ-0) 504×14 "How it went"
       Frame "Frame" (FE-0) 1032×286
-        Text "Surface is a camera,…" (FH-0) 1032×68 "Surface is a camera, not a filter. You pick a film profile, "...
-        Text "The surface of the p…" (FG-0) 1032×102 "The surface of the photo is the point: blur you place and se"...
-        Text "Everything is proces…" (FF-0) 1032×68 "Everything is processed on the iPhone and saved to Apple Pho"...
+        Text "Surface is a camera,…" (FH-0) 1032×68 "I wanted the film look to be the photograph, not a filter la"...
+        Text "The surface of the p…" (FG-0) 1032×102 "The first looks were close but invented. I rebuilt them from"...
+        Text "Everything is proces…" (FF-0) 1032×68 "The surface of the photo is the point: blur you place and se"...
   Frame "Part 1" (F1-0) 1032×1636
     Frame "Part header" (F9-0) 1032×30
       Frame "Frame" (FA-0) 504×30
@@ -47,12 +47,13 @@ Frame "Project – Surface Camera – Desktop" (ED-0) 1440×4600
     Frame "Panel – two shops" (F5-0) 1032×693
       Frame "Panel – profiles" (GK-0) 1032×693
         Rectangle "Black and white profiles" (GL-0) 260×565
-        Rectangle "Blond woman's hand" (GM-0) 260×565
+        Rectangle "Slow shutter exposing" (GM-0) 260×565
+        Rectangle "Blur placement" (GQ-0) 260×565
     Frame "Panel – Edit Shop" (F2-0) 1032×693
       Frame "Panel – blur and leaks" (GP-0) 1032×693
-        Rectangle "Photo editing interface" (GQ-0) 260×565
-        Rectangle "Photo editing interface" (GR-0) 260×565
-        Rectangle "Photo editing interface" (GU-0) 260×565
+        Rectangle "Band blur" (GR-0) 260×565
+        Rectangle "Tilt blur" (GU-0) 260×565
+        Rectangle "Radial blur" (1HO-0) 260×565
   Frame "Part 2" (ER-0) 1032×903
     Frame "Part header" (EY-0) 1032×30
       Frame "Frame" (EZ-0) 504×30
@@ -60,7 +61,7 @@ Frame "Project – Surface Camera – Desktop" (ED-0) 1440×4600
     Frame "Panel – orders" (EV-0) 1032×693
       Frame "Panel – editor" (GW-0) 1032×693
         Rectangle "Blonde person gesture" (GX-0) 260×565
-        Rectangle "Smartphone photo editor" (GY-0) 260×565
+        Rectangle "Saturation turned down" (GY-0) 260×565
         Rectangle "Black and white photo" (GZ-0) 260×565
   Frame "Next project" (EE-0) 1032×54
     Frame "Frame" (EG-0) 503×54

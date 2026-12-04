@@ -68,7 +68,7 @@
               The premise
             </div>
             <div id="RF-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Kikoff builds credit through small digital purchases. The store behind them should be worth buying from.
+              At the time, Kikoff built credit through small digital purchases. The store behind them should be worth buying from.
             </div>
           </div>
           <div id="RB-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
@@ -88,13 +88,13 @@
           </div>
           <div id="R4-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="R7-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Kikoff lets people build credit through low-cost purchases that count as recurring payments. The ebook store existed mostly to make that work. I was one of two designers; we each owned different concepts and compared them together.
+              Kikoff let people build credit through low-cost purchases that counted as recurring payments. The ebook store existed mostly to make that work. I was one of two designers; we each owned different concepts and compared them together.
             </div>
             <div id="R6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I led discovery through user interviews and stakeholder conversations. People wanted answers that applied to them, not general knowledge, and a sense of progress reading didn’t give them. We prototyped three directions, a conversational guide, quizzes, and modular content, and tested each with real users.
+              Discovery was a shared effort. Each week we ran several user interviews, synthesized what we heard at the end of the week, and reworked the prototypes to put in front of people the next week, refining our hypotheses until we trusted a direction for an MVP. People wanted answers that applied to them, not general knowledge, and a sense of progress reading didn’t give them.
             </div>
             <div id="R5-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              The conversational guide met needs best but wasn’t enough on its own, so the final direction combined it with quizzes and multi-format modules. The project was paused before shipping because of payment infrastructure. The Kikoff Store has since grown from ebooks into e-courses.
+              We started wide and narrowed to three directions: a conversational guide, quizzes, and modular content. By then they were close to the same thing, mostly AI-driven, positioned three different ways, and each positioning changed the approach. We narrowed to one that combined the guide with quizzes and multi-format modules. The project was paused before shipping because of payment infrastructure. The Kikoff Store has since grown from ebooks into e-courses.
             </div>
           </div>
         </div>

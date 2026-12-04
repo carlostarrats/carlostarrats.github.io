@@ -56,9 +56,9 @@
         </div>
       </div>
       <div id="GF-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '48px', justifyContent: 'center', paddingBlock: '46px', paddingInline: '40px', width: '100%' }}>
-        <div id="GG-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7MZ4X5ZT4X7V1QRR82MWR8B9KB.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '31px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '608px', width: '280px' }} />
-        <div id="GH-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7EYMT5PWPSF37QC7BW4FDE305Q.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '31px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '608px', width: '280px' }} />
-        <div id="GI-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/09419X5XEWFZ742P1BD9PS9NR6.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '31px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '608px', width: '280px' }} />
+        <div id="GG-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3FCH6QNYWG36K4EZ35JBSYHWEY.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '31px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '608px', width: '280px' }} />
+        <div id="GH-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/31HAZSH3865C21JRHQ232QW8RW.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '31px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '608px', width: '280px' }} />
+        <div id="GI-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1VR34ZCQR4DPXF6P31SSVNRSAJ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '31px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '608px', width: '280px' }} />
       </div>
       <div id="FC-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '56px', paddingBottom: '140px', paddingTop: '120px', width: '100%' }}>
         <div id="FR-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
@@ -78,7 +78,7 @@
               The reality
             </div>
             <div id="FM-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Built alone in about a month: nearly 500 commits in July 2026.
+              Since July 2026, a steady run of releases, and I’m still refining it: in December 2026 I redid the camera’s controls.
             </div>
           </div>
         </div>
@@ -90,13 +90,13 @@
           </div>
           <div id="FE-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="FH-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Surface is a camera, not a filter. You pick a film profile, one of four color and four black-and-white, and shoot through it.
+              I wanted the film look to be the photograph, not a filter laid over one. So you choose the film before the shutter, it’s locked to the photo, and edits afterwards adjust the picture rather than restyle it.
             </div>
             <div id="FG-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              The surface of the photo is the point: blur you place and set by hand, and light leaks you can randomize until one lands. Exposure, focus peaking, flash, a timer and slow shutter stay close at hand.
+              The first looks were close but invented. I rebuilt them from the film makers’ own published response curves for each stock, then tuned them by eye until they held up on real photos.
             </div>
             <div id="FF-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Everything is processed on the iPhone and saved to Apple Photos, with no accounts, ads or tracking. It’s on the App Store in eight languages.
+              The surface of the photo is the point: blur you place and set by hand, and light leaks you can randomize until one lands. Since launch I’ve kept going, with a faster start and a set of alternate app icons. There are no accounts, ads or tracking, and it’s on the App Store in eight languages.
             </div>
           </div>
         </div>
@@ -112,14 +112,15 @@
         <div id="F5-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="GK-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '48px', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
             <div id="GL-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/6BGHJKXKYRZ5S76B1D4SBG0RDT.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
-            <div id="GM-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7KGV2XG5WT14YEQQHXJ37S4GAM.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="GM-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1T1XR7VVPK4KGP4NYRCMB7P309.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="GQ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1KEAGGGFWEHM27QYP9Y3KSDNDC.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
           </div>
         </div>
         <div id="F2-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="GP-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '48px', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
-            <div id="GQ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1KEAGGGFWEHM27QYP9Y3KSDNDC.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
-            <div id="GR-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/149MSF6T21GVKXRSDAXD03KFQZ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
-            <div id="GU-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/222WADKHJV53EXNBVCA6FD7R1N.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="GR-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/435RWKS3RT6QW8P5M18KVW5QD0.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="GU-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/2BFRMT87T2SQMC65J1QKBNN9B0.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="1HO-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/2QQR8Z18VTFN6CZNK913DX4584.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
           </div>
         </div>
       </div>
@@ -134,7 +135,7 @@
         <div id="EV-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="GW-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '48px', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
             <div id="GX-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7MP4D2Y27NVSSPR2AJ0X0ETNHB.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
-            <div id="GY-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/15T2BX42C4ZDV5T25F98GKRMTE.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
+            <div id="GY-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/484MB16B79DBKW1QFE5DJC2GNZ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
             <div id="GZ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/0JSCEEASNZG1CTMRSMZPF3EE4H.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '29px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '565px', width: '260px' }} />
           </div>
         </div>

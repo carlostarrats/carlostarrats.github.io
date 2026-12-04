@@ -68,7 +68,7 @@
               The premise
             </div>
             <div id="M6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              When someone asks ChatGPT for a recommendation, the answer a brand gets matters the way search ranking once did.
+              AI assistants are a new way to search. Rankings still matter, since the models draw on the same sources, but showing up in an AI answer needs its own approach.
             </div>
           </div>
           <div id="M2-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
@@ -76,7 +76,7 @@
               The reality
             </div>
             <div id="M3-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              There was never data to go on. We tried things quickly and kept what held up.
+              As a part-time advisor, I didn’t see user data myself. The founder talked to customers and brought their insights back to me, so we tried things quickly and kept what held up.
             </div>
           </div>
         </div>
@@ -88,13 +88,13 @@
           </div>
           <div id="LV-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="LY-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I started with RankBee in 2024, when it was an angel-backed team of five in London. It didn’t raise enough to keep everyone or get into the accelerators it wanted, so now it’s the founder and me. It’s profitable, and it works well enough for him to keep pushing.
+              I started with RankBee in 2024, when it was a small, angel-backed team in London. I advise on design part-time, alongside the founder.
             </div>
             <div id="LX-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              It’s a design advisor role. We talk things out, I try something, and I hand it to him. Now that AI does more of the building, it’s mostly talking ideas through every so often.
+              Early on we worked in Figma: I’d try ideas, show them, and we’d talk them through, before they went in front of users. Now that AI does more of the building, it’s mostly talking ideas through every so often.
             </div>
             <div id="LW-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              The hard part was showing data most marketers had never seen: how a brand comes across in several AI models, how it does prompt by prompt, and how it compares with competitors, when “ranking” is no longer a fixed spot on a results page. These screens are the latest iteration.
+              The hard part was making dense information make sense: prompts, keywords and attributes, how a brand comes across in several AI models, and how it compares with competitors. Then giving people the tools to write content that means something for their own goals. These screens are the latest iteration.
             </div>
           </div>
         </div>
@@ -103,7 +103,7 @@
         <div id="LQ-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
           <div id="LR-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
             <div id="LS-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Coverage and competitors
+              Attributes and competitors
             </div>
           </div>
         </div>
@@ -118,7 +118,7 @@
         <div id="LI-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
           <div id="LJ-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
             <div id="LK-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              What to do about it
+              Recommendations, and asking RankBee AI
             </div>
           </div>
         </div>
@@ -137,7 +137,7 @@
         <div id="TG-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
           <div id="TH-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
             <div id="TI-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              One bill, a limit for each client
+              Credits and spend for each client
             </div>
           </div>
         </div>

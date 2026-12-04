@@ -16,7 +16,7 @@ Frame "Project – DDS – Desktop" (C1-0) 1440×5763
         Text "Nearly 4 years, to O…" (DR-0) 200×21 "Nearly 4 years, to Oct 2025"
       Frame "Frame" (DN-0) 200×43
         Text "Type" (DP-0) 200×14 "Type"
-        Text "Government · Classif…" (DO-0) 200×21 "Government · Classified"
+        Text "Government" (DO-0) 200×21 "Government"
       Frame "Frame" (DK-0) 200×43
         Text "Live" (DM-0) 200×14 "Live"
         Text "Archived site ↗" (DL-0) 200×21 "Archived site ↗"
@@ -27,16 +27,16 @@ Frame "Project – DDS – Desktop" (C1-0) 1440×5763
     Frame "Premise / Reality" (D8-0) 1032×84
       Frame "Frame" (DC-0) 504×84
         Text "The premise" (DE-0) 504×14 "The premise"
-        Text "Bring private-sector…" (DD-0) 504×60 "Bring private-sector product design into the Department of D"...
+        Text "Bring private-sector…" (DD-0) 504×60 "DDS’s mandate: bring private-sector product design and engin"...
       Frame "Frame" (D9-0) 504×84
         Text "The reality" (DB-0) 504×14 "The reality"
-        Text "Most of the work is …" (DA-0) 504×60 "Most of the work is classified, and DDS shut down in October"...
+        Text "Most of the work is …" (DA-0) 504×60 "Building software in an organization built around hardware: "...
     Frame "The plot" (D1-0) 1032×388
       Frame "Frame" (D6-0) 504×20
         Text "How it went" (D7-0) 504×14 "How it went"
       Frame "Frame" (D2-0) 1032×354
-        Text "DDS brought engineer…" (D5-0) 1032×102 "DDS brought engineers, designers and product people from the"...
-        Text "Discovery meant goin…" (D4-0) 1032×136 "Discovery meant going where the work happened. I traveled ov"...
+        Text "DDS brought engineer…" (D5-0) 1032×102 "The Defense Digital Service (DDS), part of the DoD’s Chief D"...
+        Text "Discovery meant goin…" (D4-0) 1032×136 "Discovery meant going where the work happened. I traveled to"...
         Text "I also led the desig…" (D3-0) 1032×68 "I also led the design guild, the link between our designers "...
   Frame "Part 1" (CP-0) 1032×1341
     Frame "Part header" (CX-0) 1032×30
@@ -56,9 +56,24 @@ Frame "Project – DDS – Desktop" (C1-0) 1440×5763
     Frame "Panel – orders" (CJ-0) 1032×688
       Frame "Frame" (CK-0) 1032×688
         Rectangle "Cybersecurity summary" (EB-0) 896×560
-    Frame "Panel – Edit Shop" (CQ-0) 1032×688
-      Frame "Frame" (CR-0) 1032×688
-        Rectangle "Drone technology presentation" (E9-0) 896×560
+    Frame "Panel – Edit Shop" (CQ-0) 1032×408
+      Frame "Frame" (CR-0) 1032×1167
+        Frame "Public projects" (1HP-0) 944×1039
+          Frame "Row 1" (1HQ-0) 944×195
+            Rectangle "Counter-UAS" (1HR-0) 464×195
+            Rectangle "Desert Architect" (1HS-0) 464×195
+          Frame "Row 2" (1HW-0) 944×195
+            Rectangle "Combee" (1HT-0) 464×195
+            Rectangle "Code.mil" (1HU-0) 464×195
+          Frame "Row 3" (1IH-0) 944×195
+            Rectangle "Bastion" (1HV-0) 464×195
+            Rectangle "Move.mil" (1HX-0) 464×195
+          Frame "Row 4" (1IN-0) 944×195
+            Rectangle "82nd Airborne AmmoOps" (1HY-0) 464×195
+            Rectangle "Magic Manifest" (1HZ-0) 464×195
+          Frame "Row 5" (1IT-0) 944×195
+            Rectangle "Hack the Pentagon" (1I0-0) 464×195
+            Rectangle "DDS at DEF CON" (1I1-0) 464×195
   Frame "Part 3" (H1-0) 1032×613
     Frame "Part header" (H6-0) 1032×30
       Frame "Frame" (H7-0) 504×30

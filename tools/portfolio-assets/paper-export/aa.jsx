@@ -18,7 +18,7 @@
       </div>
       <div id="UP-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '56px', paddingTop: '120px', width: '100%' }}>
         <div id="V3-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '47px', letterSpacing: '-0.055em', lineHeight: '54px', width: '100%' }}>
-          American Apparel <span style={{ color: '#8B8B8B' }}>— Print for stores worldwide</span>
+          American Apparel <span style={{ color: '#8B8B8B' }}>— In-house design for stores worldwide</span>
         </div>
         <div id="UQ-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '56px', width: '100%' }}>
           <div id="V0-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
@@ -51,7 +51,7 @@
         <div id="U8-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="U9-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="UC-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              For four years I was a graphic designer on American Apparel’s small in-house team. At its height the company had more than 280 stores in 20 countries, and we made the print for them: posters, flyers, catalogs, packaging, in-store signs and advertising.
+              For four years I was a graphic designer on American Apparel’s small in-house team. At its height the company had more than 280 stores in 20 countries, and we designed everything they needed: posters, flyers, catalogs, packaging, in-store signs and advertising.
             </div>
             <div id="UB-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
               The people I worked with were insanely talented, and I learned a lot about design there. Here is some of the work.

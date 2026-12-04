@@ -34,7 +34,7 @@
               When
             </div>
             <div id="96-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
-              4 months · [Year]
+              Since Oct 2025
             </div>
           </div>
           <div id="97-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
@@ -68,7 +68,7 @@
               The premise
             </div>
             <div id="9L-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              A shop anyone could open in an afternoon, that looks good before they touch a setting.
+              A shop anyone can start without plugins or add-ons, with what a small seller needs already built in, for far less than the big platforms.
             </div>
           </div>
           <div id="9M-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
@@ -76,7 +76,7 @@
               The reality
             </div>
             <div id="9O-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Four months, one person, and every part of a real store: payments, returns, security, legal.
+              About six months, on and off, one person, and an MVP I’m still refining.
             </div>
           </div>
         </div>
@@ -88,13 +88,13 @@
           </div>
           <div id="9T-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
             <div id="9U-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              Most store builders hand a first-time seller a pile of decisions before they’ve sold anything. I wanted to make the opposite: a shop that looks finished the moment you sign up.
+              Most store builders hand a first-time seller a pile of decisions, then an app store to fill the gaps. I wanted the opposite: a simple shop with the essentials built in, at a price well below the big platforms.
             </div>
             <div id="9V-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              I built it alone over four months with Claude Code. I started with the parts nobody sees: sign-in, Stripe onboarding, checkout. The storefront came next, quiet and minimal, in the spirit of Everlane. Then everything a store needs before anyone trusts it with money: returns, refunds, MFA, twelve legal pages, and 264 end-to-end tests.
+              I built it myself with Claude Code. I started with the storefronts, the part shoppers see, because knowing the output first told me what everything behind it had to connect to. Then I worked backwards to what a seller needs: sign-in, products and inventory tracking, promo codes and automatic discounts, email capture, in-person sales, and print-on-demand integration. Payments and refunds run on Stripe, which I chose for its security.
             </div>
             <div id="9W-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              It’s live at adaptiveshop.ai. It costs under $30 a month to run, so it pays for itself from its second or third customer.
+              It’s live at adaptiveshop.ai, with plans from $7.99 a month.
             </div>
           </div>
         </div>
@@ -103,7 +103,7 @@
         <div id="9Z-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
           <div id="A0-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
             <div id="A2-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              A shop that looks good on day one
+              Simple to start, no plugins needed
             </div>
           </div>
         </div>

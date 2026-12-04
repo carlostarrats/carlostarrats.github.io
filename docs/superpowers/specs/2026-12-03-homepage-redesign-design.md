@@ -13,7 +13,7 @@ In one quick scroll that reader should come away with:
 
 1. **Visual sense.** Carlos has worked across disciplines (art direction, print, brand, product, code). The site itself proves this through cropping, motion, type and restraint. The copy does not claim it.
 2. **He builds, and builds well.** Many recent projects were designed *and* built by him.
-3. **Honesty about the limits.** Since 2021 most of his work has been classified (DoD) or stayed with the companies he did it for. What's shown is what he's done, not what he can do. Saying this plainly filters out interviews that would go nowhere.
+3. **Honesty about the limits.** Since 2021 most of his work has been in secure DoD systems or stayed with the companies he did it for. What's shown is what he's done, not what he can do. Saying this plainly filters out interviews that would go nowhere.
 4. **Real stories, not UX theater.** He doesn't have iteration histories and doesn't want to fake one. Each project is told straight: the setup, what it was actually like, what he did, and the dates.
 
 ## Goals
@@ -71,7 +71,7 @@ In one quick scroll that reader should come away with:
 - **The headline stays exactly as it is now:**
   > Product designer making complex systems feel clear, useful, and human. *I've designed products across startups, enterprise, and public-interest technology.*
 - **The paragraph under it becomes:**
-  > I work across product, brand, and code. ==Since 2021, most of my work is classified or confidential.== What's here is what I can share, not the limit of what I can do.
+  > I work across product, brand, and code. ==Since 2021, most of my work spans secure and confidential systems.== What's here is what I can share, not the limit of what I can do.
 
   The highlighted sentence gets a marker-style highlight. It is the one strong color moment on the page.
 - **Pinned note, homepage only.**
@@ -79,7 +79,7 @@ In one quick scroll that reader should come away with:
   - It appears shortly after the page loads.
   - Closing it hides it for the current visit only (sessionStorage), so a return visit shows it again.
   - Wording (may be tightened):
-    > **A note for portfolio reviews.** I'm very limited in what I can show. My recent work is classified or confidential, so reviews focus on personal projects and earlier work.
+    > **A note for portfolio reviews.** I'm very limited in what I can show. My recent work spans secure and confidential systems, so reviews focus on personal projects and earlier work.
 - **Featured scroll, in this order** (order may be adjusted in Paper):
 
   1. **Eloquii.** The hero motion piece, in the spirit of the "latest project" video on newapology.com: a produced video moving through several things, not rotating stills. The Eloquii checkout draft and Eloquii print work fold into this project.
@@ -167,7 +167,7 @@ Paper file: "Portfolio v3" (https://app.paper.design/file/01M8YNKGD5PWWHSFDR8NMX
 **Pinned note wording**
 > A note for portfolio reviews. I'm very limited in what I can show. My professional work since 2021 is confidential, so reviews focus on personal projects.
 
-- No "classified".
+- No security-level labels; say the work spans secure and confidential systems.
 - No "earlier work". Old work like Eloquii doesn't land in interviews.
 
 **Featured order (updated)**
