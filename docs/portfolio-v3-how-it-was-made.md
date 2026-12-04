@@ -8,6 +8,10 @@ The reel and capture methods (Remotion, simulator and browser captures, per-proj
 
 Exact values from the live CSS (`home.css`, `project.css`, `page.css`) and the Remotion reels. Match these instead of eyeballing.
 
+This guide is for this version of the site (v3, live since 2026-12-04). When a future update changes a value (a color, a type size, the column width), change it here in the same commit so the guide always matches the live site.
+
+Copy rule: a homepage card's subtitle may differ from its project page subtitle when it says something different. If the two are only a word or two apart, make them identical.
+
 ### Color
 - Page background `#FFFFFF`. Gray `#F0F0F0` only behind images and videos (tiles, panels, reel backgrounds), never the whole page.
 - Text `#151515`. Muted text (subtitles after an em dash, "Learn more") `#8B8B8B`, darkening to `#5E5E5E` on hover. Labels and captions `#8E8E8E`. Hero side lines `#747474`.
