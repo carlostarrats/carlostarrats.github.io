@@ -10,3 +10,6 @@ tools/portfolio-assets/masters/
 
 # Working source images for the Paper project pages (raw captures, kept locally)
 tools/portfolio-assets/*-page/
+
+# Raw source media used to make the v3 pages and reels (local only, large)
+tools/portfolio-assets/sources-v3/

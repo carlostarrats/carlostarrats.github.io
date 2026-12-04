@@ -1,0 +1,17 @@
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-1.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-2.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-3.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-4.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-5.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-6.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-7.jpg
+/private/tmp/claude-501/s/008283370254/scratchpad/frames/print_print-8.jpg
+print/1-thumb.jpg
+print/2-thumb.jpg
+print/3-thumb.jpg
+print/4-thumb.jpg
+print/5-thumb.jpg
+print/6-thumb.jpg
+print/7-thumb.jpg
+print/8-thumb.jpg
+print/american-apparel-books.webp

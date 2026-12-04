@@ -114,6 +114,7 @@ The previous portfolio (v1) is preserved in the `archive/v1` branch. Reference i
 ```
 
 ## Project Pages (v3)
+- Full rebuild and backup map: `docs/portfolio-v3-how-it-was-made.md`.
 - Generated from the Paper file "Portfolio v3" (Project – * artboards) by `tools/portfolio-assets/build-project-pages.py`. Don't hand-edit `projects/*.html` for layout changes: change Paper, re-export, rebuild.
   - Inputs: get_jsx (includeNodeIds) + get_tree_summary (depth 10) per artboard, saved as `<slug>.jsx` / `<slug>.tree.txt` in a folder passed as the first argument. The current exports are in `tools/portfolio-assets/paper-export/` (re-export from Paper after design changes).
   - Images are downloaded from Paper, resized to 2× display width, and written to `images/<project>/v3/`.
