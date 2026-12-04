@@ -4,6 +4,53 @@ Went live 2026-12-04 (commit 50f9162c on `main`). This is the map of the whole v
 
 The reel and capture methods (Remotion, simulator and browser captures, per-project notes) are in `docs/portfolio-asset-pipeline.md`. This doc covers everything around them.
 
+## Design guide (use these values for new work)
+
+Exact values from the live CSS (`home.css`, `project.css`, `page.css`) and the Remotion reels. Match these instead of eyeballing.
+
+### Color
+- Page background `#FFFFFF`. Gray `#F0F0F0` only behind images and videos (tiles, panels, reel backgrounds), never the whole page.
+- Text `#151515`. Muted text (subtitles after an em dash, "Learn more") `#8B8B8B`, darkening to `#5E5E5E` on hover. Labels and captions `#8E8E8E`. Hero side lines `#747474`.
+- Image placeholder while loading `#E3E3E3`. Table rules `#D4D4D4`.
+- Marker highlight `#F2FF66`, an SVG stroke with tilted, uneven ends.
+- Reels: gray backgrounds only, never colored.
+
+### Type (TASA Orbiter for everything)
+| Use | Size / line height | Letter spacing | Weight |
+|---|---|---|---|
+| Homepage, About, Contact hero h1 | 47 / 54 | -0.065em | 400 |
+| Project page title | 47 / 54 | -0.055em | 400 |
+| Card title, section h2, Next link | 25 / 28 (card), 25 / 30 (h2) | -0.05em | 400 |
+| Project lede | 25 / 34 | -0.04em | 400 |
+| Body | 18 / 26 | -0.02em | 400 |
+| Hero side lines | 18 / 24 | -0.02em | 500 |
+| Meta values, "Learn more" | 16 / 21 | -0.02em | 500 |
+| Top bar, footer | 16 / 20 | -0.035em | 500 |
+| Captions | 14 / 18 | -0.01em | 400 |
+| Labels and tags (uppercase) | 12 / 14 | 0.04em | 600 |
+
+Phones: hero and title 34 / 38, card title 20 / 23, lede 20 / 27, h2 22 / 26, body 16 / 23, caption 13 / 17, tags 11 / 13.
+
+### Layout
+- One breakpoint: 800px.
+- Column 1096px max: 1032 content + 32px each side (20px on phones). The top bar lines up with it.
+- Hero: 150px above the h1, 120px below (72 / 72 on phones).
+- Project page gaps and paddings come from Paper and shrink to 0.6× on phones.
+- Underlined links in content: 1px line, 3px offset.
+
+### Images and video
+- Panels and screenshots: 6px corners. Gray tiles: square corners.
+- Static images: no shadows, no device or browser frames.
+- Reels (Remotion) do use frames and shadows:
+  - Phone: body `#0B0B0B`, `box-shadow: 0 40px 80px -30px rgba(0,0,0,0.45), inset 0 0 0 2px #2A2A2A`.
+  - Browser window: `box-shadow: 0 0 0 1px rgba(0,0,0,0.08), 0 30px 60px -24px rgba(0,0,0,0.28)`.
+  - Print pieces (American Apparel): `0 0 0 1px rgba(0,0,0,0.06), 0 24px 50px -22px rgba(0,0,0,0.3)`.
+- Image files: 2× display width (max 2064px), JPG quality 84, WebP when transparent.
+- Video: H.264 MP4 with faststart, under about 600KB for card loops. Project videos `muted loop playsinline preload="metadata"`, no autoplay attribute.
+
+### Arrows
+Contact page markup, so Safari doesn't draw emoji arrows: `<span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span>` (→, internal) or `&#8599;&#65038;` (↗, leaves the site).
+
 ## Rollback
 
 - The site as it was before v3 is tagged **`pre-v3-live`** (commit 9ed00761) on GitHub. To put it back: `git push origin pre-v3-live:main --force` (only if Carlos asks).
