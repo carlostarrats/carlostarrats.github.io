@@ -1,0 +1,64 @@
+Frame "Project – Control – Desktop" (J8-0) 1440×3965
+  Frame "Nav" (KZ-0) 1032×68
+    Text "Carlos Tarrats" (L4-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (L0-0) 183×15
+      Text "Work" (L3-0) 35×15 "Work"
+      Text "About" (L2-0) 40×15 "About"
+      Text "Contact" (L1-0) 52×15 "Contact"
+  Frame "Header" (KK-0) 1032×313
+    Text "Control — An AI app …" (KY-0) 1032×54 "Control — An AI app that runs entirely on iPhone"
+    Frame "Meta" (KL-0) 1032×43
+      Frame "Frame" (KV-0) 200×43
+        Text "Role" (KX-0) 200×14 "Role"
+        Text "Designed and built i…" (KW-0) 200×21 "Designed and built it"
+      Frame "Frame" (KS-0) 200×43
+        Text "When" (KU-0) 200×14 "When"
+        Text "Jul – Sep 2025" (KT-0) 200×21 "Jul – Sep 2025"
+      Frame "Frame" (KP-0) 200×43
+        Text "Type" (KR-0) 200×14 "Type"
+        Text "iOS app · Free, open…" (KQ-0) 200×21 "iOS app · Free, open source"
+      Frame "Frame" (KM-0) 200×43
+        Text "Live" (KO-0) 200×14 "Live"
+        Text "App Store ↗" (KN-0) 200×21 "App Store ↗"
+  Frame "Lead image" (KG-0) 1032×700
+    Rectangle "Setup" (KJ-0) 280×608
+    Rectangle "Ring" (KI-0) 280×608
+    Rectangle "Chat" (KH-0) 280×608
+  Frame "Story" (K0-0) 1032×904
+    Text "Story title" (KF-0) 1032×30 "The story"
+    Frame "Premise / Reality" (K8-0) 1032×114
+      Frame "Frame" (KC-0) 504×114
+        Text "The premise" (KE-0) 504×14 "The premise"
+        Text "An AI app that runs …" (KD-0) 504×90 "An AI app that runs open-source models on the phone itself. "...
+      Frame "Frame" (K9-0) 504×114
+        Text "The reality" (KB-0) 504×14 "The reality"
+        Text "Small models can do …" (KA-0) 504×60 "Small models can do less than the plan needed. Over 234 comm"...
+    Frame "The plot" (K1-0) 1032×388
+      Frame "Frame" (K6-0) 504×20
+        Text "How it went" (K7-0) 504×14 "How it went"
+      Frame "Frame" (K2-0) 1032×354
+        Text "I wanted to learn fi…" (K5-0) 1032×68 "I wanted to learn firsthand what small local models can and "...
+        Text "It started bigger: s…" (K4-0) 1032×136 "It started bigger: speech input, avatars that reacted to you"...
+        Text "What shipped is text…" (K3-0) 1032×102 "What shipped is text only. Gemma 3 and Qwen3 handle conversa"...
+  Frame "Part 2" (S8-0) 1032×903
+    Frame "Part header" (SD-0) 1032×30
+      Frame "Frame" (SE-0) 504×30
+        Text "Control units and co…" (SF-0) 504×30 "Control units and colors"
+    Frame "Panel – orders" (S9-0) 1032×693
+      Frame "Panel – editor" (SA-0) 1032×693
+        Rectangle "Models" (SC-0) 260×565
+        Rectangle "Installing" (SB-0) 260×565
+        Rectangle "Installing" (SO-0) 260×565
+  Frame "Part 2" (JE-0) 1032×903
+    Frame "Part header" (JK-0) 1032×30
+      Frame "Frame" (JL-0) 504×30
+        Text "Models, downloaded o…" (JM-0) 504×30 "Models, downloaded once"
+    Frame "Panel – orders" (JF-0) 1032×693
+      Frame "Panel – editor" (JG-0) 1032×693
+        Rectangle "Models" (JJ-0) 260×565
+        Rectangle "Installing" (JI-0) 260×565
+  Frame "Next project" (J9-0) 1032×54
+    Frame "Frame" (JB-0) 412×54
+      Text "Next" (JD-0) 412×14 "Next"
+      Text "RankBee — How AI mod…" (JC-0) 412×30 "RankBee — How AI models see a brand"
+    Text "→" (JA-0) 22×30 "→"

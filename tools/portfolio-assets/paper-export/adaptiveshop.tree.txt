@@ -1,0 +1,74 @@
+Frame "Project – AdaptiveShop – Desktop" (8Q-0) 1440×5675
+  Frame "Nav" (8R-0) 1032×68
+    Text "Carlos Tarrats" (8S-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (8T-0) 183×15
+      Text "Work" (8U-0) 35×15 "Work"
+      Text "About" (8V-0) 40×15 "About"
+      Text "Contact" (8W-0) 52×15 "Contact"
+  Frame "Header" (8Y-0) 1032×313
+    Text "AdaptiveShop — A sim…" (8Z-0) 1032×54 "AdaptiveShop — A simpler way to sell online"
+    Frame "Meta" (90-0) 1032×43
+      Frame "Frame" (91-0) 200×43
+        Text "Role" (92-0) 200×14 "Role"
+        Text "Designed and built i…" (93-0) 200×21 "Designed and built it, solo"
+      Frame "Frame" (94-0) 200×43
+        Text "When" (95-0) 200×14 "When"
+        Text "4 months · [Year]" (96-0) 200×21 "4 months · [Year]"
+      Frame "Frame" (97-0) 200×43
+        Text "Type" (98-0) 200×14 "Type"
+        Text "Commerce platform" (99-0) 200×21 "Commerce platform"
+      Frame "Frame" (9A-0) 200×43
+        Text "Live" (9B-0) 200×14 "Live"
+        Text "adaptiveshop.ai ↗" (9C-0) 200×21 "adaptiveshop.ai ↗"
+  Frame "Lead image" (9E-0) 1032×700
+    Rectangle "Knitting company webpage" (9F-0) 896×560
+  Frame "Story" (9H-0) 1032×840
+    Text "Story title" (BZ-0) 1032×30 "The story"
+    Frame "Premise / Reality" (9I-0) 1032×84
+      Frame "Frame" (9J-0) 504×84
+        Text "The premise" (9K-0) 504×14 "The premise"
+        Text "A shop anyone could …" (9L-0) 504×60 "A shop anyone could open in an afternoon, that looks good be"...
+      Frame "Frame" (9M-0) 504×84
+        Text "The reality" (9N-0) 504×14 "The reality"
+        Text "Four months, one per…" (9O-0) 504×60 "Four months, one person, and every part of a real store: pay"...
+    Frame "The plot" (9Q-0) 1032×354
+      Frame "Frame" (9R-0) 504×20
+        Text "How it went" (9S-0) 504×14 "How it went"
+      Frame "Frame" (9T-0) 1032×320
+        Text "Most store builders …" (9U-0) 1032×68 "Most store builders hand a first-time seller a pile of decis"...
+        Text "I built it alone ove…" (9V-0) 1032×136 "I built it alone over four months with Claude Code. I starte"...
+        Text "It’s live at adaptiv…" (9W-0) 1032×68 "It’s live at adaptiveshop.ai. It costs under $30 a month to "...
+  Frame "Part 1" (9Y-0) 1032×1341
+    Frame "Part header" (9Z-0) 1032×30
+      Frame "Frame" (A0-0) 504×30
+        Text "A shop that looks go…" (A2-0) 504×30 "A shop that looks good on day one"
+    Frame "Panel – two shops" (AB-0) 1032×403
+      Frame "Frame" (AD-0) 1032×403
+        Rectangle "Woman with skincare products" (AE-0) 466×291
+        Rectangle "Elan Studio website" (AF-0) 466×291
+    Frame "Panel – Edit Shop" (AH-0) 1032×688
+      Frame "Frame" (AJ-0) 1032×688
+        Rectangle "Website customization" (AK-0) 896×560
+  Frame "Part 2" (AM-0) 1032×1626
+    Frame "Part header" (AN-0) 1032×30
+      Frame "Frame" (AO-0) 504×30
+        Text "Running the shop" (AQ-0) 504×30 "Running the shop"
+    Frame "Panel – orders" (AZ-0) 1032×688
+      Frame "Frame" (B1-0) 1032×688
+        Rectangle "Shop inventory management" (B2-0) 896×560
+    Frame "Panel – dashboard and inventory" (B4-0) 1032×688
+      Frame "Frame" (B6-0) 1032×688
+        Rectangle "Shop inventory page" (B8-0) 896×560
+  Frame "Part 3" (BA-0) 1032×613
+    Frame "Part header" (BB-0) 1032×30
+      Frame "Frame" (BC-0) 504×30
+        Text "Adaptive links" (BE-0) 504×30 "Adaptive links"
+    Frame "Panel – link setup and performance" (BN-0) 1032×403
+      Frame "Frame" (BP-0) 1032×403
+        Rectangle "Web page sections" (BQ-0) 466×291
+        Rectangle "Analytics dashboard" (BR-0) 466×291
+  Frame "Next project" (BT-0) 1032×54
+    Frame "Frame" (BU-0) 783×54
+      Text "Next" (BV-0) 783×14 "Next"
+      Text "DDS (DoD) — Modern p…" (BW-0) 783×30 "DDS (DoD) — Modern product design in high-security governmen"...
+    Text "→" (BX-0) 22×30 "→"

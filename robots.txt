@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://carlostarrats.github.io/sitemap.xml
-LLMs: https://carlostarrats.github.io/llms.txt
+Sitemap: https://tarrats.xyz/sitemap.xml
+LLMs: https://tarrats.xyz/llms.txt
+LLMs-full: https://tarrats.xyz/llms-full.txt
+Agents: https://tarrats.xyz/agents.md

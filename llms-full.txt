@@ -1,0 +1,632 @@
+# Carlos Tarrats
+
+> Product designer making complex systems feel clear, useful, and human. Based in Los Angeles. Works across product, brand, and code, and builds prototypes and shipped apps with AI-assisted development. Since 2021 most of his professional work is classified or confidential, so this site shows what he can share, not the limit of what he can do.
+
+Site: https://tarrats.xyz
+Full text of every project page: https://tarrats.xyz/llms-full.txt
+Notes for AI agents: https://tarrats.xyz/agents.md
+
+## About
+
+- Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work is classified.
+- Earlier: UI/UX lead at Sourceability (2021–2022), Design Director at ELOQUII (2016–2019), designer at Droga5 (2016), Senior Visual Designer at Amazon (2011–2015), graphic designer at American Apparel (2007–2011).
+- Ongoing: design advisor to LoCA (since 2020) and RankBee (since 2024).
+- Focus: 0 → 1 products, product strategy, complex workflows, design systems, visual direction, AI-assisted prototyping.
+
+# Project pages, full text
+
+## AdaptiveShop — A simpler way to sell online
+
+URL: https://tarrats.xyz/projects/adaptiveshop.html
+
+- Role: Designed and built it, solo
+- When: Since Oct 2025
+- Type: Commerce platform
+- Live: adaptiveshop.ai (https://www.adaptiveshop.ai)
+- Image: Knitting company webpage
+
+### The story
+
+**The premise:** A shop anyone could open in an afternoon, that looks good before they touch a setting.
+
+**The reality:** Four months, one person, and every part of a real store: payments, returns, security, legal.
+
+**How it went**
+
+Most store builders hand a first-time seller a pile of decisions before they’ve sold anything. I wanted to make the opposite: a shop that looks finished the moment you sign up.
+
+I built it alone over four months with Claude Code. I started with the parts nobody sees: sign-in, Stripe onboarding, checkout. The storefront came next, quiet and minimal, in the spirit of Everlane. Then everything a store needs before anyone trusts it with money: returns, refunds, MFA, twelve legal pages, and 264 end-to-end tests.
+
+It’s live at adaptiveshop.ai. It costs under $30 a month to run, so it pays for itself from its second or third customer.
+
+
+### A shop that looks good on day one
+
+- Image: Woman with skincare products
+- Image: Elan Studio website
+- Image: Website customization
+
+### Running the shop
+
+- Image: Shop inventory management
+- Image: Shop inventory page
+
+### Adaptive links
+
+- Image: Web page sections
+- Image: Analytics dashboard
+
+
+## DDS (DoD) — Modern product design in high-security government systems
+
+URL: https://tarrats.xyz/projects/dds.html
+
+- Role: Product design lead
+- When: Nearly 4 years, to Oct 2025
+- Type: Government · Classified
+- Live: Archived site (https://defensedigitalservice-org.github.io/dds-mil/)
+- Image: United States Capitol
+
+### The story
+
+**The premise:** Bring private-sector product design into the Department of Defense.
+
+**The reality:** Most of the work is classified, and DDS shut down in October 2025.
+
+**How it went**
+
+DDS brought engineers, designers and product people from the private sector into the Department of Defense. I spent nearly four years there as a lead designer, in product trios with a product manager and an engineer, on AI, cyber, operational tooling and digital infrastructure.
+
+Discovery meant going where the work happened. I traveled overseas to military bases to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
+
+I also led the design guild, the link between our designers and the DDS director. DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
+
+
+### How we worked
+
+- Image: Product trio model
+- Image: Webpage Our Values
+- Image: Design development process
+
+### The public work
+
+- Image: Cybersecurity summary
+- Image: Drone technology presentation
+
+### AI readiness
+
+- Image: AI page top
+- Image: AI readiness diagram
+
+
+## Surface Camera — A film camera for iPhone
+
+URL: https://tarrats.xyz/projects/surface-camera.html
+
+- Role: Designed and built it
+- When: Since July 2026
+- Type: iOS app
+- Live: surfacecamera.app (https://surfacecamera.app)
+- Image: Surface Camera: A film camera for iPhone
+- Image: Surface Camera: A film camera for iPhone
+- Image: Surface Camera: A film camera for iPhone
+
+### The story
+
+**The premise:** A camera that shows the film look in the viewfinder, before you take the photo.
+
+**The reality:** Built alone in about a month: nearly 500 commits in July 2026.
+
+**How it went**
+
+Surface is a camera, not a filter. You pick a film profile, one of four color and four black-and-white, and shoot through it.
+
+The surface of the photo is the point: blur you place and set by hand, and light leaks you can randomize until one lands. Exposure, focus peaking, flash, a timer and slow shutter stay close at hand.
+
+Everything is processed on the iPhone and saved to Apple Photos, with no accounts, ads or tracking. It’s on the App Store in eight languages.
+
+
+### In the camera
+
+- Image: Surface Camera screen: In the camera
+- Image: Surface Camera screen: In the camera
+- Image: Surface Camera screen: In the camera
+- Image: Surface Camera screen: In the camera
+- Image: Surface Camera screen: In the camera
+
+### In the editor
+
+- Image: Surface Camera screen: In the editor
+- Image: Surface Camera screen: In the editor
+- Image: Surface Camera screen: In the editor
+
+### App icons
+
+A fun extra: a set of app icons to choose from in Settings, from splatter paint to 8-bit hearts.
+
+- Image: Twenty of Surface Camera's app icons: Default, Splatter, Thread, Sunset, Sunrise, Sol, Halftone, Prism, Bokeh, Terrazzo, Nebula, Ink, Patch, Voyage, Sprinkles, Arcade, Notebook, Pop, Dial and 8-Bit
+
+
+## Lineform — Calm Markdown for Mac and iPhone
+
+URL: https://tarrats.xyz/projects/lineform.html
+
+- Role: Designed and built it
+- When: Since May 2026
+- Type: Mac and iPhone app · Free
+- Live: lineform.app (https://lineform.app/)
+- Image: Lineform: Calm Markdown for Mac and iPhone
+
+### The story
+
+**The premise:** A Mac and iPhone app for reading and editing Markdown that feels fast and calm, and leaves files where they are.
+
+**The reality:** A little over a week to the first release, built alone. It has kept growing since.
+
+**How it went**
+
+I wasn’t happy with TextEdit and wanted a Markdown editor that felt fast and easy to use. Lineform opens ordinary .md and .txt files and leaves them in Finder, iCloud Drive or Git. There is no account, no upload and no analytics.
+
+While building it I came across a Reddit thread from dyslexic readers about fonts and editor friction. That led to the reading controls: Atkinson Hyperlegible and OpenDyslexic, a reading ruler, line focus, spacing, and themes modeled on Apple Books.
+
+Then the focus shifted to the Markdown AI agents write: plans, specs, CLAUDE.md files that people skim as raw text in a terminal. The controls made for dyslexic readers turned out to be what that text needed too.
+
+
+### On iPhone, with your own AI
+
+- Image: Lineform screen: On iPhone, with your own AI
+- Image: Lineform screen: On iPhone, with your own AI
+- Image: Lineform screen: On iPhone, with your own AI
+- Image: Lineform screen: On iPhone, with your own AI
+- Image: Lineform screen: On iPhone, with your own AI
+- Image: Lineform screen: On iPhone, with your own AI
+
+### Reading, basics and export
+
+- Image: Lineform screen: Reading, basics and export
+- Image: Lineform screen: Reading, basics and export
+- Image: Lineform screen: Reading, basics and export
+
+### On the Mac
+
+- Image: Lineform screen: On the Mac
+- Image: Lineform screen: On the Mac
+
+
+## Control — An AI app that runs entirely on iPhone
+
+URL: https://tarrats.xyz/projects/control.html
+
+- Role: Designed and built it
+- When: Jul – Sep 2025
+- Type: iOS app · Free, open source
+- Live: App Store (https://apps.apple.com/us/app/control-llm-interface/id6752229004)
+- Image: Setup
+- Image: Ring
+- Image: Chat
+
+### The story
+
+**The premise:** An AI app that runs open-source models on the phone itself. No account, no server, nothing sent anywhere.
+
+**The reality:** Small models can do less than the plan needed. Over 234 commits, the plan got smaller.
+
+**How it went**
+
+I wanted to learn firsthand what small local models can and can’t do. Most AI apps needed an account and sent conversations to a server, and none were simple and free and fully on the phone.
+
+It started bigger: speech input, avatars that reacted to your voice, full PDF comprehension. Speech-to-text was unreliable at small model sizes, the avatars took processing the phone needed for inference, and PDFs became on-device summaries. Underneath is an Objective-C++ bridge to llama.cpp that streams tokens.
+
+What shipped is text only. Gemma 3 and Qwen3 handle conversation well; deep reasoning and long context break down fast. Conversations reset within 24 hours, and the source is public, so the privacy claim can be checked.
+
+
+### Control units and colors
+
+- Image: Models
+- Image: Installing
+- Image: Installing
+
+### Models, downloaded once
+
+- Image: Models
+- Image: Installing
+
+
+## RankBee — How AI models see a brand
+
+URL: https://tarrats.xyz/projects/rankbee.html
+
+- Role: Design advisor
+- When: 2024 – now
+- Type: B2B SaaS · Startup
+- Live: rankbee.ai (https://rankbee.ai)
+- Image: Overview
+
+### The story
+
+**The premise:** When someone asks ChatGPT for a recommendation, the answer a brand gets matters the way search ranking once did.
+
+**The reality:** There was never data to go on. We tried things quickly and kept what held up.
+
+**How it went**
+
+I started with RankBee in 2024, when it was an angel-backed team of five in London. It didn’t raise enough to keep everyone or get into the accelerators it wanted, so now it’s the founder and me. It’s profitable, and it works well enough for him to keep pushing.
+
+It’s a design advisor role. We talk things out, I try something, and I hand it to him. Now that AI does more of the building, it’s mostly talking ideas through every so often.
+
+The hard part was showing data most marketers had never seen: how a brand comes across in several AI models, how it does prompt by prompt, and how it compares with competitors, when “ranking” is no longer a fixed spot on a results page. These screens are the latest iteration.
+
+
+### Coverage and competitors
+
+- Image: Attributes
+- Image: Competitors
+
+### What to do about it
+
+- Image: Recommendations
+- Image: RankBee AI
+
+### One bill, a limit for each client
+
+- Image: Recommendations
+- Image: RankBee AI
+
+
+## Eloquii — Redesigning plus-size fashion commerce
+
+URL: https://tarrats.xyz/projects/eloquii.html
+
+- Role: Design Director
+- When: 2016–2019
+- Type: Web + iOS · Brand
+- Image: Fashion website layout
+Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
+
+We started with customer interviews, observation and personas. Many of our customers didn’t think fashion was for them, because most clothes aren’t made for plus-size women. So the type and language had to read as fashion without scaring off someone new.
+
+The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. Brand got space, and marketing could launch campaigns without engineering. Walmart later acquired the company.
+
+
+### A homepage for everyday and for big days
+
+Most days the homepage stacked several stories, and each slot could hold one wide image or up to three cards. On takeover and sale days a single image ran across instead, so the people who came back every day for the fashion could tell something important was happening.
+
+- Image: Everyday
+- Image: Launch day: one image across
+Desktop worked the same way. On an everyday homepage the hero is one banner, with a separate smaller image beside it. On a big day one image runs across the whole hero.
+
+- Image: Eloquii phone screens
+One image across could carry two, three or four shop links, so a single shoot could point to up to four categories. On mobile the links stack as buttons.
+
+- Image: Fashion website screenshots
+The promo bar used to be a graphic. We rebuilt it so the business team could run one, two or three messages and change offers themselves. On mobile it shows one rotating message.
+
+- Image: Online clothing catalog
+- Image: Eloquii webpage
+- Image: Online shopping page
+
+### Shopping, start to finish
+
+- Image: Quick shop
+- Image: Bag
+- Image: Product page: sold-out items get a waitlist and email signup
+- Image: 1. Bag
+- Image: 2. Sign in or check out as a guest
+- Image: 3. Shipping
+- Image: 4. Payment
+- Image: 5. Order confirmation
+- Image: 6. Order details
+
+### Category pages with room for brand
+
+Category pages were built from modules, so editorial images could sit in the product grid when a page needed them. Collaborations like Draper James and Jason Wu ran in context, part of a push across the whole site to give the brand more chances to shine.
+
+- Image: Women's fashion webpage
+- Image: Eloquii clothing page
+- Image: Women's dress collection
+
+### Account, service and stores
+
+- Image: Webpage layout
+- Image: Order history webpage
+- Image: Order tracking page
+- Image: Clothing store webpage
+- Image: Black size chart
+- Image: Eloquiii clothing brand
+- Image: Clothing store sign-up form
+- Image: Online clothing store page
+
+### The iOS app
+
+- Image: Smiling woman on phone
+- Image: Mobile fashion app
+
+### Email
+
+- Image: Eloquii promotional ad
+- Image: Young woman in coat
+- Image: Pink and black fashion
+
+### Catalogs
+
+- Image: Swimsuit magazine spread
+- Image: Floral dress women
+- Image: Red dress models
+- Image: Fashion magazine spread
+- Image: Eloquil woman
+- Image: Two women posing
+- Image: ELOQUII promotional flyer
+- Image: Fashion blazer spread
+- Image: Woman with fabric swatches
+- Image: Two women dresses
+- Image: Fashion catalog spread
+- Image: Women in different tops
+- Image: Women in dresses
+
+### Leading design
+
+Eloquii wasn’t a design-led company when I joined, so a lot of the job was winning people over. I presented the work to senior leadership and partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
+
+I hired, managed and mentored a team of up to four designers and ran critique. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
+
+
+## LoCA — Local art you can buy off the wall
+
+URL: https://tarrats.xyz/projects/loca.html
+
+- Role: Design advisor
+- When: Since 2020
+- Type: Marketplace · Bootstrapped
+- Status: In development
+- Image: Home
+
+### The story
+
+**The premise:** See a piece you like in a coffee shop, scan its code, and buy it right off the wall.
+
+**The reality:** Three different people had to say yes: the artist, the space, and the buyer.
+
+**How it went**
+
+Buying art is intimidating, and artists rarely sell outside galleries. I’ve worked with LoCA since 2020, in an advisory role, on the experience and the interface, and on the e-commerce side: how pages are structured and how people move through buying.
+
+I mapped the journeys for artists, spaces and buyers, and designed the purchase flow and onboarding. Each artwork’s QR code links to its listing, so finding a piece starts in a real room instead of a search box. Artist sign-up went from several forms to one guided flow.
+
+LoCA is bootstrapped and growing slowly, from Seattle to Chicago. The site shown here is its newest iteration; the engineering is still underway.
+
+
+### For artists and spaces
+
+- Image: For artists
+- Image: For businesses
+
+### From the wall to checkout
+
+- Image: Artist page
+- Image: Artwork page
+
+
+## American Apparel — Print for stores worldwide
+
+URL: https://tarrats.xyz/projects/american-apparel.html
+
+- Role: Graphic designer
+- When: 2007–2011
+- Type: Print · Brand
+For four years I was a graphic designer on American Apparel’s small in-house team. At its height the company had more than 280 stores in 20 countries, and we made the print for them: posters, flyers, catalogs, packaging, in-store signs and advertising.
+
+The people I worked with were insanely talented, and I learned a lot about design there. Here is some of the work.
+
+
+### Posters and flyers
+
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+- Image: American Apparel print work: Posters and flyers
+
+### Catalogs
+
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+- Image: American Apparel print work: Catalogs
+
+
+## Frank — Local-first feedback for unfinished work
+
+URL: https://tarrats.xyz/projects/frank.html
+
+- Role: Designed and built it
+- When: Spring 2026
+- Type: Developer tool · Free
+- Live: GitHub (https://github.com/carlostarrats/frank)
+- Image: Home
+
+### The story
+
+**The premise:** A local, easy way to get feedback on unfinished work, for small builders who don’t want to live inside big SaaS tools.
+
+**The reality:** It started as a terminal helper for rough wireframes. Sharing those frames turned out to be the interesting problem.
+
+**How it went**
+
+You start Frank from the terminal and it opens in the browser on your machine. Point it at a URL, drop in a PDF or an image, or start a canvas, then click anything to leave a comment. Comments on a page stay attached through refactors.
+
+Each comment gets approved or dismissed, and a project brief tells the AI what you’re trying to build, not just a list of notes. Feedback goes to Claude or Cursor over MCP, as a prompt on the clipboard, or as an export.
+
+Everything stays in ~/.frank on your machine. No accounts, no telemetry, and Frank makes no AI calls of its own. Sharing is opt-in and goes through a backend you host.
+
+
+### Canvas
+
+- Image: Canvas editing
+- Image: Canvas comments
+
+### Comments on a live page
+
+- Image: URL review
+
+
+## Kikoff — A store people want to buy from
+
+URL: https://tarrats.xyz/projects/kikoff.html
+
+- Role: Product designer
+- When: Spring 2021
+- Type: Research prototype
+- Status: Paused before launch
+- Image: Final direction
+
+### The story
+
+**The premise:** Kikoff builds credit through small digital purchases. The store behind them should be worth buying from.
+
+**The reality:** 40% of new users dropped off at the store. They found the ebooks boring and had no time to read.
+
+**How it went**
+
+Kikoff lets people build credit through low-cost purchases that count as recurring payments. The ebook store existed mostly to make that work. I was one of two designers; we each owned different concepts and compared them together.
+
+I led discovery through user interviews and stakeholder conversations. People wanted answers that applied to them, not general knowledge, and a sense of progress reading didn’t give them. We prototyped three directions, a conversational guide, quizzes, and modular content, and tested each with real users.
+
+The conversational guide met needs best but wasn’t enough on its own, so the final direction combined it with quizzes and multi-format modules. The project was paused before shipping because of payment infrastructure. The Kikoff Store has since grown from ebooks into e-courses.
+
+
+### Early thinking
+
+- Image: Chat flows
+- Image: Quiz screens
+
+### From testing to three directions
+
+- Image: Interview learnings
+- Image: Academy Goals Gym

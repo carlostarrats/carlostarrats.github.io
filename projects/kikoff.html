@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, follow">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://carlos-chat-proxy.vercel.app;">
-  <title>Kikoff — Carlos Tarrats</title>
-  <meta name="description" content="Kikoff: Reimagining a credit-building marketplace to drive engagement through interactive, modular learning experiences">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self';">
+  <title>Kikoff — A store people want to buy from · Carlos Tarrats</title>
+  <meta name="description" content="Kikoff: A store people want to buy from. Kikoff builds credit through small digital purchases.">
 
   <!-- Canonical -->
   <link rel="canonical" href="https://tarrats.xyz/projects/kikoff.html">
@@ -16,8 +15,8 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Kikoff — Carlos Tarrats">
-  <meta property="og:description" content="Kikoff: Reimagining a credit-building marketplace to drive engagement through interactive, modular learning experiences">
+  <meta property="og:title" content="Kikoff — A store people want to buy from · Carlos Tarrats">
+  <meta property="og:description" content="Kikoff: A store people want to buy from. Kikoff builds credit through small digital purchases.">
   <meta property="og:url" content="https://tarrats.xyz/projects/kikoff.html">
   <meta property="og:image" content="https://tarrats.xyz/images/social.jpg?v=4">
   <meta property="og:image:secure_url" content="https://tarrats.xyz/images/social.jpg?v=4">
@@ -28,434 +27,152 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kikoff — Carlos Tarrats">
-  <meta name="twitter:description" content="Kikoff: Reimagining a credit-building marketplace to drive engagement through interactive, modular learning experiences">
+  <meta name="twitter:title" content="Kikoff — A store people want to buy from · Carlos Tarrats">
+  <meta name="twitter:description" content="Kikoff: A store people want to buy from. Kikoff builds credit through small digital purchases.">
   <meta name="twitter:image" content="https://tarrats.xyz/images/social.jpg?v=4">
   <meta name="twitter:image:alt" content="Screenshots of Carlos Tarrats’s product design work, including an online storefront, mobile apps, and an ecommerce dashboard.">
 
+  <link rel="preload" href="../fonts/TASAOrbiter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="../fonts/TASAOrbiter-Medium.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../styles.css?v=20261203-home-v8">
+  <link rel="stylesheet" href="../project.css?v=20261204-pp6">
 
-  <script>
-    (function(){var t=sessionStorage.getItem('siteTheme');if(t&&t!=='default')document.documentElement.setAttribute('data-theme',t);})();
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Kikoff",
+    "headline": "Kikoff — A store people want to buy from",
+    "description": "Kikoff: A store people want to buy from. Kikoff builds credit through small digital purchases.",
+    "url": "https://tarrats.xyz/projects/kikoff.html",
+    "image": "https://tarrats.xyz/images/social.jpg?v=4",
+    "author": {
+      "@type": "Person",
+      "name": "Carlos Tarrats",
+      "url": "https://tarrats.xyz/"
+    }
+  }
   </script>
-  <link rel="stylesheet" href="../styles.css?v=20260916-captions">
 </head>
-<body>
+<body class="pp">
   <header class="top-bar">
-    <div class="top-bar__colors" role="group" aria-label="Theme colors">
-      <button class="top-bar__swatch top-bar__swatch--default active" data-theme="default" aria-label="Default dark theme" aria-pressed="true"></button>
-      <button class="top-bar__swatch" data-theme="peach" aria-label="Peach theme" aria-pressed="false"></button>
-      <button class="top-bar__swatch" data-theme="pink" aria-label="Pink theme" aria-pressed="false"></button>
-      <button class="top-bar__swatch" data-theme="mint" aria-label="Mint theme" aria-pressed="false"></button>
-      <button class="top-bar__swatch" data-theme="yellow" aria-label="Yellow theme" aria-pressed="false"></button>
-      <button class="top-bar__swatch" data-theme="lavender" aria-label="Lavender theme" aria-pressed="false"></button>
-    </div>
-    <button class="chat-trigger" id="chat-trigger" aria-label="Open chat with Carlos"><img src="../images/carlos-avatar.png" alt="" class="chat-trigger__avatar"><span>Carlos LLM<span class="chat-trigger__suffix">: Ask me things</span></span></button>
-  </header>
-  <script>
-    (function() {
-      var swatches = document.querySelectorAll('.top-bar__swatch');
-      var saved = sessionStorage.getItem('siteTheme') || 'default';
-      swatches.forEach(function(s) {
-        if (s.getAttribute('data-theme') === saved) {
-          s.classList.add('active');
-          s.setAttribute('aria-pressed', 'true');
-        } else {
-          s.classList.remove('active');
-          s.setAttribute('aria-pressed', 'false');
-        }
-        s.addEventListener('click', function() {
-          var theme = this.getAttribute('data-theme');
-          swatches.forEach(function(el) { el.classList.remove('active'); el.setAttribute('aria-pressed', 'false'); });
-          this.classList.add('active');
-          this.setAttribute('aria-pressed', 'true');
-          if (theme === 'default') {
-            document.documentElement.removeAttribute('data-theme');
-            sessionStorage.removeItem('siteTheme');
-          } else {
-            document.documentElement.setAttribute('data-theme', theme);
-            sessionStorage.setItem('siteTheme', theme);
-          }
-        });
-      });
-    })();
-  </script>
-
-  <!-- Preloader -->
-  <div class="preloader" id="preloader" role="status" aria-label="Loading">
-    <div class="preloader__spinner"></div>
-  </div>
-  <script>
-    (function() {
-      var preloader = document.getElementById('preloader');
-      if (preloader) preloader.style.display = 'none';
-    })();
-  </script>
-
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-  <div class="detail-page detail-page--kikoff">
-    <nav class="detail-nav">
-      <a href="../index.html" class="back-link" aria-label="Back to homepage">Back</a>
+    <a class="site-name" href="../index.html" aria-label="Carlos Tarrats — Work">Carlos Tarrats</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html" class="is-section" aria-current="true">Work</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
     </nav>
-
-    <article id="main-content" class="content-card">
-      <header class="project-header">
-        <div class="project-header__title">
-          <span class="project-header__title-name project-header__title-name--kikoff">Kikoff</span><span class="project-header__title-dash"> —</span> Reimagining a credit-building marketplace to drive engagement through interactive, modular learning experiences
-        </div>
-
-        <div class="project-header__description">
-          <p>Kikoff's ebook store existed to power a credit-building mechanism, not to be useful. After signup, 40% of users dropped off because the content felt irrelevant and passive, something to click past, not return to.</p>
-          <p>Through user interviews, prototyping, and testing, I explored conversational learning, quiz-based modules, and modular content systems to make the marketplace worth using. The work validated strong user interest in interactive formats but was paused before shipping due to payment infrastructure constraints.</p>
+  </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <main id="main-content" class="pp-main">
+    <article class="pp-col">
+      <header class="pp-col" style="--gap:40px;--pt:120px;--pb:56px;width:100%">
+        <h1 class="pp-title" style="width:100%">Kikoff <span class="pp-muted">— A store people want to buy from</span></h1>
+        <div class="pp-row pp-meta" style="--gap:56px;width:100%">
+          <div class="pp-col" style="--gap:8px;flex:0 1 200px;min-width:0;--w:200px">
+            <p class="pp-label">Role</p>
+            <p class="pp-value">Product designer</p>
+          </div>
+          <div class="pp-col" style="--gap:8px;flex:0 1 200px;min-width:0;--w:200px">
+            <p class="pp-label">When</p>
+            <p class="pp-value">Spring 2021</p>
+          </div>
+          <div class="pp-col" style="--gap:8px;flex:0 1 200px;min-width:0;--w:200px">
+            <p class="pp-label">Type</p>
+            <p class="pp-value">Research prototype</p>
+          </div>
+          <div class="pp-col" style="--gap:8px;flex:0 1 200px;min-width:0;--w:200px">
+            <p class="pp-label">Status</p>
+            <p class="pp-value">Paused before launch</p>
+          </div>
         </div>
       </header>
-
-      <div class="view-toggle" role="tablist" aria-label="View mode">
-        <button class="view-toggle__btn active" data-view="visual" role="tab" id="tab-visual" aria-selected="true" aria-controls="project-visual">Visual</button>
-        <button class="view-toggle__btn" data-view="text" role="tab" id="tab-text" aria-selected="false" aria-controls="project-text">Text</button>
-      </div>
-
-      <section class="project-images" id="project-visual" role="tabpanel" aria-labelledby="tab-visual">
-        <!-- 1 - single image -->
-        <div class="project-images__img-wrap">
-          <img class="project-images__item" src="../images/kikoff/detail-kikoff-1.jpg" alt="Kikoff marketplace design exploration">
-          <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
-        </div>
-
-        <!-- 2 and 3 on a row -->
-        <div class="project-images__grid">
-          <div class="project-images__img-wrap" data-caption-title="Explore different kinds of guidance" data-caption="Early conversation models compare one-off answers, ongoing programs and guided advice, exploring how financial education could feel more personal.">
-            <img class="project-images__item" src="../images/kikoff/detail-kikoff-2.jpg" alt="Kikoff user research findings">
-            <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
+      <section class="pp-row pp-panel" style="--pt:94px;--pr:68px;--pb:94px;--pl:68px;align-items:center;justify-content:center;width:100%">
+        <img class="pp-img pp-img--fill" src="../images/kikoff/v3/kikoff-01.jpg" alt="Final direction" width="896" height="512" fetchpriority="high" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/512;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+      </section>
+      <section class="pp-col" style="--gap:56px;--pt:120px;--pb:140px;width:100%">
+        <h2 class="pp-h2">The story</h2>
+        <div class="pp-row" style="--gap:24px;width:100%">
+          <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
+            <p class="pp-label">The premise</p>
+            <p class="pp-h2">Kikoff builds credit through small digital purchases. The store behind them should be worth buying from.</p>
           </div>
-          <div class="project-images__img-wrap" data-caption-title="Turn a conversation into a next step" data-caption="The flow connects onboarding and questions to suggested resources and action items, giving the interaction a purpose beyond reading.">
-            <img class="project-images__item" src="../images/kikoff/detail-kikoff-3.jpg" alt="Kikoff content strategy">
-            <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
+          <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
+            <p class="pp-label">The reality</p>
+            <p class="pp-h2">40% of new users dropped off at the store. They found the ebooks boring and had no time to read.</p>
           </div>
         </div>
-
-        <!-- 4 and 5 on a row -->
-        <div class="project-images__grid">
-          <div class="project-images__img-wrap" data-caption-title="Make the conversational idea tangible" data-caption="The Ask Jane prototype combines questions, responses and learning material so the team could test how a guided exchange felt in practice.">
-            <img class="project-images__item" src="../images/kikoff/detail-kikoff-4.jpg" alt="Kikoff interactive learning module">
-            <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
+        <div class="pp-col" style="--gap:14px;width:100%">
+          <div class="pp-col" style="--pt:6px;width:100%;max-width:504px;--w:504px">
+            <p class="pp-label">How it went</p>
           </div>
-          <div class="project-images__img-wrap" data-caption-title="Compare what worked across formats" data-caption="Interview notes bring reactions to chat, quizzes and video together, helping identify which parts of each direction were worth carrying forward.">
-            <img class="project-images__item" src="../images/kikoff/detail-kikoff-5.jpg" alt="Kikoff quiz-based engagement">
-            <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
+          <div class="pp-col" style="--gap:24px;width:100%">
+            <p class="pp-lede">Kikoff lets people build credit through low-cost purchases that count as recurring payments. The ebook store existed mostly to make that work. I was one of two designers; we each owned different concepts and compared them together.</p>
+            <p class="pp-lede">I led discovery through user interviews and stakeholder conversations. People wanted answers that applied to them, not general knowledge, and a sense of progress reading didn’t give them. We prototyped three directions, a conversational guide, quizzes, and modular content, and tested each with real users.</p>
+            <p class="pp-lede">The conversational guide met needs best but wasn’t enough on its own, so the final direction combined it with quizzes and multi-format modules. The project was paused before shipping because of payment infrastructure. The Kikoff Store has since grown from ebooks into e-courses.</p>
           </div>
-        </div>
-
-        <!-- 6 -->
-        <div class="project-images__img-wrap" data-caption-title="Learn through participation" data-caption="The homebuyer concept combines short lessons, questions and calculators, exploring a more active alternative to a static ebook.">
-          <img class="project-images__item" src="../images/kikoff/detail-kikoff-6.jpg" alt="Kikoff modular content system">
-          <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
-        </div>
-
-        <!-- 7 and 8 on a row -->
-        <div class="project-images__grid">
-          <div class="project-images__img-wrap" data-caption-title="Organize the next round of concepts" data-caption="The concept map connects ideas such as Academy, Gym and Advisors, translating research into distinct marketplace directions to explore.">
-            <img class="project-images__item" src="../images/kikoff/detail-kikoff-7.jpg" alt="Kikoff conversational learning">
-            <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
-          </div>
-          <div class="project-images__img-wrap" data-caption-title="Test different paths to progress" data-caption="Academy, Goals and Gym wireframes compare courses, personal guidance and practice within the same credit-building marketplace.">
-            <img class="project-images__item" src="../images/kikoff/detail-kikoff-8.jpg" alt="Kikoff prototype iteration">
-            <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
-          </div>
-        </div>
-
-        <!-- 9 -->
-        <div class="project-images__img-wrap" data-caption-title="Bring content and guidance together" data-caption="The refined screens connect course discovery, a clear syllabus and suggested advisors, combining structured learning with a more personal experience.">
-          <img class="project-images__item" src="../images/kikoff/detail-kikoff-9.jpg" alt="Kikoff design validation">
-          <button class="project-images__expand" aria-label="Enlarge image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button>
         </div>
       </section>
-
-      <section class="project-text" id="project-text" role="tabpanel" aria-labelledby="tab-text">
-        <div class="project-text__section">
-          <h2 class="project-text__heading">My Role</h2>
-          <p class="project-text__body">I was one of two designers working collaboratively on the marketplace exploration. Each of us owned different concepts and examples, then worked together to compare approaches and shape the overall direction.</p>
+      <section class="pp-col" style="--gap:40px;--pb:140px;width:100%">
+        <div class="pp-row" style="--gap:24px;width:100%">
+          <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
+            <h2 class="pp-h2">Early thinking</h2>
+          </div>
         </div>
-        <div class="project-text__section">
-          <h3 class="project-text__heading">Problem</h3>
-          <p class="project-text__body">Kikoff lets users build credit through low-cost digital purchases that count as recurring payments. But the existing ebook store functioned mainly as a placeholder to enable that mechanism, not to be useful on its own. After signup, 40% of users dropped off at the store. Research showed users found the ebooks boring, didn't have time to read, wanted relevant answers rather than generic knowledge, and wanted a sense of progress that reading alone didn't provide. The brief was to transform a compliance-driven utility into a marketplace users actually want to use, without breaking the credit-building model.</p>
-        </div>
-        <div class="project-text__section">
-          <h3 class="project-text__heading">Process</h3>
-          <p class="project-text__body">I led discovery through user interviews and stakeholder conversations to understand the gap between function and engagement. From those insights, I explored three product directions: a conversational chatbot-style interface that personalized financial education, quiz-based modules that delivered insights through action, and a modular content system to replace the static ebook model. Each concept was prototyped and tested with real users. Testing revealed strong interest in the conversational approach for its personal feel, but also surfaced concerns about too much text and structured limitations.</p>
-        </div>
-        <div class="project-text__section">
-          <h3 class="project-text__heading">Solution</h3>
-          <p class="project-text__body">I synthesized feedback from each round and combined the strongest elements: the personalization of the chatbot, the engagement of quiz-based learning, and the flexibility of modular content categories. User testing showed the chatbot met user needs best but still wasn't enough on its own, so I took the strongest elements from the other directions to round out the experience. The refined direction introduced multi-format content modules, a lightweight conversational prototype, and interactive quiz experiences, all balanced against credit-building compliance requirements.</p>
-        </div>
-        <div class="project-text__section">
-          <h3 class="project-text__heading">Outcome</h3>
-          <p class="project-text__body">The project was paused before shipping due to payment infrastructure constraints. However, the work validated user interest in interactive, meaningful purchases and produced a prototype library of three distinct marketplace models tested with real users. The research and design work established a clear direction for the product's evolution and informed the company's future roadmap for higher-value engagement loops. The Kikoff Store has since expanded from ebooks into e-courses covering personal finance, career skills, and other topics, aligning with what the research surfaced about users wanting varied, engaging content formats. The company went on to raise $30M in Series B funding and was named the top credit-building app of 2025.</p>
+        <div class="pp-col" style="--gap:14px;width:100%">
+          <div class="pp-row pp-panel" style="--gap:20px;--pt:56px;--pr:40px;--pb:56px;--pl:40px;align-items:center;justify-content:center;width:100%">
+            <img class="pp-img pp-img--fill" src="../images/kikoff/v3/kikoff-02.jpg" alt="Chat flows" width="466" height="266" loading="lazy" decoding="async" style="flex:0 1 466px;min-width:0;--w:466px;aspect-ratio:466/266;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            <img class="pp-img pp-img--fill" src="../images/kikoff/v3/kikoff-03.jpg" alt="Quiz screens" width="466" height="266" loading="lazy" decoding="async" style="flex:0 1 466px;min-width:0;--w:466px;aspect-ratio:466/266;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+          </div>
         </div>
       </section>
+      <section class="pp-col" style="--gap:40px;--pb:140px;width:100%">
+        <div class="pp-row" style="--gap:24px;width:100%">
+          <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
+            <h2 class="pp-h2">From testing to three directions</h2>
+          </div>
+        </div>
+        <div class="pp-col" style="--gap:14px;width:100%">
+          <div class="pp-row pp-panel" style="--pt:64px;--pr:40px;--pb:64px;--pl:40px;align-items:center;justify-content:center;width:100%">
+            <img class="pp-img pp-img--fill" src="../images/kikoff/v3/kikoff-04.jpg" alt="Interview learnings" width="896" height="512" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/512;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+          </div>
+        </div>
+        <div class="pp-col" style="--gap:14px;width:100%">
+          <div class="pp-row pp-panel" style="--pt:64px;--pr:40px;--pb:64px;--pl:40px;align-items:center;justify-content:center;width:100%">
+            <img class="pp-img pp-img--fill" src="../images/kikoff/v3/kikoff-05.jpg" alt="Academy Goals Gym" width="896" height="512" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/512;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+          </div>
+        </div>
+      </section>
+        <a class="pp-next" href="adaptiveshop.html">
+          <span class="pp-next__copy">
+            <span class="pp-label">Next</span>
+            <span class="pp-h2">AdaptiveShop <span class="pp-muted">— A simpler way to sell online</span></span>
+          </span>
+          <span class="pp-next__arrow text-arrow" aria-hidden="true">&#8594;&#65038;</span>
+        </a>
     </article>
+  </main>
 
-    <footer class="detail-footer">
-      <p class="body">&copy; 2026</p>
-    </footer>
-  </div>
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      // View toggle with crossfade
-      var toggleBtns = document.querySelectorAll('.view-toggle__btn');
-      var detailPage = document.querySelector('.detail-page');
-      var images = document.querySelector('.project-images');
-      var textSection = document.querySelector('.project-text');
-      var isAnimating = false;
-      toggleBtns.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          if (this.classList.contains('active') || isAnimating) return;
-          isAnimating = true;
-          var goingToText = this.getAttribute('data-view') === 'text';
-          var outgoing = goingToText ? images : textSection;
-          var incoming = goingToText ? textSection : images;
-          toggleBtns.forEach(function(b) {
-            b.classList.remove('active');
-            b.setAttribute('aria-selected', 'false');
-          });
-          this.classList.add('active');
-          this.setAttribute('aria-selected', 'true');
-          outgoing.style.opacity = '0';
-          setTimeout(function() {
-            if (goingToText) {
-              detailPage.classList.add('is-text-mode');
-            } else {
-              detailPage.classList.remove('is-text-mode');
-            }
-            incoming.style.opacity = '0';
-            void incoming.offsetHeight;
-            incoming.style.opacity = '1';
-            setTimeout(function() {
-              outgoing.style.opacity = '';
-              incoming.style.opacity = '';
-              isAnimating = false;
-            }, 200);
-          }, 100);
-        });
-      });
+  <footer class="home-footer">
+    <p>© 2026</p>
+  </footer>
 
-      // Handle image loading
-      document.querySelectorAll('.project-images__item').forEach(function(img) {
-        if (img.complete) {
-          img.classList.add('is-loaded');
-        } else {
-          img.addEventListener('load', function() {
-            img.classList.add('is-loaded');
-          });
-        }
-      });
-
-      // Handle video loading
-      function playProjectVideo(video) {
-        var playPromise = video.play();
-        if (playPromise !== undefined) {
-          playPromise.catch(function() {});
-        }
-      }
-
-      document.querySelectorAll('.project-images__video').forEach(function(container) {
-        var video = container.querySelector('video');
-        if (video) {
-          if (video.readyState >= 3) {
-            container.classList.add('is-loaded');
-          } else {
-            video.addEventListener('canplay', function() {
-              container.classList.add('is-loaded');
-            });
-          }
-          if (video.hasAttribute('controls')) return;
-          if (!('IntersectionObserver' in window)) {
-            playProjectVideo(video);
-            return;
-          }
-          var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-              if (entry.isIntersecting) {
-                playProjectVideo(video);
-              } else {
-                video.pause();
-              }
-            });
-          }, { rootMargin: '400px 0px', threshold: 0.01 });
-          observer.observe(container);
-        }
-      });
-    });
-  </script>
-  <!-- Chat Panel -->
-  <div class="chat-overlay" id="chat-overlay">
-      <div class="chat-panel" id="chat-panel" role="dialog" aria-label="Chat with Carlos" aria-modal="true" aria-describedby="chat-welcome-hint">
-        <button class="chat-close" id="chat-close" aria-label="Close chat">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
-        <div class="chat-actions">
-          <button class="chat-action" id="chat-reset" aria-label="Reset chat">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
-          </button>
-        </div>
-        <div class="chat-messages" id="chat-messages" role="log" aria-live="polite">
-          <div class="chat-welcome" id="chat-welcome">
-            <p class="chat-welcome__text"><img src="../images/carlos-avatar.png" alt="" class="chat-welcome__avatar">Hey, ask away.</p>
-            <p class="chat-welcome__hint" id="chat-welcome-hint">Ask me anything or try one of these:</p>
-            <div class="chat-starters" id="chat-starters">
-              <button class="chat-starter">What was the Kikoff redesign about?</button>
-              <button class="chat-starter">How did you address the 40% dropoff?</button>
-              <button class="chat-starter">What design directions did you explore?</button>
-              <button class="chat-starter">What happened after the project paused?</button>
-            </div>
-          </div>
-        </div>
-        <div class="chat-input-area">
-          <div class="chat-input-wrap">
-            <input type="text" class="chat-input" id="chat-input" placeholder="Carlos LLM" aria-label="Type a message" maxlength="500" autocomplete="off">
-            <button class="chat-send" id="chat-send" aria-label="Send message" disabled>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-  </div>
-  <script>
-    (function() {
-      var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
-      var trigger = document.getElementById('chat-trigger');
-      var overlay = document.getElementById('chat-overlay');
-      var closeBtn = document.getElementById('chat-close');
-      var messagesEl = document.getElementById('chat-messages');
-      var welcomeEl = document.getElementById('chat-welcome');
-      var startersEl = document.getElementById('chat-starters');
-      var input = document.getElementById('chat-input');
-      var sendBtn = document.getElementById('chat-send');
-      var messages = [];
-      var isLoading = false;
-      var pageContext = (function() { var parts = []; var t = document.querySelector('.project-header__title'); if (t) parts.push(t.textContent.trim()); document.querySelectorAll('.project-header__description p').forEach(function(p) { parts.push(p.textContent.trim()); }); document.querySelectorAll('.project-text__section').forEach(function(s) { parts.push(s.textContent.trim()); }); return parts.join('\n\n'); })();
-      function openChat() { overlay.classList.add('is-open'); document.body.style.overflow = 'hidden'; input.focus(); }
-      var welcomeHTML = messagesEl.innerHTML;
-      function closeChat() { overlay.classList.remove('is-open'); document.body.style.overflow = ''; messages = []; isLoading = false; messagesEl.innerHTML = welcomeHTML; welcomeEl = document.getElementById('chat-welcome'); startersEl = document.getElementById('chat-starters'); if (startersEl) { startersEl.querySelectorAll('.chat-starter').forEach(function(btn) { btn.addEventListener('click', function() { sendMessage(btn.textContent); }); }); } input.value = ''; sendBtn.disabled = true; }
-      trigger.addEventListener('click', openChat);
-      closeBtn.addEventListener('click', closeChat);
-      overlay.addEventListener('click', function(e) { if (e.target === overlay) closeChat(); });
-      document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && overlay.classList.contains('is-open')) { closeChat(); trigger.focus(); return; } if (e.key === 'Tab' && overlay.classList.contains('is-open')) { var focusable = document.getElementById('chat-panel').querySelectorAll('button:not([disabled]), input:not([disabled])'); var first = focusable[0]; var last = focusable[focusable.length - 1]; if (e.shiftKey) { if (document.activeElement === first) { e.preventDefault(); last.focus(); } } else { if (document.activeElement === last) { e.preventDefault(); first.focus(); } } } });
-      input.addEventListener('input', function() { sendBtn.disabled = !input.value.trim() || isLoading; });
-      input.addEventListener('keydown', function(e) { if (e.key === 'Enter' && !sendBtn.disabled) sendMessage(input.value.trim()); });
-      sendBtn.addEventListener('click', function() { if (!sendBtn.disabled) sendMessage(input.value.trim()); });
-      startersEl.addEventListener('click', function(e) { var btn = e.target.closest('.chat-starter'); if (btn) sendMessage(btn.textContent); });
-      var resetBtn = document.getElementById('chat-reset');
-      resetBtn.addEventListener('click', function() { messages = []; isLoading = false; messagesEl.innerHTML = welcomeHTML; welcomeEl = document.getElementById('chat-welcome'); startersEl = document.getElementById('chat-starters'); if (startersEl) { startersEl.querySelectorAll('.chat-starter').forEach(function(btn) { btn.addEventListener('click', function() { sendMessage(btn.textContent); }); }); } input.value = ''; sendBtn.disabled = true; });
-      function addMessageEl(role, content) { var div = document.createElement('div'); div.className = 'chat-msg chat-msg--' + (role === 'user' ? 'user' : 'bot'); div.textContent = content; messagesEl.appendChild(div); messagesEl.scrollTop = messagesEl.scrollHeight; return div; }
-      function addTypingIndicator() { var div = document.createElement('div'); div.className = 'chat-msg chat-msg--bot'; div.id = 'chat-typing'; var dots = document.createElement('div'); dots.className = 'chat-typing'; dots.appendChild(document.createElement('span')); dots.appendChild(document.createElement('span')); dots.appendChild(document.createElement('span')); div.appendChild(dots); messagesEl.appendChild(div); messagesEl.scrollTop = messagesEl.scrollHeight; }
-      function removeTypingIndicator() { var el = document.getElementById('chat-typing'); if (el) el.remove(); }
-      function sendMessage(text) {
-        if (!text || isLoading) return;
-        if (welcomeEl) { welcomeEl.remove(); welcomeEl = null; }
-        messagesEl.innerHTML = '';
-        messages.push({ role: 'user', content: text });
-        input.value = ''; sendBtn.disabled = true; isLoading = true; addTypingIndicator();
-        fetch(PROXY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'omit', body: JSON.stringify({ messages: messages, pageContext: pageContext }) })
-        .then(function(res) { if (!res.ok) { if (res.status === 429) throw new Error('Slow down a bit, try again in a minute.'); throw new Error('Something went wrong. Try again.'); } return res.json(); })
-        .then(function(data) { removeTypingIndicator(); var reply = data.response || "Hmm, don't have an answer for that right now. Try asking me something else."; messages.push({ role: 'assistant', content: reply }); addMessageEl('bot', reply); })
-        .catch(function(err) { removeTypingIndicator(); var errDiv = document.createElement('div'); errDiv.className = 'chat-error'; errDiv.textContent = err.message; messagesEl.appendChild(errDiv); messagesEl.scrollTop = messagesEl.scrollHeight; })
-        .finally(function() { isLoading = false; sendBtn.disabled = !input.value.trim(); });
-      }
-    })();
-  </script>
-  <!-- Lightbox -->
-  <div class="project-lightbox" id="project-lightbox">
-    <button class="project-lightbox__nav project-lightbox__nav--prev" id="lightbox-prev" aria-label="Previous">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+  <div class="project-lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button class="project-lightbox__nav project-lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
     </button>
     <div class="project-lightbox__content">
-      <button class="project-lightbox__close" aria-label="Close">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <button class="project-lightbox__close" aria-label="Close image viewer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <img id="project-lightbox-img" src="" alt="">
-      <video id="project-lightbox-video" autoplay loop muted playsinline></video>
+      <img id="project-lightbox-img" src="data:," alt="">
+      <video id="project-lightbox-video" loop muted playsinline></video>
     </div>
-    <button class="project-lightbox__nav project-lightbox__nav--next" id="lightbox-next" aria-label="Next">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    <button class="project-lightbox__nav project-lightbox__nav--next" id="lightbox-next" aria-label="Next image">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
     </button>
   </div>
-  <script>
-    (function() {
-      var lightbox = document.getElementById('project-lightbox');
-      var lightboxImg = document.getElementById('project-lightbox-img');
-      var lightboxVideo = document.getElementById('project-lightbox-video');
-      var prevBtn = document.getElementById('lightbox-prev');
-      var nextBtn = document.getElementById('lightbox-next');
-      var expandBtns = Array.from(document.querySelectorAll('.project-images__expand'));
-      var currentIndex = -1;
-      var isOpen = false;
-
-      function showItem(index) {
-        if (index < 0 || index >= expandBtns.length) return;
-        currentIndex = index;
-        var wrap = expandBtns[index].parentElement;
-        var video = wrap.querySelector('video');
-        var img = wrap.querySelector('img');
-        lightboxVideo.pause();
-        if (video) {
-          var source = video.querySelector('source');
-          lightboxVideo.src = source ? source.src : video.src;
-          lightboxVideo.load();
-          lightboxVideo.style.display = 'block';
-          lightboxImg.style.display = 'none';
-          lightboxVideo.play().catch(function(){});
-        } else if (img) {
-          lightboxImg.src = img.src;
-          lightboxImg.alt = img.alt;
-          lightboxImg.style.display = '';
-          lightboxVideo.style.display = 'none';
-        }
-      }
-
-      expandBtns.forEach(function(btn, i) {
-        btn.addEventListener('click', function(e) {
-          e.stopPropagation();
-          showItem(i);
-          lightbox.classList.add('is-open');
-          document.body.style.overflow = 'hidden';
-          isOpen = true;
-        });
-      });
-
-      function closeLightbox() {
-        lightbox.classList.remove('is-open');
-        document.body.style.overflow = '';
-        lightboxVideo.pause();
-        lightboxVideo.style.display = 'none';
-        lightboxImg.style.display = '';
-        isOpen = false;
-        currentIndex = -1;
-      }
-
-      function goPrev() { if (currentIndex > 0) showItem(currentIndex - 1); }
-      function goNext() { if (currentIndex < expandBtns.length - 1) showItem(currentIndex + 1); }
-
-      prevBtn.addEventListener('click', function(e) { e.stopPropagation(); goPrev(); });
-      nextBtn.addEventListener('click', function(e) { e.stopPropagation(); goNext(); });
-
-      lightbox.addEventListener('click', function(e) {
-        if (e.target === lightbox) closeLightbox();
-      });
-      document.querySelector('.project-lightbox__close').addEventListener('click', closeLightbox);
-      document.addEventListener('keydown', function(e) {
-        if (!isOpen) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowLeft') goPrev();
-        if (e.key === 'ArrowRight') goNext();
-      });
-    })();
-  </script>
-  <script src="../back-to-top.js"></script>
-  <script src="../silk-shader.js"></script>
-  <script>
-    SilkShader.attach('.project-images__img-wrap');
-    SilkShader.attach('.project-images__video');
-  </script>
-  <script src="../case-study.js?v=20260916-captions"></script>
+  <script src="../project.js?v=20261204-pp6" defer></script>
 </body>
 </html>

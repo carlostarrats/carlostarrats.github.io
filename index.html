@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <meta name="robots" content="noindex, follow">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; frame-src https://player.vimeo.com; connect-src 'self' https://carlos-chat-proxy.vercel.app;">
   <title>Carlos Tarrats - Product Designer</title>
   <meta name="description" content="Carlos Tarrats is a Product Designer simplifying complex systems. Explore projects in 0-1 product development, enterprise systems, and digital transformation.">
@@ -37,7 +36,7 @@
     (function(){var t=sessionStorage.getItem('siteTheme');if(t&&t!=='default')document.documentElement.setAttribute('data-theme',t);})();
   </script>
   <link rel="stylesheet" href="styles.css?v=20261203-home-v8">
-  <link rel="stylesheet" href="home.css?v=20261203-home-v10">
+  <link rel="stylesheet" href="home.css?v=20261204-home-v17">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -84,29 +83,38 @@
           <video class="deferred-video media media--round media--reel-adaptiveshop" loop muted playsinline aria-hidden="true" data-src="images/adaptiveshop/adaptiveshop-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">AdaptiveShop <span class="work__muted">— A simpler way to start selling online</span></p>
+          <div class="work__copy">
+            <p class="work__title">AdaptiveShop <span class="work__muted">— A simpler way to start selling online</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">Commerce platform · Designed &amp; built</p>
         </div>
       </a>
 
       <!-- 2. DDS: copy left, video right -->
-      <a class="work work--side work--dds" href="projects/dds.html">
-        <div class="work__side-copy">
+      <!-- Not one big link, so the sound button can sit on the video: the copy and the
+           video are each a link to the DDS page, and the button only toggles sound. -->
+      <div class="work work--side work--dds">
+        <a class="work__side-copy work__link" href="projects/dds.html">
           <p class="work__tag">Government systems · Classified</p>
           <p class="work__title">DDS (DoD) <span class="work__muted">— Bringing modern product design into high-security government systems. The work can’t be shown; this is the story it’s part of.</span></p>
-        </div>
+          <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+        </a>
         <div class="work__media work__media--dds">
-          <video class="deferred-video media" loop muted playsinline aria-hidden="true" data-src="images/dds/dds-home.mp4"></video>
+          <video class="deferred-video media" loop muted playsinline controls preload="none" aria-label="Defense Digital Service video" data-src="images/dds/dds-full.mp4"></video>
         </div>
-      </a>
+      </div>
 
       <!-- 3. Surface Camera: Remotion reel (walkthrough, with text). Text reels (Surface, Control) are kept apart -->
-      <a class="work work--surface" href="https://surfacecamera.app" target="_blank" rel="noopener">
+      <a class="work work--surface" href="projects/surface-camera.html">
         <div class="work__media">
           <video class="deferred-video media media--round media--reel-surface" loop muted playsinline aria-hidden="true" data-src="images/surface/surface-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">Surface Camera <span class="work__muted">— A film camera for iPhone</span></p>
+          <div class="work__copy">
+            <p class="work__title">Surface Camera <span class="work__muted">— A film camera for iPhone</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">iOS app · Designed &amp; built</p>
         </div>
       </a>
@@ -117,21 +125,25 @@
           <video class="deferred-video media media--round media--reel-lineform" loop muted playsinline aria-hidden="true" data-src="images/lineform/lineform-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">Lineform <span class="work__muted">— A calm, local-first Markdown editor for macOS</span></p>
+          <div class="work__copy">
+            <p class="work__title">Lineform <span class="work__muted">— A calm, local-first Markdown editor for macOS</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">Mac app · Designed &amp; built</p>
         </div>
       </a>
 
-      <!-- 5. Agent Ring: black tile left, copy right (no project page yet) -->
-      <div class="work work--side work--side-right work--agent-ring">
+      <!-- 5. Agent Ring: black tile left, copy right. No project page: links to the GitHub repo -->
+      <a class="work work--side work--side-right work--agent-ring" href="https://github.com/carlostarrats/agent-ring" target="_blank" rel="noopener">
         <div class="work__media tile tile--black tile--ring">
           <video class="deferred-video ring" loop muted playsinline aria-hidden="true" data-src="images/agent-ring/agent-ring-home.mp4"></video>
         </div>
         <div class="work__side-copy">
           <p class="work__tag">Mac screensaver · Designed &amp; built</p>
           <p class="work__title">Agent Ring <span class="work__muted">— A quiet, burn-in-safe screen that shows what your AI coding agent is doing while you’re away</span></p>
+          <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8599;&#65038;</span></p>
         </div>
-      </div>
+      </a>
 
       <!-- 6. Control: Remotion reel (walkthrough, with text) -->
       <a class="work work--control" href="projects/control.html">
@@ -139,7 +151,10 @@
           <video class="deferred-video media media--round media--reel-control" loop muted playsinline aria-hidden="true" data-src="images/control/control-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">Control <span class="work__muted">— A local-first AI app for iPhone that runs entirely on-device</span></p>
+          <div class="work__copy">
+            <p class="work__title">Control <span class="work__muted">— A local-first AI app for iPhone that runs entirely on-device</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">iOS app · Designed &amp; built</p>
         </div>
       </a>
@@ -150,8 +165,11 @@
           <video class="deferred-video media media--round media--reel-rankbee" loop muted playsinline aria-hidden="true" data-src="images/rankbee/rankbee-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">RankBee <span class="work__muted">— Visibility tooling for ChatGPT, Gemini, and generative search</span></p>
-          <p class="work__tag">Web app · Advisor</p>
+          <div class="work__copy">
+            <p class="work__title">RankBee <span class="work__muted">— Visibility tooling for ChatGPT, Gemini, and generative search</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
+          <p class="work__tag">Web app · Design advisor</p>
         </div>
       </a>
 
@@ -161,7 +179,10 @@
           <video class="deferred-video media media--tile" loop muted playsinline aria-hidden="true" data-src="images/eloquii/eloquii-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">Eloquii <span class="work__muted">— A flexible commerce system for plus-size fashion, from catalog to checkout</span></p>
+          <div class="work__copy">
+            <p class="work__title">Eloquii <span class="work__muted">— A flexible commerce system for plus-size fashion, from catalog to checkout</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">Web + iOS · Brand</p>
         </div>
       </a>
@@ -172,18 +193,24 @@
           <video class="deferred-video media media--round media--reel-loca" loop muted playsinline aria-hidden="true" data-src="images/loca/loca-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">LoCA <span class="work__muted">— Discovering local art through physical spaces</span></p>
+          <div class="work__copy">
+            <p class="work__title">LoCA <span class="work__muted">— Discovering local art through physical spaces</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">Web marketplace</p>
         </div>
       </a>
 
       <!-- 10. American Apparel: Remotion reel (brand, no text) -->
-      <a class="work work--aa" href="https://aa-steel-phi.vercel.app/" target="_blank" rel="noopener">
+      <a class="work work--aa" href="projects/american-apparel.html">
         <div class="work__media">
           <video class="deferred-video media media--round media--reel-aa" loop muted playsinline aria-hidden="true" data-src="images/americanapparel/aa-home.mp4"></video>
         </div>
         <div class="work__caption">
-          <p class="work__title">American Apparel <span class="work__muted">— Creative and brand work: catalogs, store launches, and printed collateral</span></p>
+          <div class="work__copy">
+            <p class="work__title">American Apparel <span class="work__muted">— Creative and brand work: catalogs, store launches, and printed collateral</span></p>
+            <p class="work__more"><span class="work__more-label">Learn more</span> <span class="text-arrow" aria-hidden="true">&#8594;&#65038;</span></p>
+          </div>
           <p class="work__tag">Print · Brand</p>
         </div>
       </a>
@@ -209,10 +236,10 @@
   <aside class="review-note" id="review-note" aria-label="A note for portfolio reviews" hidden>
     <div class="review-note__copy">
       <p class="review-note__title"><mark class="marker">A note for portfolio reviews</mark></p>
-      <p class="review-note__body">I’m very limited in what I can show. My professional work since 2021 is confidential, so reviews focus on personal projects.</p>
+      <p class="review-note__body">I’m very limited in what I can show. My professional work since 2021 is confidential, so reviews need to focus on personal projects.</p>
     </div>
     <button type="button" class="review-note__close" id="review-note-close" aria-label="Dismiss note">
-      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2L12 12M12 2L2 12" fill="none" stroke="#151515" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2L12 12M12 2L2 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
     </button>
   </aside>
 
@@ -238,6 +265,9 @@
       if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
       var observer = new IntersectionObserver(function(entries) {
         entries.forEach(function(entry) {
+          // A video the visitor has taken over (sound, seek, pause) is left alone.
+          if (entry.target.dataset.manual) return;
+          entry.target.dataset.inView = entry.isIntersecting ? '1' : '';
           if (entry.isIntersecting) start(entry.target);
           else if (entry.target.querySelector('source')) entry.target.pause();
         });
@@ -260,6 +290,19 @@
           preview.style.transform = 'translate(' + Math.round(left) + 'px,' + Math.round(top) + 'px)';
         });
       });
+    })();
+  </script>
+  <script>
+    // DDS card: the full DDS video (about 3 min) streams and plays muted near the
+    // viewport, with the browser's own controls. Once the visitor turns the sound
+    // on, seeks or pauses it, the scroll observer stops starting and pausing it.
+    (function() {
+      var video = document.querySelector('.work__media--dds video');
+      if (!video) return;
+      function manual() { video.dataset.manual = '1'; }
+      video.addEventListener('volumechange', function() { if (!video.muted) manual(); });
+      video.addEventListener('seeking', manual);
+      video.addEventListener('pause', function() { if (video.dataset.inView) manual(); });
     })();
   </script>
   <script src="review-note.js?v=20261203-home-v8" defer></script>
@@ -343,7 +386,7 @@
         sendBtn.disabled = true;
       }
 
-      trigger.addEventListener('click', openChat);
+      if (trigger) trigger.addEventListener('click', openChat);
       closeBtn.addEventListener('click', closeChat);
       overlay.addEventListener('click', function(e) {
         if (e.target === overlay) closeChat();
@@ -352,7 +395,7 @@
       document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape' && overlay.classList.contains('is-open')) {
           closeChat();
-          trigger.focus();
+          if (trigger) trigger.focus();
           return;
         }
         if (e.key === 'Tab' && overlay.classList.contains('is-open')) {

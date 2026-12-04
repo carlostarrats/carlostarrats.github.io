@@ -1,0 +1,63 @@
+Frame "Project – Kikoff – Desktop" (QE-0) 1440×4311
+  Frame "Nav" (RZ-0) 1032×68
+    Text "Carlos Tarrats" (S4-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (S0-0) 183×15
+      Text "Work" (S3-0) 35×15 "Work"
+      Text "About" (S2-0) 40×15 "About"
+      Text "Contact" (S1-0) 52×15 "Contact"
+  Frame "Header" (RK-0) 1032×313
+    Text "Kikoff — A store peo…" (RY-0) 1032×54 "Kikoff — A store people want to buy from"
+    Frame "Meta" (RL-0) 1032×43
+      Frame "Frame" (RV-0) 200×43
+        Text "Role" (RX-0) 200×14 "Role"
+        Text "Product designer" (RW-0) 200×21 "Product designer"
+      Frame "Frame" (RS-0) 200×43
+        Text "When" (RU-0) 200×14 "When"
+        Text "Spring 2021" (RT-0) 200×21 "Spring 2021"
+      Frame "Frame" (RP-0) 200×43
+        Text "Type" (RR-0) 200×14 "Type"
+        Text "Research prototype" (RQ-0) 200×21 "Research prototype"
+      Frame "Frame" (RM-0) 200×43
+        Text "Status" (RO-0) 200×14 "Status"
+        Text "Paused before launch" (RN-0) 200×21 "Paused before launch"
+  Frame "Lead image" (RI-0) 1032×700
+    Rectangle "Final direction" (RJ-0) 896×512
+  Frame "Story" (R2-0) 1032×938
+    Text "Story title" (RH-0) 1032×30 "The story"
+    Frame "Premise / Reality" (RA-0) 1032×114
+      Frame "Frame" (RE-0) 504×114
+        Text "The premise" (RG-0) 504×14 "The premise"
+        Text "Kikoff builds credit…" (RF-0) 504×90 "Kikoff builds credit through small digital purchases. The st"...
+      Frame "Frame" (RB-0) 504×114
+        Text "The reality" (RD-0) 504×14 "The reality"
+        Text "40% of new users dro…" (RC-0) 504×90 "40% of new users dropped off at the store. They found the eb"...
+    Frame "The plot" (R3-0) 1032×422
+      Frame "Frame" (R8-0) 504×20
+        Text "How it went" (R9-0) 504×14 "How it went"
+      Frame "Frame" (R4-0) 1032×388
+        Text "Kikoff lets people b…" (R7-0) 1032×102 "Kikoff lets people build credit through low-cost purchases t"...
+        Text "I led discovery thro…" (R6-0) 1032×136 "I led discovery through user interviews and stakeholder conv"...
+        Text "The conversational g…" (R5-0) 1032×102 "The conversational guide met needs best but wasn’t enough on"...
+  Frame "Part 1" (QU-0) 1032×588
+    Frame "Part header" (QZ-0) 1032×30
+      Frame "Frame" (R0-0) 504×30
+        Text "Three directions" (R1-0) 504×30 "Three directions"
+    Frame "Panel – two shops" (QV-0) 1032×378
+      Frame "Frame" (QW-0) 1032×378
+        Rectangle "Chat flows" (QY-0) 466×266
+        Rectangle "Quiz screens" (QX-0) 466×266
+  Frame "Part 2" (QK-0) 1032×1530
+    Frame "Part header" (QR-0) 1032×30
+      Frame "Frame" (QS-0) 504×30
+        Text "From testing to a di…" (QT-0) 504×30 "From testing to a direction"
+    Frame "Panel – orders" (QO-0) 1032×640
+      Frame "Frame" (QP-0) 1032×640
+        Rectangle "Interview learnings" (QQ-0) 896×512
+    Frame "Panel – Edit Shop" (QL-0) 1032×640
+      Frame "Frame" (QM-0) 1032×640
+        Rectangle "Academy Goals Gym" (QN-0) 896×512
+  Frame "Next project" (QF-0) 1032×54
+    Frame "Frame" (QH-0) 460×54
+      Text "Next" (QJ-0) 460×14 "Next"
+      Text "AdaptiveShop — A sim…" (QI-0) 460×30 "AdaptiveShop — A simpler way to sell online"
+    Text "→" (QG-0) 22×30 "→"

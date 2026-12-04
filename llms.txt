@@ -1,45 +1,39 @@
-# Carlos Tarrats - Product & Systems Designer
+# Carlos Tarrats
+
+> Product designer making complex systems feel clear, useful, and human. Based in Los Angeles. Works across product, brand, and code, and builds prototypes and shipped apps with AI-assisted development. Since 2021 most of his professional work is classified or confidential, so this site shows what he can share, not the limit of what he can do.
+
+Site: https://tarrats.xyz
+Full text of every project page: https://tarrats.xyz/llms-full.txt
+Notes for AI agents: https://tarrats.xyz/agents.md
 
 ## About
-Carlos Tarrats is a Software & Visual Designer based in Los Angeles, CA. He specializes in simplifying complex systems, 0-1 product development, and enterprise systems design.
 
-## Experience
-Most recently spent nearly four years with the Department of Defense's Chief Digital and AI Office (Defense Digital Service), leading design for modernization initiatives in high-security environments. Earlier work spans startups and large corporations, focused on projects combining technical challenge with purposeful impact.
-
-## Skills
-- Product Design
-- Visual Design
-- 0-1 Product Development
-- Enterprise Systems
-- Digital Transformation
-- AI-assisted Prototyping
+- Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work is classified.
+- Earlier: UI/UX lead at Sourceability (2021–2022), Design Director at ELOQUII (2016–2019), designer at Droga5 (2016), Senior Visual Designer at Amazon (2011–2015), graphic designer at American Apparel (2007–2011).
+- Ongoing: design advisor to LoCA (since 2020) and RankBee (since 2024).
+- Focus: 0 → 1 products, product strategy, complex workflows, design systems, visual direction, AI-assisted prototyping.
 
 ## Projects
 
-### AdaptiveShop
-A modern ecommerce platform with built-in AI and modular features. Lets independent sellers launch stores quickly with real-time editing, smart links, analytics, and print-on-demand integrations.
-URL: https://carlostarrats.github.io/projects/adaptiveshop.html
+- [AdaptiveShop](https://tarrats.xyz/projects/adaptiveshop.html): A simpler way to sell online. An ecommerce platform he designed and built solo; live at adaptiveshop.ai.
+- [DDS (DoD)](https://tarrats.xyz/projects/dds.html): Modern product design in high-security government systems. Product design lead for nearly four years, to Oct 2025.
+- [Surface Camera](https://tarrats.xyz/projects/surface-camera.html): A film camera for iPhone, designed and built by him; surfacecamera.app.
+- [Lineform](https://tarrats.xyz/projects/lineform.html): Calm Markdown for Mac and iPhone, designed and built by him; lineform.app.
+- [Control](https://tarrats.xyz/projects/control.html): An AI app that runs entirely on iPhone. Free and open source.
+- [RankBee](https://tarrats.xyz/projects/rankbee.html): How AI models see a brand. B2B SaaS startup.
+- [Eloquii](https://tarrats.xyz/projects/eloquii.html): Redesigning plus-size fashion commerce across web and iOS, as Design Director (2016–2019).
+- [LoCA](https://tarrats.xyz/projects/loca.html): Local art you can buy off the wall. Design advisor since 2020.
+- [American Apparel](https://tarrats.xyz/projects/american-apparel.html): Print for stores worldwide: posters, flyers and catalogs (2007–2011).
+- [Frank](https://tarrats.xyz/projects/frank.html): Local-first feedback for unfinished work. Open-source developer tool.
+- [Kikoff](https://tarrats.xyz/projects/kikoff.html): A store people want to buy from. Research prototype (2021).
 
-### Control
-A text-only open-source on-device LLM app for iOS. Runs Gemma3, Llama3.2, SmolLM2, and Qwen3 entirely on-device with no accounts, no data collection, and no network dependency.
-URL: https://carlostarrats.github.io/projects/control.html
+## Optional
 
-### Defense Digital Service
-Digital transformation of the Defense Department, integrating AI, data, cyber, and IT. Work details at https://defensedigitalservice-org.github.io/dds-mil/
-URL: https://carlostarrats.github.io/projects/dds.html
-
-### Eloquii
-Platform redesign improving the online shopping experience for plus-size fashion customers. Led design of a modular, scalable system with reusable components and mobile parity.
-URL: https://carlostarrats.github.io/projects/eloquii.html
-
-### Print Media
-Printed marketing collateral spanning art direction, design, vendor collaboration, proofing, press checks, and print-run approvals.
-URL: https://carlostarrats.github.io/projects/print-media.html
-
-### Mood Atlas (Thayer Model of Mood)
-Interactive 3D music visualization using the Thayer Model of Mood. Maps Apple Music library and global Top 25 chart songs by emotional energy and valence, color-coded by mood quadrant (Happy, Sad, Frantic, Calm).
-URL: https://mood-atlas.tarrats.xyz
-
-## Contact
+- [About](https://tarrats.xyz/about.html): Background, experience, and reading list.
+- [Contact](https://tarrats.xyz/contact.html): Email, LinkedIn, GitHub, X.
+- [Mood Atlas](https://mood-atlas.tarrats.xyz): Apple Music mapped through Thayer's mood model (web experiment).
+- [Luz Photo](https://luz-photo.app): A photo library and editor for macOS.
+- [APDI](https://artistpdi.org): Website for a nonprofit arts initiative in Seattle, WA.
+- [Photography](https://art-gallery-publish.vercel.app/): Exhibited film photography.
+- [Agent Ring](https://github.com/carlostarrats/agent-ring): A quiet, burn-in-safe screen that shows what your AI coding agent is doing while you're away.
 - LinkedIn: https://www.linkedin.com/in/carlos-t-b869016
-- Website: https://carlostarrats.github.io

@@ -1,0 +1,74 @@
+Frame "Project – DDS – Desktop" (C1-0) 1440×5763
+  Frame "Nav" (DX-0) 1032×68
+    Text "Carlos Tarrats" (E2-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (DY-0) 183×15
+      Text "Work" (E1-0) 35×15 "Work"
+      Text "About" (E0-0) 40×15 "About"
+      Text "Contact" (DZ-0) 52×15 "Contact"
+  Frame "Header" (DI-0) 1032×367
+    Text "DDS (DoD) — Modern p…" (DW-0) 1032×108 "DDS (DoD) — Modern product design in high-security governmen"...
+    Frame "Meta" (DJ-0) 1032×43
+      Frame "Frame" (DT-0) 200×43
+        Text "Role" (DV-0) 200×14 "Role"
+        Text "Product design lead" (DU-0) 200×21 "Product design lead"
+      Frame "Frame" (DQ-0) 200×43
+        Text "When" (DS-0) 200×14 "When"
+        Text "Nearly 4 years, to O…" (DR-0) 200×21 "Nearly 4 years, to Oct 2025"
+      Frame "Frame" (DN-0) 200×43
+        Text "Type" (DP-0) 200×14 "Type"
+        Text "Government · Classif…" (DO-0) 200×21 "Government · Classified"
+      Frame "Frame" (DK-0) 200×43
+        Text "Live" (DM-0) 200×14 "Live"
+        Text "Archived site ↗" (DL-0) 200×21 "Archived site ↗"
+  Frame "Lead image" (DG-0) 1032×700
+    Rectangle "United States Capitol" (E3-0) 896×560
+  Frame "Story" (D0-0) 1032×874
+    Text "Story title" (DF-0) 1032×30 "The story"
+    Frame "Premise / Reality" (D8-0) 1032×84
+      Frame "Frame" (DC-0) 504×84
+        Text "The premise" (DE-0) 504×14 "The premise"
+        Text "Bring private-sector…" (DD-0) 504×60 "Bring private-sector product design into the Department of D"...
+      Frame "Frame" (D9-0) 504×84
+        Text "The reality" (DB-0) 504×14 "The reality"
+        Text "Most of the work is …" (DA-0) 504×60 "Most of the work is classified, and DDS shut down in October"...
+    Frame "The plot" (D1-0) 1032×388
+      Frame "Frame" (D6-0) 504×20
+        Text "How it went" (D7-0) 504×14 "How it went"
+      Frame "Frame" (D2-0) 1032×354
+        Text "DDS brought engineer…" (D5-0) 1032×102 "DDS brought engineers, designers and product people from the"...
+        Text "Discovery meant goin…" (D4-0) 1032×136 "Discovery meant going where the work happened. I traveled ov"...
+        Text "I also led the desig…" (D3-0) 1032×68 "I also led the design guild, the link between our designers "...
+  Frame "Part 1" (CP-0) 1032×1341
+    Frame "Part header" (CX-0) 1032×30
+      Frame "Frame" (CY-0) 504×30
+        Text "How we worked" (CZ-0) 504×30 "How we worked"
+    Frame "Panel – two shops" (CT-0) 1032×403
+      Frame "Frame" (CU-0) 1032×403
+        Rectangle "Product trio model" (E5-0) 466×291
+        Rectangle "Webpage Our Values" (E7-0) 466×291
+    Frame "Panel – orders" (S5-0) 1032×688
+      Frame "Frame" (S6-0) 1032×688
+        Rectangle "Design development process" (S7-0) 896×560
+  Frame "Part 2" (CF-0) 1032×1626
+    Frame "Part header" (CM-0) 1032×30
+      Frame "Frame" (CN-0) 504×30
+        Text "The public work" (CO-0) 504×30 "The public work"
+    Frame "Panel – orders" (CJ-0) 1032×688
+      Frame "Frame" (CK-0) 1032×688
+        Rectangle "Cybersecurity summary" (EB-0) 896×560
+    Frame "Panel – Edit Shop" (CQ-0) 1032×688
+      Frame "Frame" (CR-0) 1032×688
+        Rectangle "Drone technology presentation" (E9-0) 896×560
+  Frame "Part 3" (H1-0) 1032×613
+    Frame "Part header" (H6-0) 1032×30
+      Frame "Frame" (H7-0) 504×30
+        Text "AI readiness" (H8-0) 504×30 "AI readiness"
+    Frame "Panel – two shops" (H2-0) 1032×403
+      Frame "Frame" (H3-0) 1032×403
+        Rectangle "AI page top" (H5-0) 466×291
+        Rectangle "AI readiness diagram" (H4-0) 466×291
+  Frame "Next project" (C2-0) 1032×54
+    Frame "Frame" (C4-0) 455×54
+      Text "Next" (C6-0) 455×14 "Next"
+      Text "Surface Camera — A f…" (C5-0) 455×30 "Surface Camera — A film camera for iPhone"
+    Text "→" (C3-0) 22×30 "→"

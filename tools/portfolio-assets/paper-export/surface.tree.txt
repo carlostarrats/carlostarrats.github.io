@@ -1,0 +1,69 @@
+Frame "Project – Surface Camera – Desktop" (ED-0) 1440×4600
+  Frame "Nav" (G9-0) 1032×68
+    Text "Carlos Tarrats" (GE-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (GA-0) 183×15
+      Text "Work" (GD-0) 35×15 "Work"
+      Text "About" (GC-0) 40×15 "About"
+      Text "Contact" (GB-0) 52×15 "Contact"
+  Frame "Header" (FU-0) 1032×313
+    Text "Surface Camera — A f…" (G8-0) 1032×54 "Surface Camera — A film camera for iPhone"
+    Frame "Meta" (FV-0) 1032×43
+      Frame "Frame" (G5-0) 200×43
+        Text "Role" (G7-0) 200×14 "Role"
+        Text "Designed and built i…" (G6-0) 200×21 "Designed and built it"
+      Frame "Frame" (G2-0) 200×43
+        Text "When" (G4-0) 200×14 "When"
+        Text "Since July 2026" (G3-0) 200×21 "Since July 2026"
+      Frame "Frame" (FZ-0) 200×43
+        Text "Type" (G1-0) 200×14 "Type"
+        Text "iOS app" (G0-0) 200×21 "iOS app"
+      Frame "Frame" (FW-0) 200×43
+        Text "Live" (FY-0) 200×14 "Live"
+        Text "surfacecamera.app ↗" (FX-0) 200×21 "surfacecamera.app ↗"
+  Frame "Lead image" (GF-0) 1032×700
+    Rectangle "Hand covers mouth" (GG-0) 280×608
+    Rectangle "Black and white street scene" (GH-0) 280×608
+    Rectangle "Photo editing interface" (GI-0) 280×608
+  Frame "Story" (FC-0) 1032×806
+    Text "Story title" (FR-0) 1032×30 "The story"
+    Frame "Premise / Reality" (FK-0) 1032×84
+      Frame "Frame" (FO-0) 504×84
+        Text "The premise" (FQ-0) 504×14 "The premise"
+        Text "A camera that shows …" (FP-0) 504×60 "A camera that shows the film look in the viewfinder, before "...
+      Frame "Frame" (FL-0) 504×84
+        Text "The reality" (FN-0) 504×14 "The reality"
+        Text "Built alone in about…" (FM-0) 504×60 "Built alone in about a month: nearly 500 commits in July 202"...
+    Frame "The plot" (FD-0) 1032×320
+      Frame "Frame" (FI-0) 504×20
+        Text "How it went" (FJ-0) 504×14 "How it went"
+      Frame "Frame" (FE-0) 1032×286
+        Text "Surface is a camera,…" (FH-0) 1032×68 "Surface is a camera, not a filter. You pick a film profile, "...
+        Text "The surface of the p…" (FG-0) 1032×102 "The surface of the photo is the point: blur you place and se"...
+        Text "Everything is proces…" (FF-0) 1032×68 "Everything is processed on the iPhone and saved to Apple Pho"...
+  Frame "Part 1" (F1-0) 1032×1636
+    Frame "Part header" (F9-0) 1032×30
+      Frame "Frame" (FA-0) 504×30
+        Text "In the camera" (FB-0) 504×30 "In the camera"
+    Frame "Panel – two shops" (F5-0) 1032×693
+      Frame "Panel – profiles" (GK-0) 1032×693
+        Rectangle "Black and white profiles" (GL-0) 260×565
+        Rectangle "Blond woman's hand" (GM-0) 260×565
+    Frame "Panel – Edit Shop" (F2-0) 1032×693
+      Frame "Panel – blur and leaks" (GP-0) 1032×693
+        Rectangle "Photo editing interface" (GQ-0) 260×565
+        Rectangle "Photo editing interface" (GR-0) 260×565
+        Rectangle "Photo editing interface" (GU-0) 260×565
+  Frame "Part 2" (ER-0) 1032×903
+    Frame "Part header" (EY-0) 1032×30
+      Frame "Frame" (EZ-0) 504×30
+        Text "In the editor" (F0-0) 504×30 "In the editor"
+    Frame "Panel – orders" (EV-0) 1032×693
+      Frame "Panel – editor" (GW-0) 1032×693
+        Rectangle "Blonde person gesture" (GX-0) 260×565
+        Rectangle "Smartphone photo editor" (GY-0) 260×565
+        Rectangle "Black and white photo" (GZ-0) 260×565
+  Frame "Next project" (EE-0) 1032×54
+    Frame "Frame" (EG-0) 503×54
+      Text "Next" (EI-0) 503×14 "Next"
+      Text "Lineform — Calm Mark…" (EH-0) 503×30 "Lineform — Calm Markdown for Mac and iPhone"
+    Text "→" (EF-0) 22×30 "→"

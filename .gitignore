@@ -7,3 +7,6 @@ mood-atlas-src/.env
 
 # Hi-res reel masters (2x Remotion renders), kept locally, too large for Pages
 tools/portfolio-assets/masters/
+
+# Working source images for the Paper project pages (raw captures, kept locally)
+tools/portfolio-assets/*-page/

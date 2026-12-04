@@ -1,0 +1,152 @@
+Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
+  Frame "Nav" (1BD-0) 1032×68
+    Text "Carlos Tarrats" (1BI-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (1BE-0) 183×15
+      Text "Work" (1BH-0) 35×15 "Work"
+      Text "About" (1BG-0) 40×15 "About"
+      Text "Contact" (1BF-0) 52×15 "Contact"
+  Frame "Header" (1B1-0) 1032×313
+    Text "Eloquii — Redesignin…" (1BC-0) 1032×54 "Eloquii — Redesigning plus-size fashion commerce"
+    Frame "Meta" (1B2-0) 1032×43
+      Frame "Frame" (1B9-0) 200×43
+        Text "Role" (1BB-0) 200×14 "Role"
+        Text "Design Director" (1BA-0) 200×21 "Design Director"
+      Frame "Frame" (1B6-0) 200×43
+        Text "When" (1B8-0) 200×14 "When"
+        Text "2016–2019" (1B7-0) 200×21 "2016–2019"
+      Frame "Frame" (1B3-0) 200×43
+        Text "Type" (1B5-0) 200×14 "Type"
+        Text "Web + iOS · Brand" (1B4-0) 200×21 "Web + iOS · Brand"
+  Frame "Lead image" (1BJ-0) 1032×700
+    Rectangle "Fashion website layout" (1BK-0) 896×560
+  Frame "Story" (1AW-0) 1032×540
+    Frame "The plot" (1AX-0) 1032×388
+      Frame "Frame" (1AY-0) 1032×388
+        Text "Eloquii sold fashion…" (1B0-0) 1032×102 "Eloquii sold fashion in sizes 14 to 28, mostly online. As De"...
+        Text "We started with cust…" (1AZ-0) 1032×102 "We started with customer interviews, observation and persona"...
+        Text "The old site had so …" (1G6-0) 1032×136 "The old site had so few slots that brand had to fight for ev"...
+  Frame "Part – homepage" (1FO-0) 1032×2981
+    Text "A homepage for every…" (1FP-0) 1032×30 "A homepage for everyday and for big days"
+    Text "Most days the homepa…" (1FQ-0) 680×104 "Most days the homepage stacked several stories, and each slo"...
+    Frame "Panel – mobile homepages" (1FR-0) 1032×704
+      Frame "Frame" (1FS-0) 952×592
+        Frame "Frame" (1FT-0) 259×592
+          Rectangle "Mobile clothing website" (1FU-0) 259×560
+          Text "Everyday" (1FV-0) 259×18 "Everyday"
+        Frame "Frame" (1FW-0) 259×592
+          Rectangle "Clothing brand website" (1FX-0) 259×560
+          Text "Launch day: one imag…" (1FY-0) 259×18 "Launch day: one image across"
+    Frame "Desktop pair" (1H6-0) 1032×1161
+      Text "Desktop worked the s…" (1H7-0) 680×52 "Desktop worked the same way: an everyday homepage with sever"...
+      Frame "Panel – desktop pairs" (1H8-0) 1032×361
+        Rectangle "Eloquii phone screens" (1H9-0) 952×281
+      Text "One image across cou…" (1HA-0) 680×52 "One image across could carry two, three or four shop links, "...
+      Frame "Panel – one image across" (1HB-0) 1032×576
+        Rectangle "Fashion website screenshots" (1HC-0) 896×496
+    Text "The promo bar used t…" (1FZ-0) 680×78 "The promo bar used to be a graphic. We rebuilt it so the bus"...
+    Frame "Panel – promo bar" (1G0-0) 1032×608
+      Frame "Frame" (1G1-0) 896×512
+        Rectangle "Online clothing catalog" (1G2-0) 896×160
+        Rectangle "Eloquii webpage" (1G3-0) 896×160
+        Rectangle "Online shopping page" (1G4-0) 896×160
+  Frame "Part – shopping" (1BM-0) 1032×1324
+    Text "Shopping, start to f…" (1BN-0) 1032×30 "Shopping, start to finish"
+    Frame "Panel – browsing" (1ER-0) 1032×392
+      Frame "Frame" (1ES-0) 952×296
+        Frame "Frame" (1ET-0) 290×278
+          Rectangle "Pink jacket screenshot" (1EU-0) 290×246
+          Text "Quick shop" (1EV-0) 290×18 "Quick shop"
+        Frame "Frame" (1EW-0) 290×278
+          Rectangle "Elqui online shopping" (1EX-0) 290×246
+          Text "Bag" (1EY-0) 290×18 "Bag"
+        Frame "Frame" (1EZ-0) 290×296
+          Rectangle "Eloquii clothing webpage" (1F0-0) 290×246
+          Text "Product page: sold-o…" (1F1-0) 290×36 "Product page: sold-out items get a waitlist and email signup"
+    Frame "Panel – checkout" (1F2-0) 1032×726
+      Frame "Frame" (1F3-0) 952×299
+        Frame "Frame" (1F4-0) 290×299
+          Rectangle "Eloquii checkout page" (1F5-0) 290×267
+          Text "1. Bag" (1F6-0) 290×18 "1. Bag"
+        Frame "Frame" (1F7-0) 290×299
+          Rectangle "Eloquii checkout page" (1F8-0) 290×267
+          Text "2. Sign in or check …" (1F9-0) 290×18 "2. Sign in or check out as a guest"
+        Frame "Frame" (1FA-0) 290×299
+          Rectangle "Clothing store summary" (1FB-0) 290×267
+          Text "3. Shipping" (1FC-0) 290×18 "3. Shipping"
+      Frame "Frame" (1FD-0) 952×299
+        Frame "Frame" (1FE-0) 290×299
+          Rectangle "Eloquii purchase summary" (1FF-0) 290×267
+          Text "4. Payment" (1FG-0) 290×18 "4. Payment"
+        Frame "Frame" (1FH-0) 290×299
+          Rectangle "Digital order confirmation" (1FI-0) 290×267
+          Text "5. Order confirmatio…" (1FJ-0) 290×18 "5. Order confirmation"
+        Frame "Frame" (1FK-0) 290×299
+          Rectangle "Eloquii webpage" (1FL-0) 290×267
+          Text "6. Order details" (1FM-0) 290×18 "6. Order details"
+  Frame "Part – homepage" (1C4-0) 1032×847
+    Text "Category pages with …" (1C5-0) 1032×30 "Category pages with room for brand"
+    Text "Category pages were …" (1G8-0) 680×78 "Category pages were built from modules, so editorial images "...
+    Frame "Panel – layouts" (1C6-0) 1032×563
+      Frame "Frame" (1C7-0) 952×451
+        Rectangle "Women's fashion webpage" (1C8-0) 280×451
+        Rectangle "Eloquii clothing page" (1C9-0) 280×451
+        Rectangle "Women's dress collection" (1CA-0) 280×451
+  Frame "Part – service" (1CH-0) 1032×812
+    Text "Account, service and…" (1CI-0) 1032×30 "Account, service and stores"
+    Frame "Panel – service" (1CJ-0) 1032×646
+      Frame "Frame" (1CK-0) 952×265
+        Rectangle "Webpage layout" (1CL-0) 212×265
+        Rectangle "Order history webpage" (1CM-0) 212×265
+        Rectangle "Order tracking page" (1GA-0) 212×265
+        Rectangle "Clothing store webpage" (1CO-0) 212×265
+      Frame "Frame" (1CP-0) 952×265
+        Rectangle "Black size chart" (1GY-0) 212×265
+        Rectangle "Elquii clothing brand" (1GC-0) 212×265
+        Rectangle "Clothing store sign-up form" (1CS-0) 212×265
+        Rectangle "Online clothing store page" (1CT-0) 212×265
+  Frame "Part – iOS" (1CV-0) 1032×839
+    Text "The iOS app" (1CW-0) 1032×30 "The iOS app"
+    Frame "Panel – iOS" (1CX-0) 1032×673
+      Frame "Frame" (1HE-0) 952×561
+        Rectangle "Smiling woman on phone" (1HF-0) 259×560
+        Rectangle "Mobile fashion app" (1HG-0) 259×561
+  Frame "Part – email" (1D3-0) 1032×838
+    Text "Email" (1D4-0) 1032×30 "Email"
+    Frame "Panel – email" (1D5-0) 1032×672
+      Frame "Frame" (1D6-0) 952×560
+        Rectangle "Eloquii promotional ad" (1D7-0) 252×560
+        Rectangle "Young woman in coat" (1D8-0) 252×560
+        Rectangle "Pink and black fashion" (1D9-0) 252×560
+  Frame "Part – catalogs" (1DB-0) 1032×2224
+    Text "Catalogs" (1DC-0) 1032×30 "Catalogs"
+    Frame "Panel – catalog spreads" (1EJ-0) 1032×684
+      Frame "Frame" (1EK-0) 952×282
+        Rectangle "Swimsuit magazine spread" (1EL-0) 446×282
+        Rectangle "Floral dress women" (1EM-0) 446×282
+      Frame "Frame" (1EN-0) 952×282
+        Rectangle "Red dress models" (1EO-0) 446×282
+        Rectangle "Fashion magazine spread" (1EP-0) 446×282
+    Frame "Panel – September 2017 catalog" (1GE-0) 1032×1334
+      Frame "Frame" (1GF-0) 952×290
+        Rectangle "Eloquil woman" (1GG-0) 221×290
+        Rectangle "Two women posing" (1GH-0) 442×290
+        Rectangle "ELOQUII promotional flyer" (1GI-0) 221×290
+      Frame "Frame" (1GJ-0) 952×292
+        Rectangle "Fashion blazer spread" (1GK-0) 446×292
+        Rectangle "Woman with fabric swatches" (1GL-0) 446×292
+      Frame "Frame" (1GM-0) 952×292
+        Rectangle "Two women dresses" (1GW-0) 446×292
+        Rectangle "Fashion catalog spread" (1GO-0) 446×292
+      Frame "Frame" (1GP-0) 952×292
+        Rectangle "Women in different tops" (1GT-0) 446×292
+        Rectangle "Women in dresses" (1GR-0) 446×292
+  Frame "Part – leading design" (1ED-0) 1032×428
+    Frame "Frame" (1EE-0) 1032×46
+      Text "Leading design" (1EF-0) 1032×30 "Leading design"
+    Text "Eloquii wasn’t a des…" (1EG-0) 1032×102 "Eloquii wasn’t a design-led company when I joined, so a lot "...
+    Text "I hired, managed and…" (1EH-0) 1032×136 "I hired, managed and mentored a team of up to four designers"...
+  Frame "Next project" (16J-0) 1032×54
+    Frame "Frame" (16L-0) 783×54
+      Text "Next" (16N-0) 783×14 "Next"
+      Text "DDS (DoD) — Modern p…" (16M-0) 783×30 "DDS (DoD) — Modern product design in high-security governmen"...
+    Text "→" (16K-0) 22×30 "→"

@@ -1,0 +1,181 @@
+Frame "Project – American Apparel – Desktop" (TJ-0) 1440×8058
+  Frame "Nav" (V4-0) 1032×68
+    Text "Carlos Tarrats" (V9-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (V5-0) 183×15
+      Text "Work" (V8-0) 35×15 "Work"
+      Text "About" (V7-0) 40×15 "About"
+      Text "Contact" (V6-0) 52×15 "Contact"
+  Frame "Header" (UP-0) 1032×313
+    Text "American Apparel — P…" (V3-0) 1032×54 "American Apparel — Print for stores worldwide"
+    Frame "Meta" (UQ-0) 1032×43
+      Frame "Frame" (V0-0) 200×43
+        Text "Role" (V2-0) 200×14 "Role"
+        Text "Graphic designer" (V1-0) 200×21 "Graphic designer"
+      Frame "Frame" (UX-0) 200×43
+        Text "When" (UZ-0) 200×14 "When"
+        Text "2007–2011" (UY-0) 200×21 "2007–2011"
+      Frame "Frame" (UU-0) 200×43
+        Text "Type" (UW-0) 200×14 "Type"
+        Text "Print · Brand" (UV-0) 200×21 "Print · Brand"
+  Frame "Story" (U7-0) 1032×346
+    Frame "The plot" (U8-0) 1032×194
+      Frame "Frame" (U9-0) 1032×194
+        Text "For four years I was…" (UC-0) 1032×102 "For four years I was a graphic designer on American Apparel’"...
+        Text "The people I worked …" (UB-0) 1032×68 "The people I worked with were insanely talented, and I learn"...
+  Frame "Posters header" (140-0) 1032×70
+    Text "Posters and flyers" (141-0) 185×30 "Posters and flyers"
+  Frame "Grid" (VA-0) 1032×5273
+    Frame "Column 1" (ZX-0) 194×5119
+      Rectangle "Woman in athletic pose" (ZY-0) 194×290
+      Rectangle "Stylized woman graphic" (ZZ-0) 194×272
+      Rectangle "Black and white advertisement" (100-0) 194×130
+      Rectangle "Women in white lingerie" (101-0) 194×130
+      Rectangle "Black and white poster" (102-0) 194×290
+      Rectangle "White woman advertisement" (104-0) 194×150
+      Rectangle "Red American Apparel ads" (105-0) 194×150
+      Rectangle "Black and white person" (106-0) 194×113
+      Rectangle "Surfboard silhouette poster" (107-0) 194×274
+      Rectangle "Blue face poster" (108-0) 194×273
+      Rectangle "Black and white face" (10A-0) 194×258
+      Rectangle "Woman posing with banner" (10B-0) 194×130
+      Rectangle "Yellow and black background" (10D-0) 194×150
+      Rectangle "Black and white poster" (10E-0) 194×299
+      Rectangle "Person on dark surface" (10H-0) 194×274
+      Rectangle "Woman on pink background" (10I-0) 194×130
+      Rectangle "Black and white woman" (10K-0) 194×245
+      Rectangle "American Apparel legs" (10L-0) 194×150
+      Rectangle "Black and white woman" (10M-0) 194×130
+      Rectangle "Black and white advertisement" (10O-0) 194×274
+      Rectangle "Black woman poster" (13Y-0) 194×274
+      Rectangle "Black person posing" (12D-0) 194×130
+      Rectangle "Black and white flyer" (13X-0) 194×251
+    Frame "Column 2" (10R-0) 194×5048
+      Rectangle "Black swimsuit model" (10T-0) 194×274
+      Rectangle "Stylized network map" (10U-0) 194×274
+      Rectangle "Black and white ad" (10V-0) 194×138
+      Rectangle "Black and white advertisement" (10W-0) 194×251
+      Rectangle "Red woman portrait" (10X-0) 194×273
+      Rectangle "Black person hoodie" (10Z-0) 194×246
+      Rectangle "Black person adjusting" (110-0) 194×130
+      Rectangle "Black and white map" (111-0) 194×130
+      Rectangle "Berlin Apparel map" (113-0) 194×274
+      Rectangle "Black and white posters" (115-0) 194×251
+      Rectangle "Woman dancing with graphics" (116-0) 194×113
+      Rectangle "Pink woman swimsuit" (118-0) 194×143
+      Rectangle "Black and white poster" (11A-0) 194×130
+      Rectangle "Black and white woman" (11B-0) 194×187
+      Rectangle "Black and white poster" (11C-0) 194×280
+      Rectangle "Black yellow poster" (11E-0) 194×274
+      Rectangle "American Apparel poster" (11F-0) 194×273
+      Rectangle "Black and white poster" (11G-0) 194×271
+      Rectangle "Red female figure" (11J-0) 194×245
+      Rectangle "Woman in green pants" (11L-0) 194×138
+      Rectangle "Black and white flyers" (135-0) 194×150
+      Rectangle "American Apparel advertisement" (134-0) 194×267
+    Frame "Column 3" (11N-0) 194×5133
+      Rectangle "Yoga person photo" (11O-0) 194×138
+      Rectangle "Pink black poster" (11P-0) 194×272
+      Rectangle "American Apparel Halloween poster" (11Q-0) 194×273
+      Rectangle "Woman in a dress" (11S-0) 194×287
+      Rectangle "Black and white portrait" (11T-0) 194×150
+      Rectangle "Black and white poster" (11U-0) 194×271
+      Rectangle "Black and white advertisement" (11V-0) 194×130
+      Rectangle "Black and white graphic" (11W-0) 194×137
+      Rectangle "Woman on bed" (11X-0) 194×138
+      Rectangle "American Apparel ads" (11Z-0) 194×150
+      Rectangle "Asia 3D map" (120-0) 194×127
+      Rectangle "Striped girl" (121-0) 194×251
+      Rectangle "Black and white poster woman" (122-0) 194×271
+      Rectangle "Black and white woman" (123-0) 194×274
+      Rectangle "Grid of numbered figures" (124-0) 194×290
+      Rectangle "Black and white person" (126-0) 194×287
+      Rectangle "Woman in white top" (127-0) 194×274
+      Rectangle "American Apparel posters" (128-0) 194×274
+      Rectangle "Black and white woman" (129-0) 194×271
+      Rectangle "Light blue hiring poster" (12A-0) 194×274
+      Rectangle "Black and white poster" (12B-0) 194×274
+    Frame "Column 4" (12G-0) 194×4916
+      Rectangle "Black and white poster" (12H-0) 194×299
+      Rectangle "Black and white legs" (12I-0) 194×299
+      Rectangle "Light blue women" (12J-0) 194×274
+      Rectangle "Black and white portrait" (12K-0) 194×245
+      Rectangle "Face with glasses" (12L-0) 194×251
+      Rectangle "Liverpool poster" (12M-0) 194×274
+      Rectangle "Black and white people" (12N-0) 194×129
+      Rectangle "Black and white collage" (12O-0) 194×263
+      Rectangle "Black and white advertisement" (12P-0) 194×217
+      Rectangle "Black and white woman" (12R-0) 194×245
+      Rectangle "Woman in leotards" (12S-0) 194×130
+      Rectangle "Pink poster woman" (12T-0) 194×299
+      Rectangle "Black and white boy" (12U-0) 194×245
+      Rectangle "Black and white advertisement" (12V-0) 194×274
+      Rectangle "Black and white flyer" (12W-0) 194×272
+      Rectangle "American Apparel woman" (12X-0) 194×251
+      Rectangle "Black and white poster" (12Z-0) 194×257
+      Rectangle "Black and white woman" (131-0) 194×274
+      Rectangle "Pink portrait" (132-0) 194×130
+    Frame "Column 5" (138-0) 194×5080
+      Rectangle "Teal woman image" (139-0) 194×274
+      Rectangle "Teal poster face" (13A-0) 194×299
+      Rectangle "Black woman advertisement" (13B-0) 194×299
+      Rectangle "Black and white graphic" (13C-0) 194×274
+      Rectangle "Black and white poster" (13D-0) 194×274
+      Rectangle "Pink tank top woman" (13E-0) 194×251
+      Rectangle "Woman in black swimsuit" (13G-0) 194×113
+      Rectangle "Red t-shirt poster" (13H-0) 194×251
+      Rectangle "Woman in bathing suit" (13J-0) 194×274
+      Rectangle "Black and white photograph" (13K-0) 194×138
+      Rectangle "Woman in red top" (13L-0) 194×130
+      Rectangle "Black swimsuit poster" (13M-0) 194×299
+      Rectangle "Black and white advertisement" (13N-0) 194×150
+      Rectangle "Pink clothing collage" (13O-0) 194×274
+      Rectangle "Young woman's face" (13Q-0) 194×271
+      Rectangle "Woman in swimsuit" (13R-0) 194×113
+      Rectangle "Red geometric design" (13S-0) 194×272
+      Rectangle "Black and white poster" (13T-0) 194×273
+      Rectangle "Pink blue poster woman" (13U-0) 194×273
+      Rectangle "Yellow poster woman" (13W-0) 194×274
+  Frame "Catalogs" (143-0) 1032×1814
+    Frame "Frame" (144-0) 1032×54
+      Text "Catalogs" (145-0) 1032×30 "Catalogs"
+    Frame "Row 1" (15C-0) 1032×254
+      Rectangle "Black and white portrait" (15D-0) 194×254
+      Rectangle "Color paint swatches" (15E-0) 194×254
+      Rectangle "Young woman in red" (15F-0) 194×254
+      Rectangle "Fashion product display" (15G-0) 194×254
+      Rectangle "Men's and women's t-shirts" (15H-0) 194×254
+    Frame "Row 2" (15J-0) 1032×254
+      Rectangle "Woman in green top" (15K-0) 194×254
+      Rectangle "Fashion pencil skirt" (15L-0) 194×254
+      Rectangle "Fabric swatch collection" (15M-0) 194×254
+      Rectangle "Woman in brown and beige" (15N-0) 194×254
+      Rectangle "Hooded sweatshirts" (15O-0) 194×254
+    Frame "Row 3" (15Q-0) 1032×254
+      Rectangle "Tank top collection" (15R-0) 194×254
+      Rectangle "Black and white man" (15S-0) 194×254
+      Rectangle "Black person lying down" (15T-0) 194×254
+      Rectangle "Person lying on back" (15U-0) 194×254
+      Rectangle "Color swatch collection" (15V-0) 194×254
+    Frame "Row 4" (15X-0) 1032×254
+      Rectangle "Fashion model hoodies" (15Y-0) 194×254
+      Rectangle "Woman in navy blue" (15Z-0) 194×254
+      Rectangle "Black and white photo" (160-0) 194×254
+      Rectangle "Young woman in hoodie" (161-0) 194×254
+      Rectangle "Children with price tags" (162-0) 194×254
+    Frame "Row 5" (164-0) 1032×254
+      Rectangle "Person in red hoodie" (165-0) 194×254
+      Rectangle "Fashion magazine spread" (166-0) 194×254
+      Rectangle "Woman against white" (167-0) 194×254
+      Rectangle "Baby photo collection" (168-0) 194×254
+      Rectangle "Woman in white" (169-0) 194×254
+    Frame "Row 6" (16B-0) 1032×254
+      Rectangle "Young woman in green" (16C-0) 194×254
+      Rectangle "Duffel bag catalog" (16D-0) 194×254
+      Rectangle "Blonde girl in green" (16E-0) 194×254
+      Rectangle "Headbands collage" (16F-0) 194×254
+      Rectangle "Black and white photograph" (16G-0) 194×254
+  Frame "Next project" (TK-0) 1032×54
+    Frame "Frame" (TM-0) 455×54
+      Text "Next" (TO-0) 455×14 "Next"
+      Text "Surface Camera — A f…" (TN-0) 455×30 "Surface Camera — A film camera for iPhone"
+    Text "→" (TL-0) 22×30 "→"

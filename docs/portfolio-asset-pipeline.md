@@ -160,9 +160,10 @@ ffmpeg -i raw-cfr.mp4 -filter_complex "[0:v]trim=0:8,setpts=(PTS-STARTPTS)/2[a];
 
 ## DDS
 - Source: the hosted DDS interview video (`DDS.mp4`), downloaded to the scratchpad `dl/dds/`. Captions are burned into the source.
-- **Homepage reel** `images/dds/dds-home.mp4`: 800 wide, 26.2s, about 410KB, 24fps, CRF 32.
+- **Homepage video** `images/dds/dds-full.mp4`: the full video (175s) with sound, 800 wide, 24fps, CRF 30, AAC 64k mono, faststart, about 6.4MB. Streams and plays muted near the viewport, with the browser's standard controls (play/pause, timeline, sound, fullscreen). Once the visitor turns sound on, seeks or pauses, scrolling no longer starts or pauses it. Only the card's copy links to the DDS page.
+- Old homepage reel `images/dds/dds-home.mp4` (26.2s clip) is no longer used.
   - Cuts: 0.5–17s (title card and the question), 24.3–34s ("huge fan of DDS… not intimidated by rank").
-- The DDS project page keeps the full video with controls.
+- The DDS project page has no video; the full video is on the homepage card.
 
 ## Mac screen captures (Agent Ring, Lineform)
 - Record with macOS `screencapture` (no extra tools):

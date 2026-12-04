@@ -1,0 +1,60 @@
+Frame "Project – Frank – Desktop" (ON-0) 1440×3636
+  Frame "Nav" (Q8-0) 1032×68
+    Text "Carlos Tarrats" (QD-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (Q9-0) 183×15
+      Text "Work" (QC-0) 35×15 "Work"
+      Text "About" (QB-0) 40×15 "About"
+      Text "Contact" (QA-0) 52×15 "Contact"
+  Frame "Header" (PT-0) 1032×313
+    Text "Frank — Local-first …" (Q7-0) 1032×54 "Frank — Local-first feedback for unfinished work"
+    Frame "Meta" (PU-0) 1032×43
+      Frame "Frame" (Q4-0) 200×43
+        Text "Role" (Q6-0) 200×14 "Role"
+        Text "Designed and built i…" (Q5-0) 200×21 "Designed and built it"
+      Frame "Frame" (Q1-0) 200×43
+        Text "When" (Q3-0) 200×14 "When"
+        Text "Spring 2026" (Q2-0) 200×21 "Spring 2026"
+      Frame "Frame" (PY-0) 200×43
+        Text "Type" (Q0-0) 200×14 "Type"
+        Text "Developer tool · Fre…" (PZ-0) 200×21 "Developer tool · Free"
+      Frame "Frame" (PV-0) 200×43
+        Text "Live" (PX-0) 200×14 "Live"
+        Text "GitHub ↗" (PW-0) 200×21 "GitHub ↗"
+  Frame "Lead image" (PR-0) 1032×700
+    Rectangle "Home" (PS-0) 896×560
+  Frame "Story" (PB-0) 1032×870
+    Text "Story title" (PQ-0) 1032×30 "The story"
+    Frame "Premise / Reality" (PJ-0) 1032×114
+      Frame "Frame" (PN-0) 504×114
+        Text "The premise" (PP-0) 504×14 "The premise"
+        Text "A local, easy way to…" (PO-0) 504×90 "A local, easy way to get feedback on unfinished work, for sm"...
+      Frame "Frame" (PK-0) 504×114
+        Text "The reality" (PM-0) 504×14 "The reality"
+        Text "It started as a term…" (PL-0) 504×90 "It started as a terminal helper for rough wireframes. Sharin"...
+    Frame "The plot" (PC-0) 1032×354
+      Frame "Frame" (PH-0) 504×20
+        Text "How it went" (PI-0) 504×14 "How it went"
+      Frame "Frame" (PD-0) 1032×320
+        Text "You start Frank from…" (PG-0) 1032×102 "You start Frank from the terminal and it opens in the browse"...
+        Text "Each comment gets ap…" (PF-0) 1032×102 "Each comment gets approved or dismissed, and a project brief"...
+        Text "Everything stays in …" (PE-0) 1032×68 "Everything stays in ~/.frank on your machine. No accounts, n"...
+  Frame "Part 1" (P3-0) 1032×613
+    Frame "Part header" (P8-0) 1032×30
+      Frame "Frame" (P9-0) 504×30
+        Text "Canvas" (PA-0) 504×30 "Canvas"
+    Frame "Panel – two shops" (P4-0) 1032×403
+      Frame "Frame" (P5-0) 1032×403
+        Rectangle "Canvas editing" (P7-0) 466×291
+        Rectangle "Canvas comments" (P6-0) 466×291
+  Frame "Part 2" (OT-0) 1032×898
+    Frame "Part header" (P0-0) 1032×30
+      Frame "Frame" (P1-0) 504×30
+        Text "Comments on a live p…" (P2-0) 504×30 "Comments on a live page"
+    Frame "Panel – orders" (OX-0) 1032×688
+      Frame "Frame" (OY-0) 1032×688
+        Rectangle "URL review" (OZ-0) 896×560
+  Frame "Next project" (OO-0) 1032×54
+    Frame "Frame" (OQ-0) 428×54
+      Text "Next" (OS-0) 428×14 "Next"
+      Text "Kikoff — A store peo…" (OR-0) 428×30 "Kikoff — A store people want to buy from"
+    Text "→" (OP-0) 22×30 "→"

@@ -1,0 +1,150 @@
+(
+    <div id="MW-0" style={{ backgroundColor: '#FFFFFF', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', fontSynthesis: 'none', height: 'fit-content', MozOsxFontSmoothing: 'grayscale', overflow: 'clip', overflowWrap: 'anywhere', paddingBottom: '120px', paddingInline: '204px', WebkitFontSmoothing: 'antialiased', width: '1440px' }}>
+      <div id="OH-0" style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '68px', justifyContent: 'space-between', width: '100%' }}>
+        <div id="OM-0" style={{ boxSizing: 'border-box', color: '#000000', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '15px', fontWeight: 500, letterSpacing: '-0.04em', lineHeight: '15px' }}>
+          Carlos Tarrats
+        </div>
+        <div id="OI-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '28px' }}>
+          <div id="OL-0" style={{ boxSizing: 'border-box', color: '#000000', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '15px', fontWeight: 500, letterSpacing: '-0.04em', lineHeight: '15px', textDecoration: 'underline 1px', textUnderlineOffset: '4px' }}>
+            Work
+          </div>
+          <div id="OK-0" style={{ boxSizing: 'border-box', color: '#000000', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '15px', fontWeight: 500, letterSpacing: '-0.04em', lineHeight: '15px' }}>
+            About
+          </div>
+          <div id="OJ-0" style={{ boxSizing: 'border-box', color: '#000000', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '15px', fontWeight: 500, letterSpacing: '-0.04em', lineHeight: '15px' }}>
+            Contact
+          </div>
+        </div>
+      </div>
+      <div id="O2-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '56px', paddingTop: '120px', width: '100%' }}>
+        <div id="OG-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '47px', letterSpacing: '-0.055em', lineHeight: '54px', width: '100%' }}>
+          LoCA <span style={{ color: '#8B8B8B' }}>— Local art you can buy off the wall</span>
+        </div>
+        <div id="O3-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '56px', width: '100%' }}>
+          <div id="OD-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
+            <div id="OF-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              Role
+            </div>
+            <div id="OE-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
+              Design advisor
+            </div>
+          </div>
+          <div id="OA-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
+            <div id="OC-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              When
+            </div>
+            <div id="OB-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
+              Since 2020
+            </div>
+          </div>
+          <div id="O7-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
+            <div id="O9-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              Type
+            </div>
+            <div id="O8-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
+              Marketplace · Bootstrapped
+            </div>
+          </div>
+          <div id="O4-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
+            <div id="O6-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              Status
+            </div>
+            <div id="O5-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
+              In development
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="O0-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '700px', justifyContent: 'center', width: '100%' }}>
+        <div id="O1-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/6RAWX8KZ4VXT6R07X2A4J47XHN.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+      </div>
+      <div id="NK-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '56px', paddingBottom: '140px', paddingTop: '120px', width: '100%' }}>
+        <div id="NZ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+          The story
+        </div>
+        <div id="NS-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
+          <div id="NW-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="NY-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              The premise
+            </div>
+            <div id="NX-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              See a piece you like in a coffee shop, scan its code, and buy it right off the wall.
+            </div>
+          </div>
+          <div id="NT-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="NV-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              The reality
+            </div>
+            <div id="NU-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              Three different people had to say yes: the artist, the space, and the buyer.
+            </div>
+          </div>
+        </div>
+        <div id="NL-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+          <div id="NQ-0" style={{ boxSizing: 'border-box', flexShrink: '0', paddingTop: '6px', width: '504px' }}>
+            <div id="NR-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              How it went
+            </div>
+          </div>
+          <div id="NM-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', width: '100%' }}>
+            <div id="NP-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
+              Buying art is intimidating, and artists rarely sell outside galleries. I’ve worked with LoCA since 2020, in an advisory role, on the experience and the interface, and on the e-commerce side: how pages are structured and how people move through buying.
+            </div>
+            <div id="NO-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
+              I mapped the journeys for artists, spaces and buyers, and designed the purchase flow and onboarding. Each artwork’s QR code links to its listing, so finding a piece starts in a real room instead of a search box. Artist sign-up went from several forms to one guided flow.
+            </div>
+            <div id="NN-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
+              LoCA is bootstrapped and growing slowly, from Seattle to Chicago. The site shown here is its newest iteration; the engineering is still underway.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="NC-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '140px', width: '100%' }}>
+        <div id="NH-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
+          <div id="NI-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="NJ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              For artists and spaces
+            </div>
+          </div>
+        </div>
+        <div id="ND-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+          <div id="NE-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
+            <div id="NG-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/55FGZYW8DRSCXFTD0QWRCK1GWJ.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '291px', width: '466px' }} />
+            <div id="NF-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/0ZE3GS5CTMAQBDEJ4S59NTR3CE.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '291px', width: '466px' }} />
+          </div>
+        </div>
+      </div>
+      <div id="N2-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '140px', width: '100%' }}>
+        <div id="N9-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
+          <div id="NA-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="NB-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              From the wall to checkout
+            </div>
+          </div>
+        </div>
+        <div id="N6-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+          <div id="N7-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
+            <div id="N8-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/0QXTGZ0TRJTQABZNN9V09VNF9W.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+          </div>
+        </div>
+        <div id="N3-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+          <div id="N4-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
+            <div id="N5-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/6FAJMJXWV89PS0EB51GVNT0HFA.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+          </div>
+        </div>
+      </div>
+      <div id="MX-0" style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between', width: '100%' }}>
+        <div id="MZ-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+          <div id="N1-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+            Next
+          </div>
+          <div id="N0-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+            American Apparel <span style={{ color: '#8B8B8B' }}>— Catalogs, store launches, and printed collateral</span>
+          </div>
+        </div>
+        <div id="MY-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', lineHeight: '30px' }}>
+          →
+        </div>
+      </div>
+    </div>
+  )

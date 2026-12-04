@@ -1,0 +1,76 @@
+Frame "Project – Lineform – Desktop" (H9-0) 1440×5311
+  Frame "Nav" (J2-0) 1032×68
+    Text "Carlos Tarrats" (J7-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (J3-0) 183×15
+      Text "Work" (J6-0) 35×15 "Work"
+      Text "About" (J5-0) 40×15 "About"
+      Text "Contact" (J4-0) 52×15 "Contact"
+  Frame "Header" (IN-0) 1032×313
+    Text "Lineform — Calm Mark…" (J1-0) 1032×54 "Lineform — Calm Markdown for Mac and iPhone"
+    Frame "Meta" (IO-0) 1032×43
+      Frame "Frame" (IY-0) 200×43
+        Text "Role" (J0-0) 200×14 "Role"
+        Text "Designed and built i…" (IZ-0) 200×21 "Designed and built it"
+      Frame "Frame" (IV-0) 200×43
+        Text "When" (IX-0) 200×14 "When"
+        Text "Since May 2026" (IW-0) 200×21 "Since May 2026"
+      Frame "Frame" (IS-0) 200×43
+        Text "Type" (IU-0) 200×14 "Type"
+        Text "Mac and iPhone app ·…" (IT-0) 200×21 "Mac and iPhone app · Free"
+      Frame "Frame" (IP-0) 200×43
+        Text "Live" (IR-0) 200×14 "Live"
+        Text "lineform.app ↗" (IQ-0) 200×21 "lineform.app ↗"
+  Frame "Lead image" (IL-0) 1032×700
+    Rectangle "Read mode" (IM-0) 896×560
+  Frame "Story" (I5-0) 1032×904
+    Text "Story title" (IK-0) 1032×30 "The story"
+    Frame "Premise / Reality" (ID-0) 1032×114
+      Frame "Frame" (IH-0) 504×114
+        Text "The premise" (IJ-0) 504×14 "The premise"
+        Text "A Mac and iPhone app…" (II-0) 504×90 "A Mac and iPhone app for reading and editing Markdown that f"...
+      Frame "Frame" (IE-0) 504×114
+        Text "The reality" (IG-0) 504×14 "The reality"
+        Text "A little over a week…" (IF-0) 504×60 "A little over a week to the first release, built alone. It h"...
+    Frame "The plot" (I6-0) 1032×388
+      Frame "Frame" (IB-0) 504×20
+        Text "How it went" (IC-0) 504×14 "How it went"
+      Frame "Frame" (I7-0) 1032×354
+        Text "I wasn’t happy with …" (IA-0) 1032×102 "I wasn’t happy with TextEdit and wanted a Markdown editor th"...
+        Text "While building it I …" (I9-0) 1032×102 "While building it I came across a Reddit thread from dyslexi"...
+        Text "Then the focus shift…" (I8-0) 1032×102 "Then the focus shifted to the Markdown AI agents write: plan"...
+  Frame "Part 2" (SG-0) 1032×1636
+    Frame "Part header" (SL-0) 1032×30
+      Frame "Frame" (SM-0) 504×30
+        Text "On iPhone, with your…" (SN-0) 504×30 "On iPhone, with your own AI"
+    Frame "Panel – orders" (SH-0) 1032×693
+      Frame "Panel – editor" (SI-0) 1032×693
+        Rectangle "Models" (SK-0) 260×565
+        Rectangle "Installing" (SJ-0) 260×565
+        Rectangle "Installing" (SP-0) 260×565
+    Frame "Panel – orders" (SQ-0) 1032×693
+      Frame "Panel – editor" (SR-0) 1032×693
+        Rectangle "Models" (SU-0) 260×565
+        Rectangle "Installing" (ST-0) 260×565
+        Rectangle "Installing" (SS-0) 260×565
+  Frame "Part 2" (SV-0) 1032×903
+    Frame "Part header" (T6-0) 1032×30
+      Frame "Frame" (T7-0) 504×30
+        Text "Reading, basics and …" (T8-0) 504×30 "Reading, basics and export"
+    Frame "Panel – orders" (T1-0) 1032×693
+      Frame "Panel – editor" (T2-0) 1032×693
+        Rectangle "Models" (T5-0) 260×565
+        Rectangle "Installing" (T4-0) 260×565
+        Rectangle "Installing" (T3-0) 260×565
+  Frame "Part 1" (HX-0) 1032×613
+    Frame "Part header" (I2-0) 1032×30
+      Frame "Frame" (I3-0) 504×30
+        Text "On the Mac" (I4-0) 504×30 "On the Mac"
+    Frame "Panel – two shops" (HY-0) 1032×403
+      Frame "Frame" (HZ-0) 1032×403
+        Rectangle "Themes card" (I1-0) 466×291
+        Rectangle "Calm theme" (I0-0) 466×291
+  Frame "Next project" (HA-0) 1032×54
+    Frame "Frame" (HC-0) 498×54
+      Text "Next" (HE-0) 498×14 "Next"
+      Text "Control — An AI app …" (HD-0) 498×30 "Control — An AI app that runs entirely on iPhone"
+    Text "→" (HB-0) 22×30 "→"

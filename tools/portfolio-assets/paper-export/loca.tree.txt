@@ -1,0 +1,63 @@
+Frame "Project – LoCA – Desktop" (MW-0) 1440×4334
+  Frame "Nav" (OH-0) 1032×68
+    Text "Carlos Tarrats" (OM-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (OI-0) 183×15
+      Text "Work" (OL-0) 35×15 "Work"
+      Text "About" (OK-0) 40×15 "About"
+      Text "Contact" (OJ-0) 52×15 "Contact"
+  Frame "Header" (O2-0) 1032×313
+    Text "LoCA — Local art you…" (OG-0) 1032×54 "LoCA — Local art you can buy off the wall"
+    Frame "Meta" (O3-0) 1032×43
+      Frame "Frame" (OD-0) 200×43
+        Text "Role" (OF-0) 200×14 "Role"
+        Text "Design advisor" (OE-0) 200×21 "Design advisor"
+      Frame "Frame" (OA-0) 200×43
+        Text "When" (OC-0) 200×14 "When"
+        Text "Since 2020" (OB-0) 200×21 "Since 2020"
+      Frame "Frame" (O7-0) 200×43
+        Text "Type" (O9-0) 200×14 "Type"
+        Text "Marketplace · Bootst…" (O8-0) 200×21 "Marketplace · Bootstrapped"
+      Frame "Frame" (O4-0) 200×43
+        Text "Status" (O6-0) 200×14 "Status"
+        Text "In development" (O5-0) 200×21 "In development"
+  Frame "Lead image" (O0-0) 1032×700
+    Rectangle "Home" (O1-0) 896×560
+  Frame "Story" (NK-0) 1032×840
+    Text "Story title" (NZ-0) 1032×30 "The story"
+    Frame "Premise / Reality" (NS-0) 1032×84
+      Frame "Frame" (NW-0) 504×84
+        Text "The premise" (NY-0) 504×14 "The premise"
+        Text "See a piece you like…" (NX-0) 504×60 "See a piece you like in a coffee shop, scan its code, and bu"...
+      Frame "Frame" (NT-0) 504×84
+        Text "The reality" (NV-0) 504×14 "The reality"
+        Text "Three different peop…" (NU-0) 504×60 "Three different people had to say yes: the artist, the space"...
+    Frame "The plot" (NL-0) 1032×354
+      Frame "Frame" (NQ-0) 504×20
+        Text "How it went" (NR-0) 504×14 "How it went"
+      Frame "Frame" (NM-0) 1032×320
+        Text "Buying art is intimi…" (NP-0) 1032×102 "Buying art is intimidating, and artists rarely sell outside "...
+        Text "I mapped the journey…" (NO-0) 1032×102 "I mapped the journeys for artists, spaces and buyers, and de"...
+        Text "LoCA is bootstrapped…" (NN-0) 1032×68 "LoCA is bootstrapped and growing slowly, from Seattle to Chi"...
+  Frame "Part 1" (NC-0) 1032×613
+    Frame "Part header" (NH-0) 1032×30
+      Frame "Frame" (NI-0) 504×30
+        Text "For artists and spac…" (NJ-0) 504×30 "For artists and spaces"
+    Frame "Panel – two shops" (ND-0) 1032×403
+      Frame "Frame" (NE-0) 1032×403
+        Rectangle "For artists" (NG-0) 466×291
+        Rectangle "For businesses" (NF-0) 466×291
+  Frame "Part 2" (N2-0) 1032×1626
+    Frame "Part header" (N9-0) 1032×30
+      Frame "Frame" (NA-0) 504×30
+        Text "From the wall to che…" (NB-0) 504×30 "From the wall to checkout"
+    Frame "Panel – orders" (N6-0) 1032×688
+      Frame "Frame" (N7-0) 1032×688
+        Rectangle "Artist page" (N8-0) 896×560
+    Frame "Panel – Edit Shop" (N3-0) 1032×688
+      Frame "Frame" (N4-0) 1032×688
+        Rectangle "Artwork page" (N5-0) 896×560
+  Frame "Next project" (MX-0) 1032×54
+    Frame "Frame" (MZ-0) 486×54
+      Text "Next" (N1-0) 486×14 "Next"
+      Text "American Apparel — P…" (N0-0) 486×30 "American Apparel — Print for stores worldwide"
+    Text "→" (MY-0) 22×30 "→"

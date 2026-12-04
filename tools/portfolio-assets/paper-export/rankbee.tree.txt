@@ -1,0 +1,73 @@
+Frame "Project – RankBee – Desktop" (L5-0) 1440×5990
+  Frame "Nav" (MQ-0) 1032×68
+    Text "Carlos Tarrats" (MV-0) 87×15 "Carlos Tarrats"
+    Frame "Frame" (MR-0) 183×15
+      Text "Work" (MU-0) 35×15 "Work"
+      Text "About" (MT-0) 40×15 "About"
+      Text "Contact" (MS-0) 52×15 "Contact"
+  Frame "Header" (MB-0) 1032×313
+    Text "RankBee — How AI mod…" (MP-0) 1032×54 "RankBee — How AI models see a brand"
+    Frame "Meta" (MC-0) 1032×43
+      Frame "Frame" (MM-0) 200×43
+        Text "Role" (MO-0) 200×14 "Role"
+        Text "Founding designer" (MN-0) 200×21 "Founding designer"
+      Frame "Frame" (MJ-0) 200×43
+        Text "When" (ML-0) 200×14 "When"
+        Text "2024 – now" (MK-0) 200×21 "2024 – now"
+      Frame "Frame" (MG-0) 200×43
+        Text "Type" (MI-0) 200×14 "Type"
+        Text "B2B SaaS · Startup" (MH-0) 200×21 "B2B SaaS · Startup"
+      Frame "Frame" (MD-0) 200×43
+        Text "Live" (MF-0) 200×14 "Live"
+        Text "rankbee.ai ↗" (ME-0) 200×21 "rankbee.ai ↗"
+  Frame "Lead image" (M9-0) 1032×700
+    Rectangle "Overview" (MA-0) 896×560
+  Frame "Story" (LT-0) 1032×870
+    Text "Story title" (M8-0) 1032×30 "The story"
+    Frame "Premise / Reality" (M1-0) 1032×114
+      Frame "Frame" (M5-0) 504×114
+        Text "The premise" (M7-0) 504×14 "The premise"
+        Text "When someone asks Ch…" (M6-0) 504×90 "When someone asks ChatGPT for a recommendation, the answer a"...
+      Frame "Frame" (M2-0) 504×114
+        Text "The reality" (M4-0) 504×14 "The reality"
+        Text "There was never data…" (M3-0) 504×60 "There was never data to go on. We tried things quickly and k"...
+    Frame "The plot" (LU-0) 1032×354
+      Frame "Frame" (LZ-0) 504×20
+        Text "How it went" (M0-0) 504×14 "How it went"
+      Frame "Frame" (LV-0) 1032×320
+        Text "I started with RankB…" (LY-0) 1032×102 "I started with RankBee in 2024, when it was an angel-backed "...
+        Text "It’s a founding desi…" (LX-0) 1032×68 "It’s a founding designer role. We talk things out, I try som"...
+        Text "The hard part was sh…" (LW-0) 1032×102 "The hard part was showing data most marketers had never seen"...
+  Frame "Part 1" (LL-0) 1032×613
+    Frame "Part header" (LQ-0) 1032×30
+      Frame "Frame" (LR-0) 504×30
+        Text "Coverage and competi…" (LS-0) 504×30 "Coverage and competitors"
+    Frame "Panel – two shops" (LM-0) 1032×403
+      Frame "Frame" (LN-0) 1032×403
+        Rectangle "Attributes" (LP-0) 466×291
+        Rectangle "Competitors" (LO-0) 466×291
+  Frame "Part 2" (LB-0) 1032×1626
+    Frame "Part header" (LI-0) 1032×30
+      Frame "Frame" (LJ-0) 504×30
+        Text "What to do about it" (LK-0) 504×30 "What to do about it"
+    Frame "Panel – orders" (LF-0) 1032×688
+      Frame "Frame" (LG-0) 1032×688
+        Rectangle "Recommendations" (LH-0) 896×560
+    Frame "Panel – Edit Shop" (LC-0) 1032×688
+      Frame "Frame" (LD-0) 1032×688
+        Rectangle "RankBee AI" (LE-0) 896×560
+  Frame "Part 2" (T9-0) 1032×1626
+    Frame "Part header" (TG-0) 1032×30
+      Frame "Frame" (TH-0) 504×30
+        Text "One bill, a limit fo…" (TI-0) 504×30 "One bill, a limit for each client"
+    Frame "Panel – orders" (TD-0) 1032×688
+      Frame "Frame" (TE-0) 1032×688
+        Rectangle "Recommendations" (TF-0) 896×560
+    Frame "Panel – Edit Shop" (TA-0) 1032×688
+      Frame "Frame" (TB-0) 1032×688
+        Rectangle "RankBee AI" (TC-0) 896×560
+  Frame "Next project" (L6-0) 1032×54
+    Frame "Frame" (L8-0) 607×54
+      Text "Next" (LA-0) 607×14 "Next"
+      Text "Eloquii — A flexible…" (L9-0) 607×30 "Eloquii — A flexible commerce system for plus-size fashion"
+    Text "→" (L7-0) 22×30 "→"
