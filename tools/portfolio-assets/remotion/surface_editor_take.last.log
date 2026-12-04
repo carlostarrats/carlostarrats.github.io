@@ -1,0 +1,8 @@
+0.83 tap 109 801 adjust
+2.39 tap 381 698 whites
+3.05 tap 321 698 warmth-pass
+3.71 tap 321 698 grain
+4.77 drag 120 790 300 790 grain-amount
+6.97 tap 81 698 warmth
+8.03 drag 120 790 280 790 warmth-amount
+11.22 end

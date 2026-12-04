@@ -4,3 +4,6 @@ mood-atlas-src/
 mood-atlas-src/scripts/.lastfm-cache.json
 mood-atlas-src/.env
 .vercel
+
+# Hi-res reel masters (2x Remotion renders), kept locally, too large for Pages
+tools/portfolio-assets/masters/

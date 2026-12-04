@@ -36,7 +36,8 @@
   <script>
     (function(){var t=sessionStorage.getItem('siteTheme');if(t&&t!=='default')document.documentElement.setAttribute('data-theme',t);})();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261027-featured-copy-links">
+  <link rel="stylesheet" href="styles.css?v=20261203-home-v8">
+  <link rel="stylesheet" href="home.css?v=20261203-home-v10">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -53,7 +54,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home">
   <header class="top-bar">
     <a class="site-name" href="index.html" aria-label="Carlos Tarrats — Work">Carlos Tarrats</a>
     <nav class="site-nav" aria-label="Primary navigation">
@@ -62,413 +63,206 @@
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-
-  <!-- Preloader -->
-  <div class="preloader" id="preloader" role="status" aria-label="Loading">
-    <div class="preloader__label" aria-hidden="true">Thinking</div>
-    <div class="preloader__stack">
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-      <div class="preloader__card"></div>
-    </div>
-  </div>
-  <script>
-    (function() {
-      var preloader = document.getElementById('preloader');
-
-      function loadDeferredAssets() {
-        function startDeferredVideo(video) {
-          if (video.dataset.src && !video.querySelector('source')) {
-            var source = document.createElement('source');
-            source.src = video.dataset.src;
-            source.type = 'video/mp4';
-            video.preload = 'metadata';
-            video.appendChild(source);
-            video.load();
-          }
-          var playPromise = video.play();
-          if (playPromise !== undefined) {
-            playPromise.catch(function() {
-              // Autoplay blocked - video will show first frame
-            });
-          }
-        }
-
-        function observeDeferredVideo(video) {
-          if (!('IntersectionObserver' in window)) {
-            startDeferredVideo(video);
-            return;
-          }
-          var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-              if (entry.isIntersecting) {
-                startDeferredVideo(video);
-              } else if (video.querySelector('source')) {
-                video.pause();
-              }
-            });
-          }, { rootMargin: '400px 0px', threshold: 0.01 });
-          observer.observe(video);
-        }
-
-        // Load deferred images
-        document.querySelectorAll('img.deferred').forEach(function(img) {
-          if (img.dataset.src) {
-            img.src = img.dataset.src;
-          }
-        });
-        // Load deferred videos
-        document.querySelectorAll('.deferred-video').forEach(function(video) {
-          if (video.dataset.src) {
-            observeDeferredVideo(video);
-          }
-        });
-        // Load deferred iframes
-        document.querySelectorAll('.deferred-iframe').forEach(function(iframe) {
-          if (iframe.dataset.src) {
-            iframe.src = iframe.dataset.src;
-          }
-        });
-      }
-
-      function onReady(callback) {
-        if (document.readyState === 'loading') {
-          document.addEventListener('DOMContentLoaded', callback);
-        } else {
-          callback();
-        }
-      }
-
-      // Keep first paint visible, but give critical font preloads a short quiet window
-      // before deferred images/videos start competing for the mobile connection.
-      preloader.style.display = 'none';
-      if (document.fonts && document.fonts.ready) {
-        Promise.race([
-          document.fonts.ready,
-          new Promise(function(resolve) { setTimeout(resolve, 1200); })
-        ]).then(function() {
-          onReady(loadDeferredAssets);
-        });
-      } else {
-        onReady(loadDeferredAssets);
-      }
-    })();
-  </script>
-
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  <main id="main-content" class="page">
-    <section class="intro portfolio-hero">
-      <h1>Product designer making complex systems feel clear, useful, and human. <span class="hero__muted">I’ve designed products across startups, enterprise, and public-interest technology.</span></h1>
-      <p class="portfolio-hero__note">I bring deep experience in e-commerce and direct-to-consumer design, along with work on B2B products. Much of my recent work is confidential, so the projects here are a selective record of what I’m able to share.</p>
-    </section>
-
-    <h2 id="selected-work" class="location-line">Selected work <span>Publicly shareable</span></h2>
-    <section class="work-grid" aria-labelledby="selected-work">
-
-    <!-- Defense Digital Service Project -->
-    <div class="project-row project-row--reverse project-row--dds">
-      <a href="projects/dds.html" class="project-row__copy">
-        <span class="project-kind-tag">Government systems</span>
-        <h2><span class="italic color--dds">DDS (DoD) </span>— Bringing modern product design practices into high-security government systems</h2>
-      </a>
-      <a href="projects/dds.html" class="card card--dds" aria-label="View Defense Digital Service project">
-        <img data-src="images/dds/dds-hero.jpg" alt="Defense Digital Service — DoD digital transformation integrating AI, data, cyber, and IT" class="deferred">
-      </a>
-    </div>
-
-    <!-- AdaptiveShop Project -->
-    <div class="project-row project-row--adaptiveshop">
-      <a href="projects/adaptiveshop.html" class="card card--adaptiveshop" aria-label="View AdaptiveShop project">
-        <video loop muted playsinline class="deferred-video" data-src="images/adaptiveshop/adaptiveshop-hero.mp4">
-        </video>
-      </a>
-      <a href="projects/adaptiveshop.html" class="project-row__copy">
-        <div class="project-row__meta">
-          <span class="project-kind-tag">Commerce platform</span>
-          <span class="personal-tag">Personal</span>
-        </div>
-        <h2><span class="italic color--adaptiveshop">AdaptiveShop </span>— A simpler way to start selling online</h2>
-      </a>
-    </div>
-
-    <!-- Control Project -->
-    <div class="project-row project-row--control">
-      <a href="projects/control.html" class="card card--control" aria-label="View Control project">
-        <video loop muted playsinline class="deferred-video" data-src="images/control/control-hero.mp4">
-        </video>
-      </a>
-      <a href="projects/control.html" class="project-row__copy">
-        <div class="project-row__meta">
-          <span class="project-kind-tag">iOS app</span>
-          <span class="personal-tag">Personal</span>
-        </div>
-        <h2><span class="italic color--control">Control </span>— A local-first AI app for iPhone that runs entirely on-device</h2>
-      </a>
-    </div>
-
-    <!-- Frank Project -->
-    <div class="project-row project-row--reverse project-row--frank">
-      <a href="projects/frank.html" class="project-row__copy">
-        <div class="project-row__meta">
-          <span class="project-kind-tag">Web app</span>
-          <span class="personal-tag">Personal</span>
-        </div>
-        <h2><span class="italic color--thayer">Frank </span>— Local-first collaboration for unfinished work</h2>
-      </a>
-      <a href="projects/frank.html" class="card card--frank" aria-label="View Frank project">
-        <video loop muted playsinline class="deferred-video" data-src="images/frank/frank-hero.mp4">
-        </video>
-      </a>
-    </div>
-
-    <!-- RankBee Project -->
-    <div class="project-row project-row--rankbee">
-      <a href="projects/rankbee.html" class="card card--rankbee" aria-label="View RankBee project">
-        <img data-src="images/rankbee/RankBee-Hero.jpg" alt="RankBee — AI visibility platform for generative search optimization" class="deferred">
-      </a>
-      <a href="projects/rankbee.html" class="project-row__copy">
-        <span class="project-kind-tag">Web app</span>
-        <h2><span class="italic color--rankbee">RankBee </span>— Visibility tooling for ChatGPT, Gemini, content quality, and generative search</h2>
-      </a>
-    </div>
-
-    <!-- Lineform Project -->
-    <div class="project-row project-row--lineform">
-      <a href="projects/lineform.html" class="card card--lineform" aria-label="View Lineform project">
-        <video loop muted playsinline class="deferred-video" data-src="images/lineform/lineform-2.mp4">
-        </video>
-      </a>
-      <a href="projects/lineform.html" class="project-row__copy">
-        <div class="project-row__meta">
-          <span class="project-kind-tag">Mac app</span>
-          <span class="personal-tag">Personal</span>
-        </div>
-        <h2><span class="italic color--lineform">Lineform </span>— A calm, local-first Markdown editor for macOS</h2>
-      </a>
-    </div>
-    </section>
-
-    <section class="archive">
-      <h2 class="archive__title">More Work</h2>
-      <div class="archive__list">
-        <div class="archive__row">
-          <a href="https://surfacecamera.app" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Surface Camera <span class="personal-tag">Personal</span></span>
-            <span class="archive__kind">iOS app</span>
-            <span class="archive__purpose">A film camera for iPhone</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published" aria-hidden="true"></span>Online</span>
-            <img src="images/extra/surface-camera-preview.jpg" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="https://luz-photo.app" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Luz Photo <span class="personal-tag">Personal</span></span>
-            <span class="archive__kind">Mac app</span>
-            <span class="archive__purpose">A photo library and editor for macOS</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published" aria-hidden="true"></span>Online</span>
-            <img src="images/extra/luz-photo-preview.jpg" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="projects/loca.html" class="archive__link">
-            <span class="archive__company">LoCA (Ecom)</span>
-            <span class="archive__kind">Web marketplace</span>
-            <span class="archive__purpose">Discovering local art through physical spaces</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--paused"></span>Soon</span>
-            <img src="images/extra/loca-1.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="projects/eloquii.html" class="archive__link">
-            <span class="archive__company">Eloquii (Ecom)</span>
-            <span class="archive__kind">Web + iOS</span>
-            <span class="archive__purpose">Flexible commerce systems for fashion retail</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/eloquii.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="projects/eloquii-checkout-draft.html" class="archive__link">
-            <span class="archive__company">Elq Checkout</span>
-            <span class="archive__kind">Web + iOS</span>
-            <span class="archive__purpose">A cohesive journey from discovery to checkout</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/eloquii-checkout-draft/checkout-1.jpg" alt="" class="archive__preview archive__preview--contain" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="https://artistpdi.org" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">APDI</span>
-            <span class="archive__kind">Website</span>
-            <span class="archive__purpose">A nonprofit arts initiative in Seattle, WA</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/apdi-preview.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="projects/kikoff.html" class="archive__link">
-            <span class="archive__company">Kikoff</span>
-            <span class="archive__kind">Research prototype</span>
-            <span class="archive__purpose">Interactive learning for a credit-building marketplace</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/kikoff/detail-kikoff-6.jpg" alt="" class="archive__preview archive__preview--contain" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="projects/print-media.html" class="archive__link">
-            <span class="archive__company">Print Media</span>
-            <span class="archive__kind">Print collateral</span>
-            <span class="archive__purpose">Catalogs and printed collateral</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/print-1.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="https://aa-steel-phi.vercel.app/" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">AA Gallery</span>
-            <span class="archive__kind">Print collateral</span>
-            <span class="archive__purpose">Creative and brand work for American Apparel</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/aa-gallery-4.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="https://mood-atlas.tarrats.xyz" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Mood Atlas <span class="personal-tag">Personal</span></span>
-            <span class="archive__kind">Web experiment</span>
-            <span class="archive__purpose">Mapping Apple Music through Thayer's mood model</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/mood-atlas-1.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row">
-          <a href="https://art-gallery-publish.vercel.app/" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Photography <span class="personal-tag">Personal</span></span>
-            <span class="archive__kind">Film photography</span>
-            <span class="archive__purpose">Exhibited film photography (non-digital)</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/photography.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row archive__row--removed">
-          <a href="https://muse-site-phi.vercel.app/" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Muse</span>
-            <span class="archive__kind">Personal</span>
-            <span class="archive__purpose">Visual-first media library exploration</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/muse-preview.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row archive__row--removed">
-          <a href="https://github.com/carlostarrats/Replicator" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Replicator</span>
-            <span class="archive__kind">Personal</span>
-            <span class="archive__purpose">Vercel config manager</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/replicator.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row archive__row--removed">
-          <a href="https://github.com/carlostarrats/flip-dif" class="archive__link" target="_blank" rel="noopener">
-            <span class="archive__company">Flip</span>
-            <span class="archive__kind">Personal</span>
-            <span class="archive__purpose">Visual diff tooling for Git commits</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--published"></span>Online</span>
-            <img src="images/extra/flip-2.png" alt="" class="archive__preview" aria-hidden="true">
-          </a>
-        </div>
-        <div class="archive__row archive__row--removed">
-          <div class="archive__link archive__link--disabled" aria-disabled="true">
-            <span class="archive__company">Spirit Ivory</span>
-            <span class="archive__kind">Personal</span>
-            <span class="archive__purpose">Atmospheric exploration game</span>
-            <span class="archive__status"><span class="archive__dot archive__dot--in-progress"></span>Developing</span>
-            <img src="images/extra/spirit-1.png" alt="" class="archive__preview" aria-hidden="true">
-          </div>
-        </div>
+  <main id="main-content" class="home-main">
+    <section class="home-hero">
+      <h1 class="home-hero__title">Product designer making complex systems feel clear, useful, and human. <span class="home-hero__muted">I’ve designed products across startups, enterprise, and public-interest technology.</span></h1>
+      <div class="home-hero__note">
+        <p class="home-hero__line">I work across product, brand, and code.</p>
+        <p class="home-hero__mark"><mark class="marker">Since 2021, most of my work is classified or confidential.</mark></p>
+        <p class="home-hero__line">What’s here is what I can share, not the limit of what I can do.</p>
       </div>
     </section>
 
-    <section class="career">
-      <h2 class="location-line">Highlights:</h2>
-      <div class="career__copy">
-        <div class="career__col">
-          <p class="body career__body">DDS/CDAO: product design lead on modernization initiatives in classified and CUI environments.</p>
-          <p class="body career__body">Led the redesign of Eloquii's ecommerce platform into a modular system marketing could run independently; acquired by Walmart for $100M+.</p>
+    <h2 id="selected-work" class="home-label">Selected work <span class="home-label__muted">Publicly shareable</span></h2>
+
+    <div class="home-work" aria-labelledby="selected-work">
+
+      <!-- 1. AdaptiveShop: Remotion reel (walkthrough, no text) -->
+      <a class="work work--adaptiveshop" href="projects/adaptiveshop.html">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-adaptiveshop" loop muted playsinline aria-hidden="true" data-src="images/adaptiveshop/adaptiveshop-home.mp4"></video>
         </div>
-        <div class="career__col">
-          <p class="body career__body">Senior Visual Designer on Amazon Fashion during its push into high fashion, including the launch of NYFW: Men's with the CFDA.</p>
-          <p class="body career__body">Advising early-stage startups, including RankBee, on product strategy toward product-market fit.</p>
+        <div class="work__caption">
+          <p class="work__title">AdaptiveShop <span class="work__muted">— A simpler way to start selling online</span></p>
+          <p class="work__tag">Commerce platform · Designed &amp; built</p>
+        </div>
+      </a>
+
+      <!-- 2. DDS: copy left, video right -->
+      <a class="work work--side work--dds" href="projects/dds.html">
+        <div class="work__side-copy">
+          <p class="work__tag">Government systems · Classified</p>
+          <p class="work__title">DDS (DoD) <span class="work__muted">— Bringing modern product design into high-security government systems. The work can’t be shown; this is the story it’s part of.</span></p>
+        </div>
+        <div class="work__media work__media--dds">
+          <video class="deferred-video media" loop muted playsinline aria-hidden="true" data-src="images/dds/dds-home.mp4"></video>
+        </div>
+      </a>
+
+      <!-- 3. Surface Camera: Remotion reel (walkthrough, with text). Text reels (Surface, Control) are kept apart -->
+      <a class="work work--surface" href="https://surfacecamera.app" target="_blank" rel="noopener">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-surface" loop muted playsinline aria-hidden="true" data-src="images/surface/surface-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">Surface Camera <span class="work__muted">— A film camera for iPhone</span></p>
+          <p class="work__tag">iOS app · Designed &amp; built</p>
+        </div>
+      </a>
+
+      <!-- 4. Lineform: Remotion reel (walkthrough, no text) -->
+      <a class="work work--lineform" href="projects/lineform.html">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-lineform" loop muted playsinline aria-hidden="true" data-src="images/lineform/lineform-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">Lineform <span class="work__muted">— A calm, local-first Markdown editor for macOS</span></p>
+          <p class="work__tag">Mac app · Designed &amp; built</p>
+        </div>
+      </a>
+
+      <!-- 5. Agent Ring: black tile left, copy right (no project page yet) -->
+      <div class="work work--side work--side-right work--agent-ring">
+        <div class="work__media tile tile--black tile--ring">
+          <video class="deferred-video ring" loop muted playsinline aria-hidden="true" data-src="images/agent-ring/agent-ring-home.mp4"></video>
+        </div>
+        <div class="work__side-copy">
+          <p class="work__tag">Mac screensaver · Designed &amp; built</p>
+          <p class="work__title">Agent Ring <span class="work__muted">— A quiet, burn-in-safe screen that shows what your AI coding agent is doing while you’re away</span></p>
         </div>
       </div>
+
+      <!-- 6. Control: Remotion reel (walkthrough, with text) -->
+      <a class="work work--control" href="projects/control.html">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-control" loop muted playsinline aria-hidden="true" data-src="images/control/control-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">Control <span class="work__muted">— A local-first AI app for iPhone that runs entirely on-device</span></p>
+          <p class="work__tag">iOS app · Designed &amp; built</p>
+        </div>
+      </a>
+
+      <!-- 7. RankBee: Remotion reel (walkthrough, no text) -->
+      <a class="work work--rankbee" href="projects/rankbee.html">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-rankbee" loop muted playsinline aria-hidden="true" data-src="images/rankbee/rankbee-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">RankBee <span class="work__muted">— Visibility tooling for ChatGPT, Gemini, and generative search</span></p>
+          <p class="work__tag">Web app · Advisor</p>
+        </div>
+      </a>
+
+      <!-- 8. Eloquii: the reel is the gray tile -->
+      <a class="work work--eloquii" href="projects/eloquii.html">
+        <div class="work__media">
+          <video class="deferred-video media media--tile" loop muted playsinline aria-hidden="true" data-src="images/eloquii/eloquii-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">Eloquii <span class="work__muted">— A flexible commerce system for plus-size fashion, from catalog to checkout</span></p>
+          <p class="work__tag">Web + iOS · Brand</p>
+        </div>
+      </a>
+
+      <!-- 9. LoCA: Remotion reel (walkthrough, web only, no text) -->
+      <a class="work work--loca" href="projects/loca.html">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-loca" loop muted playsinline aria-hidden="true" data-src="images/loca/loca-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">LoCA <span class="work__muted">— Discovering local art through physical spaces</span></p>
+          <p class="work__tag">Web marketplace</p>
+        </div>
+      </a>
+
+      <!-- 10. American Apparel: Remotion reel (brand, no text) -->
+      <a class="work work--aa" href="https://aa-steel-phi.vercel.app/" target="_blank" rel="noopener">
+        <div class="work__media">
+          <video class="deferred-video media media--round media--reel-aa" loop muted playsinline aria-hidden="true" data-src="images/americanapparel/aa-home.mp4"></video>
+        </div>
+        <div class="work__caption">
+          <p class="work__title">American Apparel <span class="work__muted">— Creative and brand work: catalogs, store launches, and printed collateral</span></p>
+          <p class="work__tag">Print · Brand</p>
+        </div>
+      </a>
+    </div>
+
+    <section class="more" aria-labelledby="more-work">
+      <h2 id="more-work" class="more__title">More work</h2>
+      <ul class="more__list">
+        <li><a class="more__row" href="projects/frank.html"><span class="more__name">Frank</span><span class="more__kind">Web app</span><span class="more__purpose">Local-first collaboration for unfinished work</span><span class="more__status"><span class="more__dot" aria-hidden="true"></span>Online</span><img class="more__preview" src="images/extra/frank-preview.jpg" alt="" aria-hidden="true" loading="lazy"></a></li>
+        <li><a class="more__row" href="https://luz-photo.app" target="_blank" rel="noopener"><span class="more__name">Luz Photo</span><span class="more__kind">Mac app</span><span class="more__purpose">A photo library and editor for macOS</span><span class="more__status"><span class="more__dot" aria-hidden="true"></span>Online</span><img class="more__preview" src="images/extra/luz-preview.jpg" alt="" aria-hidden="true" loading="lazy"></a></li>
+        <li><a class="more__row" href="projects/kikoff.html"><span class="more__name">Kikoff</span><span class="more__kind">Research prototype</span><span class="more__purpose">Interactive learning for a credit-building marketplace</span><span class="more__status"><span class="more__dot" aria-hidden="true"></span>Online</span><img class="more__preview" src="images/extra/kikoff-preview.jpg" alt="" aria-hidden="true" loading="lazy"></a></li>
+        <li><a class="more__row" href="https://artistpdi.org" target="_blank" rel="noopener"><span class="more__name">APDI</span><span class="more__kind">Website</span><span class="more__purpose">A nonprofit arts initiative in Seattle, WA</span><span class="more__status"><span class="more__dot" aria-hidden="true"></span>Online</span><img class="more__preview" src="images/extra/apdi-preview.jpg" alt="" aria-hidden="true" loading="lazy"></a></li>
+        <li><a class="more__row" href="https://mood-atlas.tarrats.xyz" target="_blank" rel="noopener"><span class="more__name">Mood Atlas</span><span class="more__kind">Web experiment</span><span class="more__purpose">Mapping Apple Music through Thayer’s mood model</span><span class="more__status"><span class="more__dot" aria-hidden="true"></span>Online</span><img class="more__preview" src="images/extra/mood-preview.jpg" alt="" aria-hidden="true" loading="lazy"></a></li>
+        <li><a class="more__row" href="https://art-gallery-publish.vercel.app/" target="_blank" rel="noopener"><span class="more__name">Photography</span><span class="more__kind">Film photography</span><span class="more__purpose">Exhibited film photography (non-digital)</span><span class="more__status"><span class="more__dot" aria-hidden="true"></span>Online</span><img class="more__preview" src="images/extra/photo-preview.jpg" alt="" aria-hidden="true" loading="lazy"></a></li>
+      </ul>
     </section>
-
-
   </main>
 
-  <footer class="page">
-    <section class="contact-section">
-      <h2 class="contact-section__title">Contact</h2>
-      <p class="contact-section__links"><a href="mailto:" class="contact-link contact-link--icon" id="contact-link-footer" aria-label="Email"><svg width="28" height="22" aria-hidden="true" viewBox="2 4 20 16" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a> <a href="https://www.linkedin.com/in/carlos-t-b869016" class="linkedin-link" aria-label="LinkedIn profile" target="_blank" rel="noopener"><svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a> <a href="https://x.com/apoge6" class="linkedin-link" aria-label="X profile" target="_blank" rel="noopener"><svg width="24" height="22" aria-hidden="true" viewBox="1.25 2.25 21.58 19.5" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a> <a href="https://github.com/carlostarrats" class="linkedin-link" aria-label="GitHub profile" target="_blank" rel="noopener"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56v-2.13c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18A11.1 11.1 0 0 1 12 6.09c.98 0 1.95.13 2.87.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.14c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a> <span class="contact-section__note">Get in touch.</span></p>
-    </section>
-    <p class="body center">© 2026</p>
+  <footer class="home-footer">
+    <p>© 2026</p>
   </footer>
 
+  <aside class="review-note" id="review-note" aria-label="A note for portfolio reviews" hidden>
+    <div class="review-note__copy">
+      <p class="review-note__title"><mark class="marker">A note for portfolio reviews</mark></p>
+      <p class="review-note__body">I’m very limited in what I can show. My professional work since 2021 is confidential, so reviews focus on personal projects.</p>
+    </div>
+    <button type="button" class="review-note__close" id="review-note-close" aria-label="Dismiss note">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2L12 12M12 2L2 12" fill="none" stroke="#151515" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </aside>
+
   <script>
-    // Obfuscated email to prevent bot scraping
+    // Deferred homepage videos: attach the source near the viewport, pause offscreen.
     (function() {
-      var c = 'contact-link';
-      var a = 'carlos';
-      var b = 'tarrats.xyz';
-      var link = document.getElementById(c);
-      if (link) {
-        link.href = 'mailto:' + a + '@' + b;
-      }
-      var link2 = document.getElementById('contact-link-footer');
-      if (link2) {
-        link2.href = 'mailto:' + a + '@' + b;
-      }
-    })();
-
-    // External links - open in new window, fallback to same window if blocked
-    document.querySelectorAll('.js-external-link').forEach(function(link) {
-      link.addEventListener('click', function(e) {
-        e.preventDefault();
-        var url = this.href;
-        var newWindow = window.open(url, '_blank');
-        if (!newWindow || newWindow.closed || typeof newWindow.closed === 'undefined') {
-          window.location.href = url;
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function start(video) {
+        if (!video.querySelector('source')) {
+          var source = document.createElement('source');
+          source.src = video.dataset.src;
+          source.type = 'video/mp4';
+          video.preload = 'metadata';
+          video.appendChild(source);
+          video.load();
+          video.addEventListener('loadeddata', function() { video.classList.add('is-loaded'); }, { once: true });
         }
-      });
-    });
-
-    // Skeleton loading handlers (deferred images use data-src, load event fires after fonts)
-    (function() {
-      // Handle card videos
-      document.querySelectorAll('.card video').forEach(function(video) {
-        var card = video.closest('.card');
-        video.addEventListener('canplay', function() {
-          card.classList.add('is-loaded');
+        if (reduceMotion) return;
+        var p = video.play();
+        if (p !== undefined) p.catch(function() {});
+      }
+      var videos = document.querySelectorAll('.deferred-video');
+      if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) start(entry.target);
+          else if (entry.target.querySelector('source')) entry.target.pause();
         });
-      });
+      }, { rootMargin: '400px 0px', threshold: 0.01 });
+      videos.forEach(function(v) { observer.observe(v); });
+    })();
 
-      // Handle deferred card images
-      document.querySelectorAll('.card img.deferred').forEach(function(img) {
-        var card = img.closest('.card');
-        img.addEventListener('load', function() {
-          card.classList.add('is-loaded');
+    // More work: image preview follows the pointer on hover-capable desktops.
+    (function() {
+      var canHover = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 800px)');
+      document.querySelectorAll('.more__row').forEach(function(row) {
+        var preview = row.querySelector('.more__preview');
+        row.addEventListener('mousemove', function(e) {
+          if (!canHover.matches || !preview) return;
+          var w = preview.offsetWidth, h = preview.offsetHeight;
+          var left = e.clientX + 44, top = e.clientY - Math.round(h * 0.62);
+          if (left + w > window.innerWidth - 24) left = e.clientX - w - 44;
+          if (top < 24) top = 24;
+          if (top + h > window.innerHeight - 24) top = window.innerHeight - h - 24;
+          preview.style.transform = 'translate(' + Math.round(left) + 'px,' + Math.round(top) + 'px)';
         });
       });
     })();
-
   </script>
+  <script src="review-note.js?v=20261203-home-v8" defer></script>
 
   <!-- Chat Panel -->
   <div class="chat-overlay" id="chat-overlay">
@@ -687,194 +481,6 @@
         });
       }
     })();
-  </script>
-
-  <!-- Drag to scroll -->
-  <script>
-    document.querySelectorAll('.library__scroll, .vinyl__scroll, .photos__scroll').forEach(function(el) {
-      var isDown = false, startX, scrollLeft;
-      el.addEventListener('dragstart', function(e) { e.preventDefault(); });
-      el.addEventListener('mousedown', function(e) {
-        e.preventDefault();
-        isDown = true;
-        el.classList.add('is-dragging');
-        startX = e.pageX - el.offsetLeft;
-        scrollLeft = el.scrollLeft;
-      });
-      el.addEventListener('mouseleave', function() {
-        isDown = false;
-        el.classList.remove('is-dragging');
-      });
-      el.addEventListener('mouseup', function() {
-        isDown = false;
-        el.classList.remove('is-dragging');
-      });
-      window.addEventListener('mouseup', function() {
-        isDown = false;
-        el.classList.remove('is-dragging');
-      });
-      el.addEventListener('mousemove', function(e) {
-        if (!isDown) return;
-        e.preventDefault();
-        el.scrollLeft = scrollLeft - (e.pageX - el.offsetLeft - startX);
-      });
-    });
-  </script>
-
-  <!-- Library tooltip edge handling -->
-  <script>
-    (function() {
-      var library = document.querySelector('.library__scroll');
-      var tooltip = document.getElementById('library-tooltip');
-      if (!library || !tooltip) return;
-      var books = Array.from(library.querySelectorAll('.library__book'));
-      var canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
-      var activeBook = null;
-      var isDragging = false;
-      var lastPointerType = '';
-      var suppressScrollHideUntil = 0;
-
-      function hideTooltip() {
-        activeBook = null;
-        tooltip.classList.remove('is-visible');
-        tooltip.textContent = '';
-      }
-
-      function positionTooltip(x, y) {
-        var viewportPad = 24;
-        var offsetX = 36;
-        var rect = tooltip.getBoundingClientRect();
-        var left = x + offsetX;
-        var top = y - Math.round(rect.height * 0.62);
-        var isCloserToRightEdge = window.innerWidth - x < x;
-        if (isCloserToRightEdge || left + rect.width > window.innerWidth - viewportPad) left = x - rect.width - offsetX;
-        if (left < viewportPad) left = viewportPad;
-        if (top < viewportPad) top = viewportPad;
-        if (top + rect.height > window.innerHeight - viewportPad) top = window.innerHeight - rect.height - viewportPad;
-        tooltip.style.left = Math.round(left) + 'px';
-        tooltip.style.top = Math.round(top) + 'px';
-      }
-
-      function showTooltip(book, x, y) {
-        if (isDragging || !book.dataset.summary) return;
-        activeBook = book;
-        tooltip.textContent = book.dataset.summary;
-        tooltip.classList.add('is-visible');
-        positionTooltip(x, y);
-      }
-
-      books.forEach(function(book) {
-        book.addEventListener('pointerdown', function(e) {
-          lastPointerType = e.pointerType || '';
-        });
-        book.addEventListener('mouseenter', function(e) {
-          if (!canHover.matches) return;
-          showTooltip(book, e.clientX, e.clientY);
-        });
-        book.addEventListener('mousemove', function(e) {
-          if (!canHover.matches || activeBook !== book || isDragging) return;
-          positionTooltip(e.clientX, e.clientY);
-        });
-        book.addEventListener('mouseleave', function() {
-          if (!canHover.matches) return;
-          hideTooltip();
-        });
-        book.addEventListener('focus', function() {
-          if (!canHover.matches) return;
-          var rect = book.getBoundingClientRect();
-          showTooltip(book, rect.left + rect.width / 2, rect.top + 16);
-        });
-        book.addEventListener('blur', function() {
-          if (!canHover.matches) return;
-          hideTooltip();
-        });
-        book.addEventListener('click', function(e) {
-          var isTouchLike = lastPointerType && lastPointerType !== 'mouse';
-          if (canHover.matches && !isTouchLike) return;
-          e.preventDefault();
-          e.stopPropagation();
-          if (activeBook === book && tooltip.classList.contains('is-visible')) {
-            hideTooltip();
-            return;
-          }
-          suppressScrollHideUntil = Date.now() + 350;
-          showTooltip(book, e.clientX, e.clientY);
-        });
-      });
-
-      library.addEventListener('mousedown', function() {
-        isDragging = true;
-        hideTooltip();
-        if (document.activeElement && document.activeElement.classList.contains('library__book')) {
-          document.activeElement.blur();
-        }
-      });
-      library.addEventListener('mouseup', function() {
-        isDragging = false;
-      });
-      library.addEventListener('mouseleave', function() {
-        isDragging = false;
-        hideTooltip();
-      });
-      library.addEventListener('scroll', function() {
-        if (Date.now() < suppressScrollHideUntil) return;
-        hideTooltip();
-      }, { passive: true });
-      document.addEventListener('click', function(e) {
-        if (canHover.matches || library.contains(e.target)) return;
-        hideTooltip();
-      });
-      window.addEventListener('resize', hideTooltip);
-    })();
-  </script>
-
-  <!-- More previews -->
-  <script>
-    (function() {
-      var canHover = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 769px)');
-      var links = document.querySelectorAll('.archive__link .archive__preview');
-      function positionPreview(link, x, y) {
-        var preview = link.querySelector('.archive__preview');
-        if (!preview) return;
-        var width = Math.min(500, window.innerWidth * 0.42);
-        var height = width * (2122 / 2624);
-        var offsetX = 44;
-        var offsetY = -Math.round(height * 0.62);
-        var left = x + offsetX;
-        var top = y + offsetY;
-        if (left + width > window.innerWidth - 24) left = x - width - offsetX;
-        if (top < 24) top = 24;
-        if (top + height > window.innerHeight - 24) top = window.innerHeight - height - 24;
-        preview.style.setProperty('--archive-preview-x', Math.round(left) + 'px');
-        preview.style.setProperty('--archive-preview-y', Math.round(top) + 'px');
-      }
-      links.forEach(function(preview) {
-        var link = preview.closest('.archive__link');
-        link.addEventListener('mousemove', function(e) {
-          if (!canHover.matches) return;
-          positionPreview(link, e.clientX, e.clientY);
-        });
-        link.addEventListener('focus', function() {
-          if (!canHover.matches) return;
-          var rect = link.getBoundingClientRect();
-          positionPreview(link, rect.left + rect.width * 0.34, rect.top + rect.height / 2);
-        });
-      });
-    })();
-  </script>
-
-  <!-- Silk shader skeleton -->
-  <script src="back-to-top.js"></script>
-  <script src="silk-shader.js"></script>
-  <script>
-    SilkShader.attach('.hero-flicker');
-    SilkShader.attach('.card--control');
-    SilkShader.attach('.card--adaptiveshop');
-    SilkShader.attach('.card--lineform');
-    SilkShader.attach('.card--dds');
-    SilkShader.attach('.card--eloquii');
-    SilkShader.attach('.card--rankbee');
-    SilkShader.attach('.card--frank');
   </script>
 </body>
 </html>
