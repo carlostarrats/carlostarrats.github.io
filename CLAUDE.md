@@ -216,11 +216,15 @@ Interactive 3D music visualization (React + Three.js + Vite). Live at https://ta
 **Detailed docs live in `mood-atlas-src/CLAUDE.md`** (gitignored, local-only) — covering the emotion-analysis pipeline (`enrich.js` → `blend.js`), data refresh, and the two-target build/deploy (Vercel primary + GitHub Pages bundled copy). Read that file before working on Mood Atlas.
 
 ## Carlos LLM Chat
-- Side tray chat panel powered by proxy at `carlos-chat-proxy.vercel.app`
+- "Ask my AI" nav button on every page (`chat-modal.js`/`chat-modal.css`) opens the chat as a centered near-black phone over a see-through, lightly blurred highlighter green; proxy at `carlos-chat-proxy.vercel.app`
 - Proxy only works from live domain (not localhost)
 - Starter question buttons for common topics
 - Supports multi-turn conversation history
 - Chat panel cannot be tested locally — test on live site after deploy
+
+## Designing with AI interactions
+- `ai-play.js`: ✨ rains robots, ⚡ glitches the "Faster isn't the same as better" paragraph, 📸 shows a suggestion card
+- Project pages have a full-width light green TL;DR under "The story" (`TLDR` dict in the build script); American Apparel and the AI page have none
 
 ## Preloader
 - "Thinking" screen with animated card stack

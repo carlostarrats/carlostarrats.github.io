@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261204-pp7'
+CSS_V = '20261205-pp11'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -57,6 +57,23 @@ LIVE_LINKS = {
 # Pages whose Paper layer names don't describe the images (copied frames or
 # auto-named): alt text comes from the section instead.
 SECTION_ALTS = {'lineform': 'screen', 'surface': 'screen', 'aa': 'print work'}
+
+# TL;DR right under "The story" heading, full width, for people who won't read the
+# whole page. Mirrored in Paper as a "TL;DR" layer in each Story frame (skipped here). Keep it to one
+# or two sentences: the story, not a feature list (see the copy rules).
+TLDR = {
+    'adaptiveshop': 'A store builder with what a small seller needs already built in, no plugins, from $7.99 a month. I designed and built it on my own, starting with the storefront and working back to the seller tools. It’s live as an MVP I’m still refining.',
+    'dds': 'Nearly four years as a product design lead at the Defense Digital Service, on AI, cyber and operational tools for the Department of Defense. I did discovery on bases in the US and overseas, wrote reports for the leaders who brought us in, helped build MVPs partners took over, and led the design guild. Most of it can’t be shown; this is the public part.',
+    'surface': 'A film camera for iPhone where the film look shows in the viewfinder and is locked to the photo, not a filter added later. I rebuilt the looks from the film makers’ published curves, and I’ve kept shipping updates since July 2026.',
+    'lineform': 'A calm Markdown reader and editor for Mac and iPhone that leaves your files where they are. The reading view borrows from Apple Books, and a thread from dyslexic readers shaped the reading controls.',
+    'control': 'An AI app that runs open-source models entirely on iPhone: no account, no server. It taught me how much small on-device models can and can’t do, and much of the design was cutting what the phone couldn’t handle.',
+    'rankbee': 'I advise a London startup, part-time, on how brands show up in AI assistants. The hard part is making dense data (prompts, attributes and competitors across several AI models) make sense and lead somewhere.',
+    'eloquii': 'As Design Director, I led the redesign of Eloquii’s site and iOS app for plus-size fashion. Modular pages gave the brand room, we replaced a third-party checkout with our own, and the business team could run promotions without pulling in design and engineering.',
+    'loca': 'A marketplace where you scan a code next to a piece of art in a coffee shop and buy it off the wall. As design advisor since 2020, I’ve designed the purchase flow, onboarding and brand, kept simple enough for a tiny engineering budget.',
+    'frank': 'A local-first way to share work running on localhost, collect comments on it, and send the feedback to AI tools. I built it for my own workflow; it grew more than it needed to.',
+    'kikoff': '40% of new users dropped off at Kikoff’s ebook store. Through weekly interviews and prototypes, we narrowed to one direction that combined a guide, quizzes and short modules. It was paused before launch.',
+}
+
 
 # Sections added in code, after the last Paper section (same classes and values
 # as the Paper parts: 25/30 title, 18/26 body at 680, #F0F0F0 panel, 96px below).
@@ -520,6 +537,8 @@ class Builder:
         ind = '  ' * (depth + 2)
         if isinstance(node, str):
             return ind + esc(node) if node.strip() else ''
+        if self.names.get(node.id, '') == 'TL;DR':
+            return ''  # shown in Paper; rendered from TLDR below
         if node.tag == 'svg':
             return ind + svg_html(node)
         if is_img(node):
@@ -677,7 +696,7 @@ HEAD = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://carlos-chat-proxy.vercel.app;">
   <title>{title}</title>
   <meta name="description" content="{desc}">
 
@@ -753,6 +772,7 @@ FOOT = '''    </article>
     </button>
   </div>
   <script src="../project.js?v={cssv}" defer></script>
+  <script src="../chat-modal.js?v=20261205-c6" defer></script>
 </body>
 </html>
 '''
@@ -819,7 +839,19 @@ def build(slug, infos):
     jsonld = '\n'.join('  ' + l for l in jsonld.split('\n'))
     page = HEAD.format(title=html.escape(title), desc=html.escape(desc), url=url, site=SITE,
                        cssv=CSS_V, jsonld=jsonld)
-    page += '\n'.join(out) + '\n' + FOOT.format(cssv=CSS_V)
+    body = '\n'.join(out)
+    tldr = TLDR.get(slug)
+    if tldr:
+        m = re.search(r'( *)<h2 class="pp-h2">The story</h2>\n', body)
+        if not m:
+            sys.exit('%s: no "The story" heading for the TL;DR' % slug)
+        ind = m.group(1)
+        block = ('%s<div class="pp-tldr" style="width:100%%">\n'
+                 '%s  <p class="pp-tldr__label">TL;DR</p>\n'
+                 '%s  <p class="pp-tldr__text">%s</p>\n'
+                 '%s</div>\n') % (ind, ind, ind, esc(tldr), ind)
+        body = body[:m.end()] + block + body[m.end():]
+    page += body + '\n' + FOOT.format(cssv=CSS_V)
     path = os.path.join(ROOT, 'projects', file_)
     hook = os.path.join(JSX_DIR, slug + '.after.py')
     if os.path.exists(hook):  # page-specific additions (e.g. the DDS video)

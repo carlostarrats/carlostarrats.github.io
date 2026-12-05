@@ -14,7 +14,7 @@
 .editorial-page .editorial-content {
   max-width: 1096px !important;
   margin: 0 auto !important;
-  padding: 150px 32px 120px !important;
+  padding: 120px 32px 120px !important;
 }
 
 /* Hero: the homepage h1. */
@@ -251,6 +251,20 @@
   outline-offset: 2px;
 }
 
+/* Desktop: the stage moves up under the two-line intro. LinkedIn, GitHub and X
+   sit beside the paragraph, Email sits 24px below it, and the drawing rises with
+   them. Layers: intro text, then the drawing and blobs (the drawing itself
+   starts below the text, so only the blobs pass over it), then the links. */
+@media (min-width: 800px) {
+  .contact-page .contact-intro {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 0;
+  }
+
+  .contact-stage { margin-top: -56px; }
+}
+
 /* Phone: the links wrap in a cloud above his head instead of fixed spots. */
 @media (max-width: 799px) {
   .contact-page .contact-intro { padding-bottom: 56px; }
@@ -277,6 +291,9 @@
 
   .contact-float__name { font-size: 18px; line-height: 22px; }
 
+  /* The links hug the left, so the drawing rises into the space beside them. */
+  .contact-art { margin-top: -120px; }
+
 
 }
 
@@ -295,8 +312,7 @@
   white-space: nowrap;
 }
 
-/* Paper: 96 above the intro (not the 150 hero), 24 below. */
-.editorial-page .editorial-content:has(.about-intro) { padding-top: 96px !important; }
+/* Same top as Home and Contact; 24 below the intro. */
 
 .editorial-page .editorial-content h1.about-intro,
 .about-lede {
@@ -311,11 +327,8 @@
 
 .editorial-page .editorial-content h1.about-intro { padding-bottom: 24px; }
 
+/* The chat moved to the nav ("Ask my AI"), so the bio runs the full column like the other ledes. */
 .about-bio {
-  display: grid;
-  grid-template-columns: 484px 484px;
-  gap: 64px;
-  align-items: stretch;
   padding: 28px 0 96px;
 }
 
@@ -325,12 +338,17 @@
   gap: 24px;
 }
 
-/* The chat fills the bio column's height. */
-/* contain: size keeps a long conversation from growing the row; it scrolls inside. */
-.about-bio .about-inline-chat {
-  min-height: 0;
-  align-self: stretch;
-  contain: size;
+.about-link--button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
 .about-focus {
@@ -439,7 +457,6 @@
 }
 
 @media (max-width: 799px) {
-  .editorial-page .editorial-content:has(.about-intro) { padding-top: 72px !important; }
 
   .editorial-page .editorial-content h1.about-intro,
   .about-lede {
@@ -447,13 +464,7 @@
     line-height: 27px !important;
   }
 
-  .about-bio {
-    grid-template-columns: 1fr;
-    gap: 40px;
-    padding-bottom: 64px;
-  }
-
-  .about-bio .about-inline-chat { min-height: 480px; contain: none; }
+  .about-bio { padding-bottom: 64px; }
 
   .about-section { gap: 24px; padding-bottom: 64px; }
 
@@ -491,11 +502,34 @@
 /* Experience follows the new sections with Paper's 96px (the section's own padding). */
 .editorial-page .about-section + .work-history { margin-top: 0 !important; }
 
+/* Experience, Library and GitHub use the same rhythm as the sections above:
+   96 between sections, text 34 below each heading (32 + the line's leading). */
+.editorial-page .editorial-content .library,
+.editorial-page .github-activity { margin-top: 96px !important; }
+
+.editorial-page .work-history .library__title { margin-bottom: 0 !important; }
+.editorial-page .work-history__list { padding-top: 32px; min-height: 0; }
+.editorial-page .work-history__rail { top: 65px; }
+.editorial-page .work-history__tick { top: 26px; }
+
+.editorial-page .library__scroll { padding-top: 0; padding-bottom: 0; }
+.editorial-page .github-activity__summary { margin-top: 33px !important; }
+
+@media (max-width: 799px) {
+  .editorial-page .editorial-content .library,
+  .editorial-page .github-activity { margin-top: 64px !important; }
+
+  .editorial-page .library__title { margin-bottom: 24px !important; }
+  .editorial-page .work-history__list { padding-top: 24px; min-height: 0; }
+  .editorial-page .work-history__rail { top: 57px; }
+  .editorial-page .work-history__tick { top: 23px; }
+  .editorial-page .github-activity__summary { margin-top: 25px !important; }
+}
+
 /* ============================================
    DESIGNING WITH AI, from the Paper "Designing with AI – Desktop" artboard:
-   96 above the title, 72 below; sections reuse the About classes.
+   Same top as Home, About and Contact; 72 below the title; sections reuse the About classes.
    ============================================ */
-.editorial-page .editorial-content.ai-page { padding-top: 96px !important; }
 
 .editorial-page .editorial-content h1.ai-title {
   max-width: 880px !important;
@@ -504,6 +538,101 @@
 }
 
 @media (max-width: 799px) {
-  .editorial-page .editorial-content.ai-page { padding-top: 72px !important; }
   .editorial-page .editorial-content h1.ai-title { padding-bottom: 48px; }
+}
+
+/* ============================================
+   DESIGNING WITH AI: small interactions (ai-play.js), one per emoji:
+   ✨ robots rain, ⚡ the paragraph glitches, 📸 a suggestion card.
+   ============================================ */
+.play-emoji {
+  display: inline-block;
+  position: relative;
+  margin: 0 0 0 0.18em;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.85em;
+  line-height: 1;
+  vertical-align: 0.05em;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.play-emoji:hover,
+.play-emoji:focus-visible { transform: scale(1.25) rotate(-8deg); }
+
+.play-emoji:focus-visible {
+  outline: 2px solid #151515;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.play-rain {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.play-rain span {
+  position: absolute;
+  top: -60px;
+  font-family: 'TASA Orbiter', sans-serif;
+  font-weight: 500 !important;
+  line-height: 1;
+  animation-name: play-fall;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.7, 1);
+  animation-fill-mode: both;
+}
+
+@keyframes play-fall {
+  0% { transform: translateY(0) rotate(0); opacity: 0; }
+  10% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateY(calc(100vh + 80px)) rotate(var(--spin)); opacity: 0; }
+}
+
+.play-card {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 12px);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: max-content;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14), 0 0 0 1px rgba(0, 0, 0, 0.05);
+  color: #151515;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  opacity: 0;
+  transform: translate(-50%, 6px);
+  transition: opacity 0.2s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+
+.play-card.is-in { opacity: 1; transform: translate(-50%, 0); }
+
+.play-card__actions { display: flex; gap: 6px; }
+
+.play-card__actions span {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  line-height: 16px;
+}
+
+.play-card__actions span:nth-child(1) { background: #F0F5FC; }
+.play-card__actions span:nth-child(2) { background: #EEF7EF; }
+
+@media (prefers-reduced-motion: reduce) {
+  .play-emoji, .play-card { transition: none; }
 }

@@ -26,7 +26,7 @@ body.home {
   display: flex;
   flex-direction: column;
   gap: 32px;
-  padding: 150px 0 120px;
+  padding: 120px 0 120px;
 }
 
 .home .home-hero__title {
@@ -660,6 +660,12 @@ body.home {
 .home .ai-banner__muted {
   color: #6E6E6E;
   font-weight: 500;
+}
+
+.home .ai-banner__more .text-arrow { display: inline-block; transition: transform 0.2s ease; }
+
+@media (hover: hover) {
+  .home .ai-banner:hover .ai-banner__more .text-arrow { transform: translateX(3px); }
 }
 
 .home .ai-banner__more {

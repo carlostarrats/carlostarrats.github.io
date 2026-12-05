@@ -148,6 +148,40 @@ body.pp {
 .pp .pp-w5, .pp .pp-w5 * { font-weight: 500 !important; }
 .pp .pp-w6, .pp .pp-w6 * { font-weight: 600 !important; }
 
+/* TL;DR ------------------------------------------------------------------ */
+/* A label on a hairline, over a lightly outlined full-width box, right under
+   "The story" (the section's 56px gap sits above and below it). */
+
+.pp .pp-tldr {
+  padding: 20px 24px 22px;
+  border-radius: 10px;
+  background: #EEF7EF;
+}
+
+.pp .pp-tldr__label {
+  margin: 0 0 8px !important;
+  color: #6E6E6E !important;
+  font-size: 12px !important;
+  line-height: 16px !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase;
+  font-weight: 600 !important;
+}
+
+.pp .pp-tldr__text {
+  margin: 0 !important;
+  color: #151515 !important;
+  font-size: 18px !important;
+  line-height: 26px !important;
+  letter-spacing: -0.02em !important;
+  font-weight: 500 !important;
+}
+
+@media (max-width: 799px) {
+  .pp .pp-tldr { padding: 18px 18px 16px; }
+  .pp .pp-tldr__text { font-size: 16px !important; line-height: 23px !important; }
+}
+
 /* Next project ------------------------------------------------------------ */
 
 .pp .pp-next {

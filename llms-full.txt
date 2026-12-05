@@ -27,6 +27,10 @@ URL: https://tarrats.xyz/projects/adaptiveshop.html
 
 ### The story
 
+TL;DR
+
+A store builder with what a small seller needs already built in, no plugins, from $7.99 a month. I designed and built it on my own, starting with the storefront and working back to the seller tools. It’s live as an MVP I’m still refining.
+
 **The premise:** A shop anyone can start without plugins or add-ons, with what a small seller needs already built in, for far less than the big platforms.
 
 **The reality:** About six months, on and off, one person, and an MVP I’m still refining.
@@ -68,6 +72,10 @@ URL: https://tarrats.xyz/projects/dds.html
 - Image: United States Capitol
 
 ### The story
+
+TL;DR
+
+Nearly four years as a product design lead at the Defense Digital Service, on AI, cyber and operational tools for the Department of Defense. I did discovery on bases in the US and overseas, wrote reports for the leaders who brought us in, helped build MVPs partners took over, and led the design guild. Most of it can’t be shown; this is the public part.
 
 **The premise:** DDS’s mandate: bring private-sector product design and engineering into the Department of Defense.
 
@@ -124,6 +132,10 @@ URL: https://tarrats.xyz/projects/surface-camera.html
 
 ### The story
 
+TL;DR
+
+A film camera for iPhone where the film look shows in the viewfinder and is locked to the photo, not a filter added later. I rebuilt the looks from the film makers’ published curves, and I’ve kept shipping updates since July 2026.
+
 **The premise:** A camera that shows the film look in the viewfinder, before you take the photo.
 
 **The reality:** Since July 2026, a steady run of releases, and I’m still refining it: in December 2026 I redid the camera’s controls.
@@ -170,6 +182,10 @@ URL: https://tarrats.xyz/projects/lineform.html
 - Image: Lineform: Calm Markdown for Mac and iPhone
 
 ### The story
+
+TL;DR
+
+A calm Markdown reader and editor for Mac and iPhone that leaves your files where they are. The reading view borrows from Apple Books, and a thread from dyslexic readers shaped the reading controls.
 
 **The premise:** A Mac and iPhone app for reading and editing Markdown that feels fast and calm, and leaves files where they are.
 
@@ -219,6 +235,10 @@ URL: https://tarrats.xyz/projects/control.html
 
 ### The story
 
+TL;DR
+
+An AI app that runs open-source models entirely on iPhone: no account, no server. It taught me how much small on-device models can and can’t do, and much of the design was cutting what the phone couldn’t handle.
+
 **The premise:** An AI app that runs open-source models on the phone itself. No account, no server, nothing sent anywhere.
 
 **The reality:** Small models can do far less than I hoped. Many are quantized by hobbyists to fit on a phone, they’re rarely updated, and their knowledge often stops in 2023 or 2024.
@@ -255,6 +275,10 @@ URL: https://tarrats.xyz/projects/rankbee.html
 - Image: Overview
 
 ### The story
+
+TL;DR
+
+I advise a London startup, part-time, on how brands show up in AI assistants. The hard part is making dense data (prompts, attributes and competitors across several AI models) make sense and lead somewhere.
 
 **The premise:** AI assistants are a new way to search. Rankings still matter, since the models draw on the same sources, but showing up in an AI answer needs its own approach.
 
@@ -295,6 +319,10 @@ URL: https://tarrats.xyz/projects/eloquii.html
 - Image: Fashion website layout
 
 ### The story
+
+TL;DR
+
+As Design Director, I led the redesign of Eloquii’s site and iOS app for plus-size fashion. Modular pages gave the brand room, we replaced a third-party checkout with our own, and the business team could run promotions without pulling in design and engineering.
 
 **The premise:** Eloquii’s mission was “fashion is transformative,” and leadership wanted a site and brand that lived up to it. The CMO, a former colleague, asked me in to meet the team. It turned out to be an interview.
 
@@ -432,6 +460,10 @@ URL: https://tarrats.xyz/projects/loca.html
 - Image: Home
 
 ### The story
+
+TL;DR
+
+A marketplace where you scan a code next to a piece of art in a coffee shop and buy it off the wall. As design advisor since 2020, I’ve designed the purchase flow, onboarding and brand, kept simple enough for a tiny engineering budget.
 
 **The premise:** See a piece you like in a coffee shop, scan its code, and buy it right off the wall.
 
@@ -623,6 +655,10 @@ URL: https://tarrats.xyz/projects/frank.html
 
 ### The story
 
+TL;DR
+
+A local-first way to share work running on localhost, collect comments on it, and send the feedback to AI tools. I built it for my own workflow; it grew more than it needed to.
+
 **The premise:** A local, easy way to get feedback on unfinished work, for small builders who don’t want to live inside big SaaS tools.
 
 **The reality:** It started as a terminal helper for rough wireframes. Sharing those frames turned out to be the interesting problem.
@@ -657,6 +693,10 @@ URL: https://tarrats.xyz/projects/kikoff.html
 - Image: Final direction
 
 ### The story
+
+TL;DR
+
+40% of new users dropped off at Kikoff’s ebook store. Through weekly interviews and prototypes, we narrowed to one direction that combined a guide, quizzes and short modules. It was paused before launch.
 
 **The premise:** At the time, Kikoff built credit through small digital purchases. The store behind them should be worth buying from.
 

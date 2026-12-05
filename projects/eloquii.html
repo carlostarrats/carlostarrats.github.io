@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://carlos-chat-proxy.vercel.app;">
   <title>Eloquii — Redesigning plus-size fashion commerce · Carlos Tarrats</title>
   <meta name="description" content="Eloquii: Redesigning plus-size fashion commerce. Eloquii’s mission was “fashion is transformative,” and leadership wanted a site and brand that lived up to it.">
 
@@ -35,7 +35,7 @@
   <link rel="preload" href="../fonts/TASAOrbiter-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="../fonts/TASAOrbiter-Medium.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="../styles.css?v=20261203-home-v8">
-  <link rel="stylesheet" href="../project.css?v=20261204-pp7">
+  <link rel="stylesheet" href="../project.css?v=20261205-pp11">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -89,6 +89,10 @@
       </section>
       <section class="pp-col" style="--gap:56px;--pt:56px;--pb:96px;width:100%">
         <h2 class="pp-h2">The story</h2>
+        <div class="pp-tldr" style="width:100%">
+          <p class="pp-tldr__label">TL;DR</p>
+          <p class="pp-tldr__text">As Design Director, I led the redesign of Eloquii’s site and iOS app for plus-size fashion. Modular pages gave the brand room, we replaced a third-party checkout with our own, and the business team could run promotions without pulling in design and engineering.</p>
+        </div>
         <div class="pp-row" style="--gap:24px;width:100%">
           <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
             <p class="pp-label">The premise</p>
@@ -345,6 +349,7 @@
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
     </button>
   </div>
-  <script src="../project.js?v=20261204-pp7" defer></script>
+  <script src="../project.js?v=20261205-pp11" defer></script>
+  <script src="../chat-modal.js?v=20261205-c6" defer></script>
 </body>
 </html>

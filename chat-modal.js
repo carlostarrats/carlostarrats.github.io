@@ -1,0 +1,184 @@
+/* "Ask my AI": a nav button on every page that opens the Carlos LLM chat
+   as a phone in the middle of the screen, over the highlighter green. */
+(function () {
+  var nav = document.querySelector('.site-nav');
+  if (!nav) return;
+
+  var scriptSrc = (document.currentScript && document.currentScript.src) || location.href;
+  function asset(path) { return new URL(path, scriptSrc).href; }
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = asset('chat-modal.css?v=20261205-c6');
+  document.head.appendChild(css);
+
+  var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
+  var STARTERS = [
+    'Tell me about your time at DDS',
+    'What’s your design philosophy?',
+    'How do you use AI in your work?',
+    'What makes a great designer?'
+  ];
+
+  var trigger = document.createElement('button');
+  trigger.type = 'button';
+  trigger.className = 'ask-trigger';
+  trigger.setAttribute('aria-haspopup', 'dialog');
+  trigger.innerHTML = '<span class="ask-trigger__dot" aria-hidden="true"></span>Ask my AI';
+  nav.appendChild(trigger);
+
+  var overlay = document.createElement('div');
+  overlay.className = 'ask-overlay';
+  overlay.hidden = true;
+  overlay.innerHTML = [
+    '<button class="ask-close" type="button" aria-label="Close chat">',
+      '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    '</button>',
+    '<div class="ask-phone" role="dialog" aria-modal="true" aria-label="Chat with Carlos’s AI">',
+      '<div class="ask-screen">',
+        '<div class="ask-island" aria-hidden="true"></div>',
+        '<div class="ask-header">',
+          '<img class="ask-header__avatar" src="' + asset('images/carlos-avatar-about.jpg') + '" alt="">',
+          '<div class="ask-header__name">Carlos LLM<span>Answers from my portfolio</span></div>',
+          '<button class="ask-reset" type="button" aria-label="Start over">',
+            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
+          '</button>',
+        '</div>',
+        '<div class="ask-messages" role="log" aria-live="polite"></div>',
+        '<form class="ask-input">',
+          '<input type="text" placeholder="Ask me anything" aria-label="Type a message" maxlength="500" autocomplete="off">',
+          '<button type="submit" aria-label="Send message" disabled>',
+            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>',
+          '</button>',
+        '</form>',
+      '</div>',
+    '</div>'
+  ].join('');
+  document.body.appendChild(overlay);
+
+  var phone = overlay.querySelector('.ask-phone');
+  var messagesEl = overlay.querySelector('.ask-messages');
+  var form = overlay.querySelector('.ask-input');
+  var input = form.querySelector('input');
+  var sendButton = form.querySelector('button');
+  var closeButton = overlay.querySelector('.ask-close');
+  var messages = [];
+  var isLoading = false;
+  var lastFocus = null;
+
+  function renderWelcome() {
+    messagesEl.innerHTML = '';
+    var welcome = document.createElement('div');
+    welcome.className = 'ask-welcome';
+    welcome.innerHTML = '<p class="ask-welcome__title">Hey, ask away.</p><p class="ask-welcome__hint">Ask me anything or try one of these:</p>';
+    var list = document.createElement('div');
+    list.className = 'ask-starters';
+    STARTERS.forEach(function (text) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'ask-starter';
+      b.textContent = text;
+      b.addEventListener('click', function () { send(text); });
+      list.appendChild(b);
+    });
+    welcome.appendChild(list);
+    messagesEl.appendChild(welcome);
+  }
+
+  function addMessage(role, text) {
+    var el = document.createElement('div');
+    el.className = 'ask-msg ask-msg--' + role;
+    el.textContent = text;
+    messagesEl.appendChild(el);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return el;
+  }
+
+  function send(text) {
+    text = (text || '').trim();
+    if (!text || isLoading) return;
+    var welcome = messagesEl.querySelector('.ask-welcome');
+    if (welcome) welcome.remove();
+    messages.push({ role: 'user', content: text });
+    addMessage('user', text);
+    input.value = '';
+    sendButton.disabled = true;
+    isLoading = true;
+    var typing = addMessage('bot', '');
+    typing.innerHTML = '<span class="ask-typing"><span></span><span></span><span></span></span>';
+
+    fetch(PROXY_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'omit',
+      body: JSON.stringify({ messages: messages })
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error(res.status === 429 ? 'Slow down a bit, try again in a minute.' : 'Something went wrong. Try again.');
+        return res.json();
+      })
+      .then(function (data) {
+        typing.remove();
+        var reply = data.response || 'Hmm, I don’t have an answer for that right now. Try asking me something else.';
+        messages.push({ role: 'assistant', content: reply });
+        addMessage('bot', reply);
+      })
+      .catch(function (err) {
+        typing.remove();
+        messages.pop();
+        addMessage('error', err.message || 'Something went wrong. Try again.');
+      })
+      .finally(function () {
+        isLoading = false;
+        sendButton.disabled = !input.value.trim();
+      });
+  }
+
+  function open() {
+    lastFocus = document.activeElement;
+    overlay.hidden = false;
+    document.documentElement.classList.add('ask-open');
+    requestAnimationFrame(function () {
+      overlay.classList.add('is-open');
+      input.focus({ preventScroll: true });
+    });
+  }
+
+  function close() {
+    overlay.classList.remove('is-open');
+    document.documentElement.classList.remove('ask-open');
+    setTimeout(function () { if (!overlay.classList.contains('is-open')) overlay.hidden = true; }, 300);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  function reset() {
+    messages = [];
+    isLoading = false;
+    input.value = '';
+    sendButton.disabled = true;
+    renderWelcome();
+  }
+
+  trigger.addEventListener('click', open);
+  document.querySelectorAll('[data-ask-open]').forEach(function (el) {
+    el.addEventListener('click', function (e) { e.preventDefault(); open(); });
+  });
+  closeButton.addEventListener('click', close);
+  overlay.querySelector('.ask-reset').addEventListener('click', reset);
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+  input.addEventListener('input', function () { sendButton.disabled = !input.value.trim() || isLoading; });
+  form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
+
+  document.addEventListener('keydown', function (e) {
+    if (overlay.hidden) return;
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key === 'Tab') {
+      var items = [closeButton].concat([].slice.call(phone.querySelectorAll('button:not([disabled]), input')));
+      var first = items[0], last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  renderWelcome();
+}());

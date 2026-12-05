@@ -38,7 +38,7 @@ Phones: hero and title 34 / 38, card title 20 / 23, lede 20 / 27, h2 22 / 26, bo
 ### Layout
 - One breakpoint: 800px.
 - Column 1096px max: 1032 content + 32px each side (20px on phones). The top bar lines up with it.
-- Hero: 150px above the h1, 120px below (72 / 72 on phones).
+- Hero: 120px above the h1, 120px below (72 / 72 on phones). Every desktop h1 (Home, project pages, About, Designing with AI, Contact) sits at the same 120px under the nav.
 - Project page gaps and paddings come from Paper and shrink to 0.6× on phones.
 - Underlined links in content: 1px line, 3px offset.
 
@@ -81,6 +81,8 @@ The three local-only folders are safe as long as this Mac is backed up (Time Mac
 
 Pages: adaptiveshop, dds, surface-camera, lineform, control, rankbee, eloquii, loca, american-apparel, frank, kikoff (homepage order; Next links follow it).
 
+Each page has a full-width light green (`#EEF7EF`, no outline) TL;DR box right under the "The story" heading (18/26 text, 16/23 on phones). The text lives in the `TLDR` dict in `build-project-pages.py` (like the link URLs) and is mirrored in Paper as a "TL;DR" layer in each Story frame, which the script skips so it isn't rendered twice. One or two sentences: the story, not a feature list. American Apparel has none (its intro is already short).
+
 ### How they are built
 
 1. Each page is designed in Paper as a 1440-wide artboard named "Project – <Name> – Desktop".
@@ -122,9 +124,11 @@ Pages: adaptiveshop, dds, surface-camera, lineform, control, rankbee, eloquii, l
 
 Hand-built from the Paper artboards "About – Desktop", "Designing with AI – Desktop" and "Contact – Desktop" (2026-12-05), with their styles at the end of `page.css` (loaded after `styles.css`). Phones follow the design guide's phone sizes.
 
-- **About** (`about.html`): intro, bio beside the Carlos LLM chat (484 / 484, 64px gap; the chat uses `contain: size` so it is exactly as tall as the bio and scrolls inside), How I got here (three film photographs in `images/about/photos/`), How I work, Where I learned it, Outside work (record covers, `images/about/records/*-480.jpg`), then the existing Experience timeline, Library and GitHub graph, unchanged. The chat is `about-chat.js` talking to the proxy at carlos-chat-proxy.vercel.app (its code is the separate repo in `carlos-chat-proxy/`); it only answers on the live domain. Update its prompt (`api/chat.js`) whenever site copy changes.
-- **Designing with AI** (`designing-with-ai.html`): linked from the light blue banner under the homepage hero (`.ai-banner` in `home.css`, `#F0F5FC`, hover `#DBE7F8`; gray text `#6E6E6E` because `#8B8B8B` fails contrast on the tint). Frank, Kuato, Lineform and Control link to their GitHub repos (the URLs are also in the Paper layer names).
+- **About** (`about.html`): intro, full-width bio (with an "ask my AI" link that opens the chat), How I got here (three film photographs in `images/about/photos/`), How I work, Where I learned it, Outside work (record covers, `images/about/records/*-480.jpg`), then the existing Experience timeline, Library and GitHub graph. All sections share one rhythm: 96px between sections, text 34px under each heading.
+- **Ask my AI** (`chat-modal.js` + `chat-modal.css`, on every page): the script adds an "Ask my AI" button with a green dot to the nav and opens the Carlos LLM chat as a phone in the middle of the screen (full screen on phones). The chat screen is near-black (`#0F0F0F`, 94% black) with white text and no header line; answers are the highlighter green (`#F2FF66`) and fade out as they scroll under the header; errors are red (`#FF8A80`), secondary text gray `#A3A3A3`. The close button is black with a white X. The page behind turns the homepage highlighter green (`rgba(242, 255, 102, 0.9)`), slightly see-through with a 6px blur. Starters use the four banner tints. It talks to the proxy at carlos-chat-proxy.vercel.app (separate repo in `carlos-chat-proxy/`), so each page's CSP needs `connect-src https://carlos-chat-proxy.vercel.app`; it only answers on the live domain. Update its prompt (`api/chat.js`) whenever site copy changes. Any element with `data-ask-open` also opens it.
+- **Designing with AI** (`designing-with-ai.html`): three emoji interactions in `ai-play.js` (✨ rains robots, ⚡ in the "Faster isn't the same as better" heading glitches that paragraph through other glyphs and back in 0.6s, 📸 after "invite friends." shows a suggestion card (no flash) that stays on screen on phones; tap and focus work too, reduced motion skips the rain and glitch). Linked from the light blue banner under the homepage hero (`.ai-banner` in `home.css`, `#F0F5FC`, hover `#DBE7F8`; gray text `#6E6E6E` because `#8B8B8B` fails contrast on the tint). Frank, Kuato, Lineform and Control link to their GitHub repos (the URLs are also in the Paper layer names).
 - **Contact** (`contact.html`): "Say hello." and the subline, then the drawing with four links floating above his head like thoughts.
+  - Desktop: the subline is two lines and the stage sits 56px up under it, so LinkedIn, GitHub and X float beside the text and Email sits 24px below it. Layers: intro text, then the drawing and blobs, then the links.
   - The drawing is a plain sharp image (`images/contact/contact-portrait-sharp.webp`, the original with a light unsharp mask). `contact-metamorphosis.html?layer=blobs&oy=0.55&s=1.4415` draws only the morphing blobs on a transparent canvas, multiplied over it (`mix-blend-mode: multiply`). `oy` raises the blobs, `s` shrinks them; the canvas starts 100px above the links so the blobs never hit a top edge.
   - Links: banner tints (Email blue `#F0F5FC`, LinkedIn purple `#F4F0FB`, GitHub green `#EEF7EF`, X orange `#FEF4EC`), each a step darker on hover. `contact-float.js` drifts them on slow loops; the hovered or focused link eases to a stop. No motion with reduced motion or on phones, where the links stack.
   - Inline links in content (About, AI page): 1px underline, 3px offset, gray `#8E8E8E` on hover.
