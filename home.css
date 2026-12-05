@@ -266,6 +266,9 @@ body.home {
 
 .home .tile--black { background-color: #000000; }
 
+/* Round the Agent Ring tile like the other cards. */
+.home .tile--ring { border-radius: 6px; overflow: hidden; }
+
 .home .tile--ring { aspect-ratio: 912 / 600; }
 
 .home .tile--ring .ring {
@@ -550,11 +553,7 @@ body.home {
   .home .work__copy { display: contents; }
   .home .work__caption .work__more { order: 3; }
 
-  .home .media--tile { aspect-ratio: 350 / 300; }
   .home .work__media--dds .media { aspect-ratio: 350 / 197; }
-
-  .home .tile--ring { aspect-ratio: auto; height: 300px; }
-  .home .tile--ring .ring { height: 280px; }
 
   .home .more { padding-bottom: 96px; }
 

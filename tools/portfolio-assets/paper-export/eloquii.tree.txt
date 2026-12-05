@@ -1,4 +1,4 @@
-Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
+Frame "Project – Eloquii – Desktop" (16I-0) 1440×13054
   Frame "Nav" (1BD-0) 1032×68
     Text "Carlos Tarrats" (1BI-0) 87×15 "Carlos Tarrats"
     Frame "Frame" (1BE-0) 183×15
@@ -34,18 +34,18 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
       Frame "Frame" (1AY-0) 1032×456
         Text "Eloquii sold fashion…" (1B0-0) 1032×102 "Eloquii sold fashion in sizes 14 to 28, mostly online. As De"...
         Text "We started with cust…" (1AZ-0) 1032×102 "We started with customer interviews, observation and persona"...
-        Text "The old site had so …" (1G6-0) 1032×136 "The old site had so few slots that brand had to fight for ev"...
-  Frame "Part – homepage" (1FO-0) 1032×2981
+        Text "The old site had so …" (1G6-0) 1032×204 "The old site had so few slots that brand had to fight for ev"...
+  Frame "Part – homepage" (1FO-0) 1032×2700
     Text "A homepage for every…" (1FP-0) 1032×30 "A homepage for everyday and for big days"
-    Text "Most days the homepa…" (1FQ-0) 680×104 "Most days the homepage stacked several stories, and each slo"...
+    Text "Most days the top of…" (1FQ-0) 680×78 "Most days the top of the homepage was a banner with a smalle"...
     Frame "Panel – mobile homepages" (1FR-0) 1032×704
       Frame "Frame" (1FS-0) 952×592
         Frame "Frame" (1FT-0) 259×592
           Rectangle "Mobile clothing website" (1FU-0) 259×560
-          Text "Everyday" (1FV-0) 259×18 "Everyday"
+          Text "Everyday: a short, w…" (1FV-0) 259×18 "Everyday: a short, wide banner"
         Frame "Frame" (1FW-0) 259×592
           Rectangle "Clothing brand website" (1FX-0) 259×560
-          Text "Launch day: one imag…" (1FY-0) 259×18 "Launch day: one image across"
+          Text "Takeover day: a tall…" (1FY-0) 259×18 "Takeover day: a tall image for mobile"
     Frame "Desktop pair" (1H6-0) 1032×906
       Text "On desktop the banne…" (1H7-0) 680×52 "On desktop the banner took three quarters of the width most "...
       Frame "Panel – desktop pairs" (1H8-0) 1032×402
@@ -165,11 +165,11 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×12088
       Frame "Frame" (1GP-0) 952×292
         Rectangle "Women in different tops" (1GT-0) 446×292
         Rectangle "Women in dresses" (1GR-0) 446×292
-  Frame "Part – leading design" (1ED-0) 1032×428
+  Frame "Part – leading design" (1ED-0) 1032×530
     Frame "Frame" (1EE-0) 1032×46
       Text "Leading design" (1EF-0) 1032×30 "Leading design"
-    Text "Eloquii wasn’t a des…" (1EG-0) 1032×102 "Eloquii wasn’t a design-led company when I joined, so a lot "...
-    Text "I hired, managed and…" (1EH-0) 1032×136 "I hired, managed and mentored a team of up to four designers"...
+    Text "When a new CTO arriv…" (1EG-0) 1032×204 "When a new CTO arrived, he found the same problems I had, an"...
+    Text "I coached the design…" (1EH-0) 1032×136 "I coached the designers I inherited, replaced two along the "...
   Frame "Next project" (16J-0) 1032×54
     Frame "Frame" (16L-0) 783×54
       Text "Next" (16N-0) 783×14 "Next"
