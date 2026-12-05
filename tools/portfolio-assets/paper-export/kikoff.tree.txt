@@ -1,4 +1,4 @@
-Frame "Project – Kikoff – Desktop" (QE-0) 1440×4311
+Frame "Project – Kikoff – Desktop" (QE-0) 1440×4379
   Frame "Nav" (RZ-0) 1032×68
     Text "Carlos Tarrats" (S4-0) 87×15 "Carlos Tarrats"
     Frame "Frame" (S0-0) 183×15
@@ -22,26 +22,26 @@ Frame "Project – Kikoff – Desktop" (QE-0) 1440×4311
         Text "Paused before launch" (RN-0) 200×21 "Paused before launch"
   Frame "Lead image" (RI-0) 1032×700
     Rectangle "Final direction" (RJ-0) 896×512
-  Frame "Story" (R2-0) 1032×938
+  Frame "Story" (R2-0) 1032×1006
     Text "Story title" (RH-0) 1032×30 "The story"
     Frame "Premise / Reality" (RA-0) 1032×114
       Frame "Frame" (RE-0) 504×114
         Text "The premise" (RG-0) 504×14 "The premise"
-        Text "Kikoff builds credit…" (RF-0) 504×90 "At the time, Kikoff built credit through small digital purch"...
+        Text "At the time, Kikoff …" (RF-0) 504×90 "At the time, Kikoff built credit through small digital purch"...
       Frame "Frame" (RB-0) 504×114
         Text "The reality" (RD-0) 504×14 "The reality"
         Text "40% of new users dro…" (RC-0) 504×90 "40% of new users dropped off at the store. They found the eb"...
-    Frame "The plot" (R3-0) 1032×422
+    Frame "The plot" (R3-0) 1032×490
       Frame "Frame" (R8-0) 504×20
         Text "How it went" (R9-0) 504×14 "How it went"
-      Frame "Frame" (R4-0) 1032×388
-        Text "Kikoff lets people b…" (R7-0) 1032×102 "Kikoff let people build credit through low-cost purchases th"...
-        Text "I led discovery thro…" (R6-0) 1032×136 "Discovery was a shared effort. Each week we ran several user"...
-        Text "The conversational g…" (R5-0) 1032×102 "We started wide and narrowed to three directions: a conversa"...
+      Frame "Frame" (R4-0) 1032×456
+        Text "Kikoff let people bu…" (R7-0) 1032×102 "Kikoff let people build credit through low-cost purchases th"...
+        Text "Discovery was a shar…" (R6-0) 1032×136 "Discovery was a shared effort. Each week we ran several user"...
+        Text "We started wide and …" (R5-0) 1032×170 "We started wide and narrowed to three directions: a conversa"...
   Frame "Part 1" (QU-0) 1032×588
     Frame "Part header" (QZ-0) 1032×30
       Frame "Frame" (R0-0) 504×30
-        Text "Three directions" (R1-0) 504×30 "Three directions"
+        Text "Early thinking" (R1-0) 504×30 "Early thinking"
     Frame "Panel – two shops" (QV-0) 1032×378
       Frame "Frame" (QW-0) 1032×378
         Rectangle "Chat flows" (QY-0) 466×266
@@ -49,7 +49,7 @@ Frame "Project – Kikoff – Desktop" (QE-0) 1440×4311
   Frame "Part 2" (QK-0) 1032×1530
     Frame "Part header" (QR-0) 1032×30
       Frame "Frame" (QS-0) 504×30
-        Text "From testing to a di…" (QT-0) 504×30 "From testing to a direction"
+        Text "From testing to thre…" (QT-0) 504×30 "From testing to three directions"
     Frame "Panel – orders" (QO-0) 1032×640
       Frame "Frame" (QP-0) 1032×640
         Rectangle "Interview learnings" (QQ-0) 896×512

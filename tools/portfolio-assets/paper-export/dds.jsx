@@ -93,6 +93,9 @@
             <div id="D4-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
               Discovery meant going where the work happened. I traveled to military bases in the US and overseas to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
             </div>
+            <div id="1KP-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
+              Some of the people we met felt lost or unheard, and part of the job was making sure they knew their work mattered. But a project had to solve the larger problem, and sometimes someone’s real pain wasn’t it. Then I had to park it and focus where the work would count most. Security rules also limited our tools, AI included, so much of the work happened on paper.
+            </div>
             <div id="D3-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
               I also led the design guild, the link between our designers and the DDS director. The work spanned several security environments, and DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
             </div>

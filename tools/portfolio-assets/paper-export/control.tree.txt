@@ -1,4 +1,4 @@
-Frame "Project – Control – Desktop" (J8-0) 1440×3965
+Frame "Project – Control – Desktop" (J8-0) 1440×4131
   Frame "Nav" (KZ-0) 1032×68
     Text "Carlos Tarrats" (L4-0) 87×15 "Carlos Tarrats"
     Frame "Frame" (L0-0) 183×15
@@ -24,22 +24,22 @@ Frame "Project – Control – Desktop" (J8-0) 1440×3965
     Rectangle "Setup" (KJ-0) 280×608
     Rectangle "Ring" (KI-0) 280×608
     Rectangle "Chat" (KH-0) 280×608
-  Frame "Story" (K0-0) 1032×904
+  Frame "Story" (K0-0) 1032×1070
     Text "Story title" (KF-0) 1032×30 "The story"
-    Frame "Premise / Reality" (K8-0) 1032×114
-      Frame "Frame" (KC-0) 504×114
+    Frame "Premise / Reality" (K8-0) 1032×144
+      Frame "Frame" (KC-0) 504×144
         Text "The premise" (KE-0) 504×14 "The premise"
         Text "An AI app that runs …" (KD-0) 504×90 "An AI app that runs open-source models on the phone itself. "...
-      Frame "Frame" (K9-0) 504×114
+      Frame "Frame" (K9-0) 504×144
         Text "The reality" (KB-0) 504×14 "The reality"
-        Text "Small models can do …" (KA-0) 504×60 "Small models can do far less than I hoped. Many are quantize"...
-    Frame "The plot" (K1-0) 1032×388
+        Text "Small models can do …" (KA-0) 504×120 "Small models can do far less than I hoped. Many are quantize"...
+    Frame "The plot" (K1-0) 1032×524
       Frame "Frame" (K6-0) 504×20
         Text "How it went" (K7-0) 504×14 "How it went"
-      Frame "Frame" (K2-0) 1032×354
-        Text "I wanted to learn fi…" (K5-0) 1032×68 "I wanted to learn about on-device AI firsthand. Privacy is g"...
+      Frame "Frame" (K2-0) 1032×490
+        Text "I wanted to learn ab…" (K5-0) 1032×136 "I wanted to learn about on-device AI firsthand. Privacy is g"...
         Text "It started bigger: s…" (K4-0) 1032×136 "It started bigger: speech input, avatars that reacted to you"...
-        Text "What shipped is text…" (K3-0) 1032×102 "Underneath is a bridge to llama.cpp. In 2025 it was the most"...
+        Text "Underneath is a brid…" (K3-0) 1032×170 "Underneath is a bridge to llama.cpp. In 2025 it was the most"...
   Frame "Part 2" (S8-0) 1032×903
     Frame "Part header" (SD-0) 1032×30
       Frame "Frame" (SE-0) 504×30

@@ -29,7 +29,8 @@ Notes for AI agents: https://tarrats.xyz/agents.md
 
 ## Optional
 
-- [About](https://tarrats.xyz/about.html): Background, experience, and reading list.
+- [About](https://tarrats.xyz/about.html): Background (photography and art before design), how he works, where he learned it, experience, records and reading list.
+- [Designing with AI](https://tarrats.xyz/designing-with-ai.html): How he uses AI (prototyping, research, small decisions, disposable tools like Frank and Kuato), AI in products, where interfaces are going, and what concerns him.
 - [Contact](https://tarrats.xyz/contact.html): Email, LinkedIn, GitHub, X.
 - [Mood Atlas](https://mood-atlas.tarrats.xyz): Apple Music mapped through Thayer's mood model (web experiment).
 - [Luz Photo](https://luz-photo.app): A photo library and editor for macOS.

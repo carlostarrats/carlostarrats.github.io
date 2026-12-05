@@ -1,4 +1,4 @@
-Frame "Project – Eloquii – Desktop" (16I-0) 1440×13054
+Frame "Project – Eloquii – Desktop" (16I-0) 1440×13620
   Frame "Nav" (1BD-0) 1032×68
     Text "Carlos Tarrats" (1BI-0) 87×15 "Carlos Tarrats"
     Frame "Frame" (1BE-0) 183×15
@@ -19,7 +19,7 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×13054
         Text "Web + iOS · Brand" (1B4-0) 200×21 "Web + iOS · Brand"
   Frame "Lead image" (1BJ-0) 1032×700
     Rectangle "Fashion website layout" (1BK-0) 896×560
-  Frame "Story" (1AW-0) 1032×958
+  Frame "Story" (1AW-0) 1032×1152
     Text "Story title" (1I3-0) 1032×30 "The story"
     Frame "Premise / Reality" (1I4-0) 1032×174
       Frame "Frame" (1I8-0) 504×174
@@ -27,14 +27,15 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×13054
         Text "Eloquii’s mission wa…" (1I9-0) 504×150 "Eloquii’s mission was “fashion is transformative,” and leade"...
       Frame "Frame" (1I5-0) 504×174
         Text "The reality" (1I7-0) 504×14 "The reality"
-        Text "Eloquii wasn’t desig…" (1I6-0) 504×120 "Eloquii wasn’t design-led. Design was told what to make inst"...
-    Frame "The plot" (1AX-0) 1032×490
+        Text "Eloquii wasn’t desig…" (1I6-0) 504×120 "Eloquii wasn’t design-led, the site was in rough shape, and "...
+    Frame "The plot" (1AX-0) 1032×684
       Frame "Frame" (1IB-0) 504×20
         Text "How it went" (1IC-0) 504×14 "How it went"
-      Frame "Frame" (1AY-0) 1032×456
+      Frame "Frame" (1AY-0) 1032×650
         Text "Eloquii sold fashion…" (1B0-0) 1032×102 "Eloquii sold fashion in sizes 14 to 28, mostly online. As De"...
-        Text "We started with cust…" (1AZ-0) 1032×102 "We started with customer interviews, observation and persona"...
+        Text "We started with cust…" (1AZ-0) 1032×204 "We started with customer interviews, observation and persona"...
         Text "The old site had so …" (1G6-0) 1032×204 "The old site had so few slots that brand had to fight for ev"...
+        Text "Acquisition" (1JF-0) 1032×68 "In October 2018 Walmart acquired Eloquii. Its announcement c"...
   Frame "Part – homepage" (1FO-0) 1032×2700
     Text "A homepage for every…" (1FP-0) 1032×30 "A homepage for everyday and for big days"
     Text "Most days the top of…" (1FQ-0) 680×78 "Most days the top of the homepage was a banner with a smalle"...
@@ -117,14 +118,39 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×13054
         Rectangle "Elquii clothing brand" (1GC-0) 212×265
         Rectangle "Clothing store sign-up form" (1CS-0) 212×265
         Rectangle "Online clothing store page" (1CT-0) 212×265
-  Frame "Part – iOS" (1CV-0) 1032×754
+  Frame "Part – iOS" (1CV-0) 1032×1058
     Text "The iOS app" (1CW-0) 1032×30 "The iOS app"
+    Text "iOS note" (1KE-0) 680×52 "The app shipped in early 2019, shortly before I left. I set "...
     Frame "Panel – iOS" (1CX-0) 1032×588
       Frame "Frame" (1HE-0) 952×476
         Rectangle "Smiling woman on phone" (1HF-0) 220×476
         Rectangle "App home screen" (1J2-0) 220×476
         Rectangle "Mobile fashion app" (1HG-0) 220×476
         Rectangle "App product page" (1J3-0) 220×476
+    Frame "App Store reviews" (1JO-0) 1032×172
+      Frame "Rating" (1JP-0) 200×104
+        Text "4.3" (1JQ-0) 200×64 "4.3"
+        Text "App Store rating at …" (1JR-0) 200×32 "App Store rating at launch, 2019"
+      Frame "Review" (1JT-0) 360×138
+        SVG "SVG" (1JU-0) 92×16
+          SVGVisualElement <g> "Group" (1JV-0) 92×15
+            SVGVisualElement <path> "Path" (1JW-0) 16×15
+            SVGVisualElement <path> "Path" (1JX-0) 16×15
+            SVGVisualElement <path> "Path" (1JY-0) 16×15
+            SVGVisualElement <path> "Path" (1JZ-0) 16×15
+            SVGVisualElement <path> "Path" (1K0-0) 16×15
+        Text "“Beautiful design an…" (1K1-0) 360×78 "“Beautiful design and easy to use! I love how simple the app"...
+        Text "Deejmeister, App Sto…" (1K2-0) 360×20 "Deejmeister, App Store, April 2019"
+      Frame "Review" (1K4-0) 360×164
+        SVG "SVG" (1K7-0) 92×16
+          SVGVisualElement <g> "Group" (1K8-0) 92×15
+            SVGVisualElement <path> "Path" (1KD-0) 16×15
+            SVGVisualElement <path> "Path" (1KC-0) 16×15
+            SVGVisualElement <path> "Path" (1KB-0) 16×15
+            SVGVisualElement <path> "Path" (1KA-0) 16×15
+            SVGVisualElement <path> "Path" (1K9-0) 16×15
+        Text "“Im so excited to se…" (1K6-0) 360×104 "“Im so excited to see that eloquii has launched its mobile a"...
+        Text "Mehreen_f, App Store…" (1K5-0) 360×20 "Mehreen_f, App Store, 2019"
   Frame "Part – email" (1D3-0) 1032×838
     Text "Email" (1D4-0) 1032×30 "Email"
     Frame "Panel – email" (1D5-0) 1032×672
@@ -165,11 +191,11 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×13054
       Frame "Frame" (1GP-0) 952×292
         Rectangle "Women in different tops" (1GT-0) 446×292
         Rectangle "Women in dresses" (1GR-0) 446×292
-  Frame "Part – leading design" (1ED-0) 1032×530
+  Frame "Part – leading design" (1ED-0) 1032×598
     Frame "Frame" (1EE-0) 1032×46
       Text "Leading design" (1EF-0) 1032×30 "Leading design"
     Text "When a new CTO arriv…" (1EG-0) 1032×204 "When a new CTO arrived, he found the same problems I had, an"...
-    Text "I coached the design…" (1EH-0) 1032×136 "I coached the designers I inherited, replaced two along the "...
+    Text "I coached the design…" (1EH-0) 1032×204 "I coached the designers I inherited, replaced two along the "...
   Frame "Next project" (16J-0) 1032×54
     Frame "Frame" (16L-0) 783×54
       Text "Next" (16N-0) 783×14 "Next"

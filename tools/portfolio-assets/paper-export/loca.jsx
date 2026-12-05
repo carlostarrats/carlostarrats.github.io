@@ -94,7 +94,7 @@
               I’ve worked with LoCA since 2020 as a design advisor. We started with the simplest way to sell art in a room: a QR code on each piece that links to its listing. I designed the purchase flow and onboarding, how the three sides talk to each other (invites and automated messages), and the brand: the logo, the look on social, posters and flyers.
             </div>
             <div id="NN-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              The live site shows its age. The new site shown here is far better, because AI lets us build more ourselves and there are now real engineers on the team. LoCA is based in Seattle and growing slowly, with footholds in Chicago and Portland.
+              With so little money for engineering, what got built often wasn’t what we designed, and there was no budget to redo it. That pushed me to design for the least complexity possible, so there was less to get wrong. The new site shown here is far better, because AI lets us build more ourselves and there are now real engineers on the team. LoCA is based in Seattle and growing slowly, with footholds in Chicago and Portland.
             </div>
           </div>
         </div>

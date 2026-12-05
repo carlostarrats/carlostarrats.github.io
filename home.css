@@ -607,3 +607,85 @@ body.home {
 
   .home .review-note__copy { gap: 5px; }
 }
+
+/* Designing with AI banner, under the hero (Paper "Designing with AI banner",
+   Home – Desktop). Light blue #F0F5FC picked 2026-12-05; gray text is #6E6E6E
+   because #8B8B8B fails 4.5:1 on the tint. Hover deepens the tint. */
+.home .ai-banner {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 24px;
+  border-radius: 6px;
+  background: #F0F5FC;
+  color: #151515;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.home .ai-banner:hover { background: #DBE7F8; }
+
+/* Paper: 72px from the banner to the "Selected work" label. */
+.home .ai-banner + .home-label { padding-top: 72px; }
+
+.home .ai-banner:focus-visible {
+  outline: 2px solid #151515;
+  outline-offset: 2px;
+}
+
+.home .ai-banner__label {
+  flex-shrink: 0;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.home .ai-banner__body {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.home .ai-banner__text {
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
+.home .ai-banner__muted {
+  color: #6E6E6E;
+  font-weight: 500;
+}
+
+.home .ai-banner__more {
+  flex-shrink: 0;
+  color: #6E6E6E;
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+@media (max-width: 799px) {
+  .home .ai-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px 20px;
+  }
+
+  .home .ai-banner__body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .home .ai-banner__text { font-size: 16px; line-height: 23px; }
+  .home .ai-banner__more { font-size: 15px; line-height: 20px; }
+  .home .ai-banner + .home-label { padding-top: 44px; }
+}

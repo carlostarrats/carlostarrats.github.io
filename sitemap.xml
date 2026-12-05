@@ -2,17 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tarrats.xyz/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://tarrats.xyz/about.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tarrats.xyz/designing-with-ai.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tarrats.xyz/contact.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -22,7 +27,7 @@
   </url>
   <url>
     <loc>https://tarrats.xyz/projects/dds.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -47,12 +52,12 @@
   </url>
   <url>
     <loc>https://tarrats.xyz/projects/eloquii.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tarrats.xyz/projects/loca.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

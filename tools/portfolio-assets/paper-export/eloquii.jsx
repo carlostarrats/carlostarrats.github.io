@@ -1,5 +1,5 @@
 (
-    <div id="16I-0" style={{ backgroundColor: '#FFFFFF', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', fontSynthesis: 'none', height: 'fit-content', MozOsxFontSmoothing: 'grayscale', overflow: 'clip', overflowWrap: 'anywhere', paddingBottom: '120px', paddingInline: '204px', WebkitFontSmoothing: 'antialiased', width: '1440px' }}>
+    <div id="16I-0" style={{ backgroundColor: '#FFFFFF', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', fontSize: '12px', fontSynthesis: 'none', height: 'fit-content', lineHeight: '16px', MozOsxFontSmoothing: 'grayscale', overflow: 'clip', overflowWrap: 'anywhere', paddingBottom: '120px', paddingInline: '204px', WebkitFontSmoothing: 'antialiased', width: '1440px' }}>
       <div id="1BD-0" style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '68px', justifyContent: 'space-between', width: '100%' }}>
         <div id="1BI-0" style={{ boxSizing: 'border-box', color: '#000000', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '15px', fontWeight: 500, letterSpacing: '-0.04em', lineHeight: '15px' }}>
           Carlos Tarrats
@@ -68,7 +68,7 @@
               The reality
             </div>
             <div id="1I6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              Eloquii wasn’t design-led. Design was told what to make instead of treated as a partner, the site and its infrastructure were in rough shape, and for a while there was no CTO.
+              Eloquii wasn’t design-led, the site was in rough shape, and for a while there was no CTO. And the hardest sale wasn’t a dress. Many women first had to believe fashion was for them.
             </div>
           </div>
         </div>
@@ -83,10 +83,13 @@
               Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I was in practice the head of design, covering product and brand. I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
             </div>
             <div id="1AZ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              We started with customer interviews, observation and personas. Many of our customers didn’t think fashion was for them, because most clothes aren’t made for plus-size women. So the type and language had to read as fashion without scaring off someone new.
+              We started with customer interviews, observation and personas. Many women who found us had spent years buying what fit, not what they liked. That made new customers expensive: before someone buys a dress, she has to believe she can wear one. So the site had to read as fashion without feeling cheesy or intimidating. I paired Futura, a fashion-magazine staple, with Austin, a Commercial Type serif that suited our logotype, kept layouts minimal so our photography led, and built for accessibility from the start.
             </div>
             <div id="1G6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team could run promotions and on-site placements without engineering. Walmart later acquired the company.
+              The old site had so few slots that brand had to fight for every one. I treated the business team as a client: we were a small company, and design and engineering couldn’t be pulled into every promotion. So we restructured navigation and category discovery, rebuilt the design system from product pages to a faster checkout, and made pages modular, with far more room for imagery. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team ran promotions and placements themselves.
+            </div>
+            <div id="1JF-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
+              In October 2018 Walmart acquired Eloquii. Its announcement cited a Net Promoter Score near 80 and three times the revenue since 2015.
             </div>
           </div>
         </div>
@@ -249,12 +252,59 @@
         <div id="1CW-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
           The iOS app
         </div>
+        <div id="1KE-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
+          The app shipped in early 2019, shortly before I left. I set its direction and coached the designer who carried it out.
+        </div>
         <div id="1CX-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '20px', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
           <div id="1HE-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '24px', justifyContent: 'center', width: '100%' }}>
             <div id="1HF-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/06FXP1VTKK40RVWXX4TM12QP59.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
             <div id="1J2-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/7TPMWFPXN1PJVS5K8GEDQ7JV1F.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
             <div id="1HG-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/58EXXF3X23YTPM13TJ57PBQ3H5.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
             <div id="1J3-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/46SDRBT8QQFK4YXWWRGM59YS2H.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '12px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: '0', height: '476px', width: '220px' }} />
+          </div>
+        </div>
+        <div id="1JO-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '56px', paddingTop: '8px', width: '100%' }}>
+          <div id="1JP-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
+            <div id="1JQ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '64px', letterSpacing: '-0.05em', lineHeight: '64px' }}>
+              4.3
+            </div>
+            <div id="1JR-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '16px', textTransform: 'uppercase' }}>
+              App Store rating at launch, 2019
+            </div>
+          </div>
+          <div id="1JT-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '12px', width: '360px' }}>
+            <svg width="92" height="16" viewBox="0 0 92 16" xmlns="http://www.w3.org/2000/svg" id="1JU-0" style={{ display: 'inline-block', flexShrink: 0 }}>
+              <g>
+                <path d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(19 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(38 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(57 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(76 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+              </g>
+            </svg>
+            <div id="1K1-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px' }}>
+              “Beautiful design and easy to use! I love how simple the app is to navigate and how clean and pretty the design is.”
+            </div>
+            <div id="1K2-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '14px', lineHeight: '20px' }}>
+              Deejmeister, App Store, April 2019
+            </div>
+          </div>
+          <div id="1K4-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '12px', width: '360px' }}>
+            <svg width="92" height="16" viewBox="0 0 92 16" xmlns="http://www.w3.org/2000/svg" id="1K7-0" style={{ display: 'inline-block', flexShrink: 0 }}>
+              <g>
+                <path d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(19 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(38 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(57 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+                <path transform="translate(76 0)" d="M8 0l2.4 5 5.6.6-4.2 3.8 1.2 5.6L8 12.2 3 15l1.2-5.6L0 5.6 5.6 5z" fill="#151515" />
+              </g>
+            </svg>
+            <div id="1K6-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px' }}>
+              “Im so excited to see that eloquii has launched its mobile app. I love their clothes. They make plus size women look trendy and their app is as trendy as their clothes.”
+            </div>
+            <div id="1K5-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '14px', lineHeight: '20px' }}>
+              Mehreen_f, App Store, 2019
+            </div>
           </div>
         </div>
       </div>
@@ -330,7 +380,7 @@
           When a new CTO arrived, he found the same problems I had, and at first thought design was one of them. Once he saw where they came from, we became close partners. We set up processes together, he rebuilt engineering with a team in Pakistan, and I worked with that team directly on calls. He and I workshopped ideas, then I presented them to the wider company and folded in their feedback, so the teams owned the work too. I partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
         </div>
         <div id="1EH-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-          I coached the designers I inherited, replaced two along the way and ran critique. At its largest the team was two designers and a freelancer. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
+          I coached the designers I inherited, replaced two along the way and ran critique. At its largest the team was two designers and a freelancer. Eloquii had no design culture to lean on, so a lot of the job was teaching: showing people across the company what design was for, and giving my designers room to grow. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
         </div>
       </div>
       <div id="16J-0" style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between', width: '100%' }}>

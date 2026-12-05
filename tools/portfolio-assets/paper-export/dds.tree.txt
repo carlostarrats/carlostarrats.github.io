@@ -1,4 +1,4 @@
-Frame "Project – DDS – Desktop" (C1-0) 1440×5763
+Frame "Project – DDS – Desktop" (C1-0) 1440×6624
   Frame "Nav" (DX-0) 1032×68
     Text "Carlos Tarrats" (E2-0) 87×15 "Carlos Tarrats"
     Frame "Frame" (DY-0) 183×15
@@ -22,22 +22,23 @@ Frame "Project – DDS – Desktop" (C1-0) 1440×5763
         Text "Archived site ↗" (DL-0) 200×21 "Archived site ↗"
   Frame "Lead image" (DG-0) 1032×700
     Rectangle "United States Capitol" (E3-0) 896×560
-  Frame "Story" (D0-0) 1032×874
+  Frame "Story" (D0-0) 1032×1256
     Text "Story title" (DF-0) 1032×30 "The story"
-    Frame "Premise / Reality" (D8-0) 1032×84
-      Frame "Frame" (DC-0) 504×84
+    Frame "Premise / Reality" (D8-0) 1032×204
+      Frame "Frame" (DC-0) 504×204
         Text "The premise" (DE-0) 504×14 "The premise"
-        Text "Bring private-sector…" (DD-0) 504×60 "DDS’s mandate: bring private-sector product design and engin"...
-      Frame "Frame" (D9-0) 504×84
+        Text "DDS’s mandate: bring…" (DD-0) 504×90 "DDS’s mandate: bring private-sector product design and engin"...
+      Frame "Frame" (D9-0) 504×204
         Text "The reality" (DB-0) 504×14 "The reality"
-        Text "Most of the work is …" (DA-0) 504×60 "Building software in an organization built around hardware: "...
-    Frame "The plot" (D1-0) 1032×388
+        Text "Building software in…" (DA-0) 504×180 "Building software in an organization built around hardware: "...
+    Frame "The plot" (D1-0) 1032×650
       Frame "Frame" (D6-0) 504×20
         Text "How it went" (D7-0) 504×14 "How it went"
-      Frame "Frame" (D2-0) 1032×354
-        Text "DDS brought engineer…" (D5-0) 1032×102 "The Defense Digital Service (DDS), part of the DoD’s Chief D"...
+      Frame "Frame" (D2-0) 1032×616
+        Text "The Defense Digital …" (D5-0) 1032×170 "The Defense Digital Service (DDS), part of the DoD’s Chief D"...
         Text "Discovery meant goin…" (D4-0) 1032×136 "Discovery meant going where the work happened. I traveled to"...
-        Text "I also led the desig…" (D3-0) 1032×68 "I also led the design guild, the link between our designers "...
+        Text "Discovery tradeoffs" (1KP-0) 1032×136 "Some of the people we met felt lost or unheard, and part of "...
+        Text "I also led the desig…" (D3-0) 1032×102 "I also led the design guild, the link between our designers "...
   Frame "Part 1" (CP-0) 1032×1341
     Frame "Part header" (CX-0) 1032×30
       Frame "Frame" (CY-0) 504×30
@@ -49,14 +50,14 @@ Frame "Project – DDS – Desktop" (C1-0) 1440×5763
     Frame "Panel – orders" (S5-0) 1032×688
       Frame "Frame" (S6-0) 1032×688
         Rectangle "Design development process" (S7-0) 896×560
-  Frame "Part 2" (CF-0) 1032×1626
+  Frame "Part 2" (CF-0) 1032×2105
     Frame "Part header" (CM-0) 1032×30
       Frame "Frame" (CN-0) 504×30
         Text "The public work" (CO-0) 504×30 "The public work"
     Frame "Panel – orders" (CJ-0) 1032×688
       Frame "Frame" (CK-0) 1032×688
         Rectangle "Cybersecurity summary" (EB-0) 896×560
-    Frame "Panel – Edit Shop" (CQ-0) 1032×408
+    Frame "Panel – Edit Shop" (CQ-0) 1032×1167
       Frame "Frame" (CR-0) 1032×1167
         Frame "Public projects" (1HP-0) 944×1039
           Frame "Row 1" (1HQ-0) 944×195

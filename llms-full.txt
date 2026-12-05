@@ -79,6 +79,8 @@ The Defense Digital Service (DDS), part of the DoD’s Chief Digital and Artific
 
 Discovery meant going where the work happened. I traveled to military bases in the US and overseas to see how people worked, then wrote the 20 to 40 page reports that went to the leaders who brought us in, some as lead author. When a project went ahead, we built an MVP and helped the partner take it over.
 
+Some of the people we met felt lost or unheard, and part of the job was making sure they knew their work mattered. But a project had to solve the larger problem, and sometimes someone’s real pain wasn’t it. Then I had to park it and focus where the work would count most. Security rules also limited our tools, AI included, so much of the work happened on paper.
+
 I also led the design guild, the link between our designers and the DDS director. The work spanned several security environments, and DDS shut down in October 2025. Most of what I did can’t be shown, so this page is the public part.
 
 
@@ -296,15 +298,17 @@ URL: https://tarrats.xyz/projects/eloquii.html
 
 **The premise:** Eloquii’s mission was “fashion is transformative,” and leadership wanted a site and brand that lived up to it. The CMO, a former colleague, asked me in to meet the team. It turned out to be an interview.
 
-**The reality:** Eloquii wasn’t design-led. Design was told what to make instead of treated as a partner, the site and its infrastructure were in rough shape, and for a while there was no CTO.
+**The reality:** Eloquii wasn’t design-led, the site was in rough shape, and for a while there was no CTO. And the hardest sale wasn’t a dress. Many women first had to believe fashion was for them.
 
 **How it went**
 
 Eloquii sold fashion in sizes 14 to 28, mostly online. As Design Director I was in practice the head of design, covering product and brand. I owned the redesign of the shopping experience, from strategy and discovery through launch, across the responsive site and the native iOS app.
 
-We started with customer interviews, observation and personas. Many of our customers didn’t think fashion was for them, because most clothes aren’t made for plus-size women. So the type and language had to read as fashion without scaring off someone new.
+We started with customer interviews, observation and personas. Many women who found us had spent years buying what fit, not what they liked. That made new customers expensive: before someone buys a dress, she has to believe she can wear one. So the site had to read as fashion without feeling cheesy or intimidating. I paired Futura, a fashion-magazine staple, with Austin, a Commercial Type serif that suited our logotype, kept layouts minimal so our photography led, and built for accessibility from the start.
 
-The old site had so few slots that brand had to fight for every one. We restructured navigation and category discovery, rebuilt the design system from product pages to checkout, and made pages modular with far more room for imagery and deeper content. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team could run promotions and on-site placements without engineering. Walmart later acquired the company.
+The old site had so few slots that brand had to fight for every one. I treated the business team as a client: we were a small company, and design and engineering couldn’t be pulled into every promotion. So we restructured navigation and category discovery, rebuilt the design system from product pages to a faster checkout, and made pages modular, with far more room for imagery. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team ran promotions and placements themselves.
+
+In October 2018 Walmart acquired Eloquii. Its announcement cited a Net Promoter Score near 80 and three times the revenue since 2015.
 
 
 ### A homepage for everyday and for big days
@@ -361,10 +365,24 @@ Category pages were built from modules, so editorial images could sit in the pro
 
 ### The iOS app
 
+The app shipped in early 2019, shortly before I left. I set its direction and coached the designer who carried it out.
+
 - Image: Smiling woman on phone
 - Image: App home screen
 - Image: Mobile fashion app
 - Image: App product page
+4.3
+
+**App store rating at launch, 2019**
+
+“Beautiful design and easy to use! I love how simple the app is to navigate and how clean and pretty the design is.”
+
+Deejmeister, App Store, April 2019
+
+“Im so excited to see that eloquii has launched its mobile app. I love their clothes. They make plus size women look trendy and their app is as trendy as their clothes.”
+
+Mehreen_f, App Store, 2019
+
 
 ### Email
 
@@ -400,7 +418,7 @@ Category pages were built from modules, so editorial images could sit in the pro
 
 When a new CTO arrived, he found the same problems I had, and at first thought design was one of them. Once he saw where they came from, we became close partners. We set up processes together, he rebuilt engineering with a team in Pakistan, and I worked with that team directly on calls. He and I workshopped ideas, then I presented them to the wider company and folded in their feedback, so the teams owned the work too. I partnered with merchandising, marketing, customer service and engineering through implementation, QA and release.
 
-I coached the designers I inherited, replaced two along the way and ran critique. At its largest the team was two designers and a freelancer. I set direction for the iOS app and coached the designer executing it. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
+I coached the designers I inherited, replaced two along the way and ran critique. At its largest the team was two designers and a freelancer. Eloquii had no design culture to lean on, so a lot of the job was teaching: showing people across the company what design was for, and giving my designers room to grow. Beyond the site I oversaw marketing and brand design: campaigns, on-site promotions, in-store creative and printed catalogs. I stayed with it and shipped work I’m proud of.
 
 
 ## LoCA — Local art you can buy off the wall
@@ -425,7 +443,7 @@ Buying art can be intimidating, and the gallery system is hard for artists to ge
 
 I’ve worked with LoCA since 2020 as a design advisor. We started with the simplest way to sell art in a room: a QR code on each piece that links to its listing. I designed the purchase flow and onboarding, how the three sides talk to each other (invites and automated messages), and the brand: the logo, the look on social, posters and flyers.
 
-The live site shows its age. The new site shown here is far better, because AI lets us build more ourselves and there are now real engineers on the team. LoCA is based in Seattle and growing slowly, with footholds in Chicago and Portland.
+With so little money for engineering, what got built often wasn’t what we designed, and there was no budget to redo it. That pushed me to design for the least complexity possible, so there was less to get wrong. The new site shown here is far better, because AI lets us build more ourselves and there are now real engineers on the team. LoCA is based in Seattle and growing slowly, with footholds in Chicago and Portland.
 
 
 ### For artists and spaces

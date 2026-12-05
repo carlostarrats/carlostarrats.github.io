@@ -140,6 +140,17 @@
           </div>
         </div>
       </div>
+      <div id="1HI-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '96px', width: '100%' }}>
+        <div id="1HJ-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+          App icons
+        </div>
+        <div id="1HK-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '100%' }}>
+          A fun extra: a set of app icons to choose from in Settings, from splatter paint to 8-bit hearts.
+        </div>
+        <div id="1HL-0" style={{ backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '40px', paddingInline: '16px', width: '100%' }}>
+          <div id="1HM-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/327CA5AKQQ23RQNWVCXM36Z259.webp)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', boxSizing: 'border-box', flexShrink: '0', height: '216px', width: '984px' }} />
+        </div>
+      </div>
       <div id="EE-0" style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between', width: '100%' }}>
         <div id="EG-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px' }}>
           <div id="EI-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>

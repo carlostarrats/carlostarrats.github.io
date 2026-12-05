@@ -23,6 +23,18 @@
   // URL param for embed scaling
   var urlParams = new URLSearchParams(window.location.search);
   var pixelScale = parseFloat(urlParams.get('p')) || 1;
+  // ?oy= raises the blobs (world units) so they float over the head
+  var offsetY = parseFloat(urlParams.get('oy')) || 0;
+  // ?pad= share of the canvas height above the image (white paper)
+  var padTop = parseFloat(urlParams.get('pad')) || 0;
+  // ?s= shrinks the blobs (2 = half size), for a canvas taller than the image
+  var blobScale = parseFloat(urlParams.get('s')) || 1;
+  // ?layer=blobs draws only the blobs on a transparent page (the image is a sharp <img> behind)
+  var blobsOnly = urlParams.get('layer') === 'blobs';
+  if (blobsOnly) {
+    document.documentElement.style.background = 'transparent';
+    document.body.style.background = 'transparent';
+  }
 
   var gl = canvas.getContext('webgl', { alpha: true, antialias: false, preserveDrawingBuffer: false });
   if (!gl) return;
@@ -41,6 +53,10 @@
     'uniform vec2 u_mouse;',
     'uniform float u_mouseStrength;',
     'uniform sampler2D u_image;',
+    'uniform float u_offsetY;',
+    'uniform float u_padTop;',
+    'uniform float u_scale;',
+    'uniform float u_blobsOnly;',
     '',
     '#define PI 3.14159265359',
     '#define TAU 6.28318530718',
@@ -142,7 +158,7 @@
     '}',
     '',
     'void main() {',
-    '  vec2 uv = (gl_FragCoord.xy - u_res * 0.5) / min(u_res.x, u_res.y);',
+    '  vec2 uv = (gl_FragCoord.xy - u_res * 0.5) / min(u_res.x, u_res.y) * u_scale;',
     '  float t = u_time;',
     '  float speed = t * u_morphSpeed;',
     '',
@@ -173,9 +189,9 @@
     '',
     '  // ── Mouse: attract blobs toward cursor (per-blob, distance-based) ──',
     '  if (u_mouse.x > 0.0) {',
-    '    vec2 mUV = (u_mouse - u_res * 0.5) / min(u_res.x, u_res.y);',
+    '    vec2 mUV = (u_mouse - u_res * 0.5) / min(u_res.x, u_res.y) * u_scale;',
     '    mUV = clamp(mUV, vec2(-0.38), vec2(0.38));',
-    '    vec3 mouseWorld = vec3(mUV.x * 2.0, mUV.y * 2.0, 0.0);',
+    '    vec3 mouseWorld = vec3(mUV.x * 2.0, mUV.y * 2.0 - u_offsetY, 0.0);',
     '    for (int i = 0; i < BLOB_MAX; i++) {',
     '      if (i >= g_count) break;',
     '      vec3 toMouse = mouseWorld - g_pos[i];',
@@ -185,8 +201,9 @@
     '    }',
     '  }',
     '',
-    '  vec3 ro = vec3(0.0, 0.3, 5.6);',
-    '  vec3 target = vec3(0.0);',
+    '  // u_offsetY moves the camera down so the blobs sit higher in the frame',
+    '  vec3 ro = vec3(0.0, 0.3 - u_offsetY, 5.6);',
+    '  vec3 target = vec3(0.0, -u_offsetY, 0.0);',
     '  vec3 fwd = normalize(target - ro);',
     '  vec3 right = normalize(cross(fwd, vec3(0.0, 1.0, 0.0)));',
     '  vec3 up = cross(right, fwd);',
@@ -304,14 +321,27 @@
     '  float mono = dot(col, vec3(0.2126, 0.7152, 0.0722));',
     '  col = vec3(1.0 - mono);',
     '  vec2 imageUv = gl_FragCoord.xy / u_res;',
-    '  float canvasAspect = u_res.x / u_res.y;',
-    '  float imageAspect = 1.50244;',
-    '  if (canvasAspect > imageAspect) {',
-    '    imageUv.y = (imageUv.y - 0.5) * (imageAspect / canvasAspect) + 0.5;',
+    '  vec3 imageColor;',
+    '  if (u_padTop > 0.0) {',
+    '    // Image fills the width and the bottom of the canvas; the band above is white paper',
+    '    imageUv.y = imageUv.y / (1.0 - u_padTop);',
+    '    imageColor = imageUv.y > 1.0 ? vec3(1.0) : texture2D(u_image, imageUv).rgb;',
+    '    imageColor = min(imageColor * 1.006, vec3(1.0));', // paper 254 -> 255, no seam with the page
     '  } else {',
-    '    imageUv.x = (imageUv.x - 0.5) * (canvasAspect / imageAspect) + 0.5;',
+    '    float canvasAspect = u_res.x / u_res.y;',
+    '    float imageAspect = 1.50244;',
+    '    if (canvasAspect > imageAspect) {',
+    '      imageUv.y = (imageUv.y - 0.5) * (imageAspect / canvasAspect) + 0.5;',
+    '    } else {',
+    '      imageUv.x = (imageUv.x - 0.5) * (canvasAspect / imageAspect) + 0.5;',
+    '    }',
+    '    imageColor = texture2D(u_image, imageUv).rgb;',
     '  }',
-    '  vec3 imageColor = texture2D(u_image, imageUv).rgb;',
+    '  if (u_blobsOnly > 0.5) {',
+    '    // Blobs only, on a transparent canvas; the page multiplies them over a sharp <img>',
+    '    gl_FragColor = hit ? vec4(mix(vec3(1.0), col, 0.88), 1.0) : vec4(0.0);',
+    '    return;',
+    '  }',
     '  if (hit) imageColor *= mix(vec3(1.0), col, 0.88);',
     '  gl_FragColor = vec4(imageColor, 1.0);',
     '}'
@@ -350,6 +380,10 @@
   var uMouse = gl.getUniformLocation(prog, 'u_mouse');
   var uMouseStrength = gl.getUniformLocation(prog, 'u_mouseStrength');
   var uImage = gl.getUniformLocation(prog, 'u_image');
+  gl.uniform1f(gl.getUniformLocation(prog, 'u_offsetY'), offsetY);
+  gl.uniform1f(gl.getUniformLocation(prog, 'u_padTop'), padTop);
+  gl.uniform1f(gl.getUniformLocation(prog, 'u_scale'), blobScale);
+  gl.uniform1f(gl.getUniformLocation(prog, 'u_blobsOnly'), blobsOnly ? 1.0 : 0.0);
 
   var imageTexture = gl.createTexture();
   gl.activeTexture(gl.TEXTURE0);
@@ -367,7 +401,7 @@
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, portrait);
   };
-  portrait.src = 'images/contact/contact-portrait.webp?v=20260818g';
+  if (!blobsOnly) portrait.src = 'images/contact/contact-portrait.webp?v=20260818g';
 
   var morphSpeedVal = 0.5;
   var blobCountVal = 4.0;

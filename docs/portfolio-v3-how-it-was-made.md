@@ -65,7 +65,7 @@ Contact page markup, so Safari doesn't draw emoji arrows: `<span class="text-arr
 | What | Where | Backed up off this Mac? |
 |---|---|---|
 | Live site (HTML, CSS, JS, published images and videos) | this repo, `main` | Yes, GitHub |
-| Design source of truth | Paper file "Portfolio v3" (fileId 01M8YNKGD5PWWHSFDR8NMXY3C9), 13 artboards: Home desktop + mobile, 11 project pages | Paper's cloud |
+| Design source of truth | Paper file "Portfolio v3" (fileId 01M8YNKGD5PWWHSFDR8NMXY3C9), 16 artboards: Home desktop + mobile, About, Designing with AI, Contact, 11 project pages | Paper's cloud |
 | Paper exports the project pages are built from (JSX + layer trees) | `tools/portfolio-assets/paper-export/<slug>.jsx`, `<slug>.tree.txt` | Yes, GitHub |
 | Every image the project pages use, full size as Paper served it | `tools/portfolio-assets/paper-export/cache/` (file name = hash of the Paper URL) | Yes, GitHub |
 | Page generator and AI-file generator | `tools/portfolio-assets/build-project-pages.py`, `build-llms-full.py` | Yes, GitHub |
@@ -118,16 +118,23 @@ Pages: adaptiveshop, dds, surface-camera, lineform, control, rankbee, eloquii, l
 - **DDS card**: the whole DDS video (`images/dds/dds-full.mp4`, 175s). Made from the original DDS.mp4 (copy in `sources-v3/dl/dds/`) at 800px wide, 24fps, H.264 CRF 30, AAC 64k mono, with `-movflags +faststart` so it streams. It plays muted near the viewport with the browser's standard controls; once the visitor turns sound on, seeks or pauses, scrolling stops starting or pausing it. Only the text beside it links to the DDS page. (`images/dds/dds-home.mp4` is an older clip, unused.)
 - Every card has a gray "Learn more →" under its title (Agent Ring's is ↗ because it goes to GitHub).
 
-## About and Contact
+## About, Designing with AI and Contact
 
-Their own HTML from before v3, plus `page.css` (loaded after `styles.css`) to match the homepage: 1096px column, top bar, hero h1 (47/54, -0.065em), body 18/26, section titles 25/30, centered footer. The Contact drawing with the morphing blob is `contact-metamorphosis.html` in an iframe. The About chat is `about-chat.js` talking to the proxy at carlos-chat-proxy.vercel.app (its code is the separate repo in `carlos-chat-proxy/`); it only answers on the live domain.
+Hand-built from the Paper artboards "About – Desktop", "Designing with AI – Desktop" and "Contact – Desktop" (2026-12-05), with their styles at the end of `page.css` (loaded after `styles.css`). Phones follow the design guide's phone sizes.
+
+- **About** (`about.html`): intro, bio beside the Carlos LLM chat (484 / 484, 64px gap; the chat uses `contain: size` so it is exactly as tall as the bio and scrolls inside), How I got here (three film photographs in `images/about/photos/`), How I work, Where I learned it, Outside work (record covers, `images/about/records/*-480.jpg`), then the existing Experience timeline, Library and GitHub graph, unchanged. The chat is `about-chat.js` talking to the proxy at carlos-chat-proxy.vercel.app (its code is the separate repo in `carlos-chat-proxy/`); it only answers on the live domain. Update its prompt (`api/chat.js`) whenever site copy changes.
+- **Designing with AI** (`designing-with-ai.html`): linked from the light blue banner under the homepage hero (`.ai-banner` in `home.css`, `#F0F5FC`, hover `#DBE7F8`; gray text `#6E6E6E` because `#8B8B8B` fails contrast on the tint). Frank, Kuato, Lineform and Control link to their GitHub repos (the URLs are also in the Paper layer names).
+- **Contact** (`contact.html`): "Say hello." and the subline, then the drawing with four links floating above his head like thoughts.
+  - The drawing is a plain sharp image (`images/contact/contact-portrait-sharp.webp`, the original with a light unsharp mask). `contact-metamorphosis.html?layer=blobs&oy=0.55&s=1.4415` draws only the morphing blobs on a transparent canvas, multiplied over it (`mix-blend-mode: multiply`). `oy` raises the blobs, `s` shrinks them; the canvas starts 100px above the links so the blobs never hit a top edge.
+  - Links: banner tints (Email blue `#F0F5FC`, LinkedIn purple `#F4F0FB`, GitHub green `#EEF7EF`, X orange `#FEF4EC`), each a step darker on hover. `contact-float.js` drifts them on slow loops; the hovered or focused link eases to a stop. No motion with reduced motion or on phones, where the links stack.
+  - Inline links in content (About, AI page): 1px underline, 3px offset, gray `#8E8E8E` on hover.
 
 ## AI and search files
 
 - `llms.txt`: summary and page list (hand-written).
 - `llms-full.txt`: every project page's text; regenerate with `build-llms-full.py` after any page rebuild.
 - `agents.md`: notes for AI agents (facts to get right: confidential work, each role, AdaptiveShop is an MVP, RankBee and LoCA are design advisor roles, no invented metrics).
-- `robots.txt` points to the sitemap and the three files above; `sitemap.xml` lists home, About, Contact and the 11 project pages.
+- `robots.txt` points to the sitemap and the three files above; `sitemap.xml` lists home, About, Designing with AI, Contact and the 11 project pages.
 - Favicon `favicon.svg?v=3`; social image `images/social.jpg?v=4` on every page.
 
 ## Deploy
