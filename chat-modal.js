@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261205-c23');
+  css.href = asset('chat-modal.css?v=20261205-c24');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
@@ -108,10 +108,23 @@
     return el;
   }
 
-  /* Never a dead end: a reply that ends with "Try asking: …" (the prompt asks
-     for it when the chat can't answer) shows that question as a button, and
-     an empty reply or an error offers two starters that haven't been asked. */
-  var SUGGEST = /\n*\s*Try asking:\s*(.+?)\s*$/i;
+  /* Never a dead end: a reply that ends with "Try asking: …" lines (the prompt
+     asks for one to three when the chat can't answer) shows each question as
+     a button, and an empty reply or an error offers two starters that haven't
+     been asked. */
+  var SUGGEST_LINE = /^\s*[-*]?\s*Try asking:\s*(.+?)\s*$/i;
+
+  function splitSuggestions(reply) {
+    var lines = reply.replace(/\s+$/, '').split('\n');
+    var found = [];
+    while (lines.length) {
+      var m = lines[lines.length - 1].match(SUGGEST_LINE);
+      if (!m) break;
+      found.unshift(m[1].replace(/^["“]|["”]$/g, ''));
+      lines.pop();
+    }
+    return { text: lines.join('\n').trim(), questions: found.slice(0, 3) };
+  }
 
   function addSuggestions(list) {
     if (!list.length) return;
@@ -167,10 +180,10 @@
           return;
         }
         var reply = data.response;
-        var match = reply.match(SUGGEST);
+        var parts = splitSuggestions(reply);
         messages.push({ role: 'assistant', content: reply });
-        addMessage('bot', match ? reply.slice(0, match.index).trim() : reply);
-        if (match) addSuggestions([match[1].replace(/^["“]|["”]$/g, '')]);
+        if (parts.text) addMessage('bot', parts.text);
+        addSuggestions(parts.questions);
       })
       .catch(function (err) {
         typing.remove();
