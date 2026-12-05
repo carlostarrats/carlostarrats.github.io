@@ -1,5 +1,5 @@
 /* "Ask my AI": a nav button on every page that opens the Carlos LLM chat
-   as a phone in the middle of the screen, over the highlighter green. */
+   as a phone in the middle of the screen, over white fading into the highlighter green. */
 (function () {
   var nav = document.querySelector('.site-nav');
   if (!nav) return;
@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261205-c6');
+  css.href = asset('chat-modal.css?v=20261205-c19');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
