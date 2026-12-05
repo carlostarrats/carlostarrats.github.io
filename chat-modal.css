@@ -245,6 +245,9 @@ html.ask-open { overflow: hidden; }
 .ask-starter:nth-child(4n+3):hover { background: #DDEFDF; }
 .ask-starter:nth-child(4n+4):hover { background: #FDE6D4; }
 
+/* Suggested questions after a dead end sit under the reply, like the starters. */
+.ask-suggest { margin-top: -4px; }
+
 .ask-msg {
   max-width: 85%;
   font-size: 15px;

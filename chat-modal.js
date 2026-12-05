@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261205-c22');
+  css.href = asset('chat-modal.css?v=20261205-c23');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
@@ -108,11 +108,38 @@
     return el;
   }
 
+  /* Never a dead end: a reply that ends with "Try asking: …" (the prompt asks
+     for it when the chat can't answer) shows that question as a button, and
+     an empty reply or an error offers two starters that haven't been asked. */
+  var SUGGEST = /\n*\s*Try asking:\s*(.+?)\s*$/i;
+
+  function addSuggestions(list) {
+    if (!list.length) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'ask-starters ask-suggest';
+    list.forEach(function (text) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'ask-starter';
+      b.textContent = text;
+      b.addEventListener('click', function () { send(text); });
+      wrap.appendChild(b);
+    });
+    messagesEl.appendChild(wrap);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+
+  function unaskedStarters(count) {
+    var asked = messages.map(function (m) { return m.content; });
+    return STARTERS.filter(function (q) { return asked.indexOf(q) === -1; }).slice(0, count);
+  }
+
   function send(text) {
     text = (text || '').trim();
     if (!text || isLoading) return;
     var welcome = messagesEl.querySelector('.ask-welcome');
     if (welcome) welcome.remove();
+    [].forEach.call(messagesEl.querySelectorAll('.ask-suggest'), function (el) { el.remove(); });
     messages.push({ role: 'user', content: text });
     addMessage('user', text);
     input.value = '';
@@ -133,14 +160,23 @@
       })
       .then(function (data) {
         typing.remove();
-        var reply = data.response || 'Hmm, I don’t have an answer for that right now. Try asking me something else.';
+        if (!data.response) {
+          addMessage('bot', 'Hmm, I don’t have an answer for that one. Try one of these:');
+          messages.pop();
+          addSuggestions(unaskedStarters(2));
+          return;
+        }
+        var reply = data.response;
+        var match = reply.match(SUGGEST);
         messages.push({ role: 'assistant', content: reply });
-        addMessage('bot', reply);
+        addMessage('bot', match ? reply.slice(0, match.index).trim() : reply);
+        if (match) addSuggestions([match[1].replace(/^["“]|["”]$/g, '')]);
       })
       .catch(function (err) {
         typing.remove();
         messages.pop();
         addMessage('error', err.message || 'Something went wrong. Try again.');
+        addSuggestions(unaskedStarters(2));
       })
       .finally(function () {
         isLoading = false;
