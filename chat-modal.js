@@ -1,5 +1,5 @@
 /* "Ask my AI": a nav button on every page that opens the Carlos LLM chat
-   as a phone in the middle of the screen, over white fading into the green of the nav's live dot. */
+   as a phone in the middle of the screen, over white fading into the nav dot's color, which changes slowly. */
 (function () {
   var nav = document.querySelector('.site-nav');
   if (!nav) return;
@@ -9,10 +9,23 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261205-c21');
+  css.href = asset('chat-modal.css?v=20261205-c22');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
+
+  /* The dot moves through four colors, each held about 8 seconds and blended
+     over 2 (the blend is in the CSS). The chat background follows it, and
+     each new answer keeps the color the dot was on when it arrived.
+     Reduced motion stays on green. */
+  var COLORS = ['#2FC15E', '#4DA8FF', '#BE80FE', '#F37F04'];
+  var colorIndex = 0;
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setInterval(function () {
+      colorIndex = (colorIndex + 1) % COLORS.length;
+      document.documentElement.style.setProperty('--ask-color', COLORS[colorIndex]);
+    }, 10000);
+  }
   var STARTERS = [
     'Tell me about your time at DDS',
     'What’s your design philosophy?',
@@ -89,6 +102,7 @@
     var el = document.createElement('div');
     el.className = 'ask-msg ask-msg--' + role;
     el.textContent = text;
+    if (role === 'bot' && text) el.style.color = COLORS[colorIndex];
     messagesEl.appendChild(el);
     messagesEl.scrollTop = messagesEl.scrollHeight;
     return el;

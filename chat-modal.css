@@ -1,5 +1,19 @@
 /* "Ask my AI" nav button and the phone-shaped chat (chat-modal.js). */
 
+/* The dot's color. chat-modal.js moves it through green, blue, purple and
+   orange (matched in brightness and strength); registering it lets the
+   change blend instead of snapping. */
+@property --ask-color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #2FC15E;
+}
+
+:root {
+  --ask-color: #2FC15E;
+  transition: --ask-color 2s ease;
+}
+
 .ask-trigger {
   display: inline-flex;
   align-items: center;
@@ -27,14 +41,14 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #2FC15E;
-  box-shadow: 0 0 0 0 rgba(47, 193, 94, 0.5);
+  background: var(--ask-color);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--ask-color) 50%, transparent);
   animation: ask-pulse 2.4s ease-out infinite;
 }
 
 @keyframes ask-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(47, 193, 94, 0.5); }
-  70%, 100% { box-shadow: 0 0 0 6px rgba(47, 193, 94, 0); }
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ask-color) 50%, transparent); }
+  70%, 100% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ask-color) 0%, transparent); }
 }
 
 html.ask-open { overflow: hidden; }
@@ -56,10 +70,10 @@ html.ask-open { overflow: hidden; }
 .ask-overlay[hidden] { display: none; }
 .ask-overlay.is-open { opacity: 1; }
 
-/* White at the top fading into the green of the nav's live dot (#2FC15E) at
-   the bottom, slightly see-through, with a light blur. */
+/* White at the top fading into the dot's current color at the bottom,
+   slightly see-through, with a light blur. It keeps changing with the dot. */
 .ask-overlay {
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.9), rgba(47, 193, 94, 0.9));
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.9), color-mix(in srgb, var(--ask-color) 90%, transparent));
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
 }
@@ -338,4 +352,5 @@ html.ask-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .ask-overlay, .ask-phone { transition: none; }
   .ask-trigger__dot, .ask-typing span { animation: none; }
+  :root { transition: none; }
 }
