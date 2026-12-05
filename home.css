@@ -200,7 +200,7 @@ body.home {
   font-weight: 600 !important;
 }
 
-/* Copy beside the media (DDS, Agent Ring) */
+/* Copy beside the media (DDS, Agent Ring, Eloquii) */
 .home .work--side {
   flex-direction: row;
   align-items: flex-end;
@@ -546,7 +546,7 @@ body.home {
   }
 
   .home .work__side-copy { flex: none; gap: 12px; }
-  .home .work--dds .work__media { order: -1; }
+  .home .work--side .work__media { order: -1; }
   .home .work__side-copy .work__tag { order: 2; }
   .home .work__side-copy .work__more { order: 3; }
   /* Phones: title, tag, then Learn more, same as DDS. */
