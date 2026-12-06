@@ -772,7 +772,7 @@ FOOT = '''    </article>
     </button>
   </div>
   <script src="../project.js?v={cssv}" defer></script>
-  <script src="../chat-modal.js?v=20261205-c26" defer></script>
+  <script src="../chat-modal.js?v=20261205-c27" defer></script>
 </body>
 </html>
 '''

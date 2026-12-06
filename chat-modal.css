@@ -354,11 +354,10 @@ html.ask-open { overflow: hidden; }
   .ask-input { margin-bottom: max(16px, env(safe-area-inset-bottom)); }
 }
 
-/* Phones in light mode: the full-screen chat turns white with dark text, and
-   answers use deeper versions of the dot colors. It follows the phone's own
-   Light/Dark setting, so with Appearance on Automatic it is white by day and
-   stays dark at night. */
-@media (max-width: 599px) and (prefers-color-scheme: light) {
+/* Phones: the full-screen chat is white with dark text, like the rest of the
+   site (which doesn't change with the phone's Light/Dark setting), and answers
+   use deeper versions of the dot colors. Desktop keeps the dark phone. */
+@media (max-width: 599px) {
   .ask-phone,
   .ask-screen { background: #FFFFFF; color: #151515; }
   .ask-header__name span,
