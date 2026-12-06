@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261205-c27');
+  css.href = asset('chat-modal.css?v=20261206-c28');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
@@ -203,9 +203,37 @@
       });
   }
 
+  // iOS still scrolls the page behind an overflow:hidden root, so the page is
+  // pinned in place while the chat is open and put back where it was after.
+  var lockedY = 0;
+  function lockPage() {
+    lockedY = window.scrollY;
+    var b = document.body.style;
+    b.position = 'fixed'; b.top = -lockedY + 'px'; b.left = '0'; b.right = '0';
+  }
+  function unlockPage() {
+    var b = document.body.style;
+    b.position = ''; b.top = ''; b.left = ''; b.right = '';
+    window.scrollTo({ top: lockedY, left: 0, behavior: 'instant' });
+  }
+
+  // Phones: fit the chat to what the keyboard leaves visible.
+  var vv = window.visualViewport;
+  function fitViewport() {
+    if (!vv || overlay.hidden) return;
+    overlay.style.setProperty('--ask-vh', vv.height + 'px');
+    overlay.style.top = vv.offsetTop + 'px';
+  }
+  if (vv) {
+    vv.addEventListener('resize', fitViewport);
+    vv.addEventListener('scroll', fitViewport);
+  }
+
   function open() {
     lastFocus = document.activeElement;
+    lockPage();
     overlay.hidden = false;
+    fitViewport();
     document.documentElement.classList.add('ask-open');
     requestAnimationFrame(function () {
       overlay.classList.add('is-open');
@@ -216,6 +244,7 @@
   function close() {
     overlay.classList.remove('is-open');
     document.documentElement.classList.remove('ask-open');
+    unlockPage();
     setTimeout(function () { if (!overlay.classList.contains('is-open')) overlay.hidden = true; }, 300);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }

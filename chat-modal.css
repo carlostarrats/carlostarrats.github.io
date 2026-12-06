@@ -352,6 +352,29 @@ html.ask-open { overflow: hidden; }
     color: #fff;
   }
   .ask-input { margin-bottom: max(16px, env(safe-area-inset-bottom)); }
+  /* Solid white straight away, so no page text shows through while it opens,
+     and it runs on past the bottom edge, so dragging or the keyboard never
+     uncovers the page underneath. chat-modal.js keeps it sized to the part of
+     the screen the keyboard leaves. */
+  .ask-overlay {
+    bottom: auto;
+    height: var(--ask-vh, 100%);
+    background: #FFFFFF;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    transition: none;
+  }
+  .ask-overlay::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 100vh;
+    background: #FFFFFF;
+  }
+  .ask-phone { transform: none; transition: none; }
+  .ask-messages { overscroll-behavior: contain; }
 }
 
 /* Phones: the full-screen chat is white with dark text, like the rest of the

@@ -225,6 +225,7 @@ Interactive 3D music visualization (React + Three.js + Vite). Live at https://ta
 ## Designing with AI interactions
 - `ai-play.js`: ✨ rains robots, ⚡ glitches the "Faster isn't the same as better" paragraph, 📸 shows a suggestion card
 - Project pages have a full-width light green TL;DR under "The story" (`TLDR` dict in the build script); American Apparel and the AI page have none
+- Desktop only (800px+): a hand-drawn cat sleeps on the TL;DR's top edge, 20px right of 70% across, with Zzz's, breathing, ear/tail twitches and light green grass (#D7F4DB) fading out on both sides. Added by `project.js`, styled in `project.css` (`.pp-cat`); not in Paper or the build script
 
 ## Preloader
 - "Thinking" screen with animated card stack

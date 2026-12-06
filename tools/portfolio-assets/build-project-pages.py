@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261205-pp11'
+CSS_V = '20261206-pp30'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -772,7 +772,7 @@ FOOT = '''    </article>
     </button>
   </div>
   <script src="../project.js?v={cssv}" defer></script>
-  <script src="../chat-modal.js?v=20261205-c27" defer></script>
+  <script src="../chat-modal.js?v=20261206-c28" defer></script>
 </body>
 </html>
 '''
