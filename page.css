@@ -314,7 +314,15 @@
 
 /* Same top as Home and Contact; 24 below the intro. */
 
-.editorial-page .editorial-content h1.about-intro,
+/* The intro is the page title, sized like the other page titles (Designing
+   with AI, Contact), 72 above the first paragraph (48 on phones). */
+.editorial-page .editorial-content h1.about-intro {
+  max-width: 880px !important;
+  padding-bottom: 72px;
+  letter-spacing: -0.055em !important;
+  text-wrap: balance;
+}
+
 .about-lede {
   margin: 0;
   max-width: none !important;
@@ -325,11 +333,9 @@
   font-weight: 400 !important;
 }
 
-.editorial-page .editorial-content h1.about-intro { padding-bottom: 24px; }
-
 /* The chat moved to the nav ("Ask my AI"), so the bio runs the full column like the other ledes. */
 .about-bio {
-  padding: 28px 0 96px;
+  padding: 0 0 96px;
 }
 
 .about-bio__copy {
@@ -458,7 +464,8 @@
 
 @media (max-width: 799px) {
 
-  .editorial-page .editorial-content h1.about-intro,
+  .editorial-page .editorial-content h1.about-intro { padding-bottom: 48px; }
+
   .about-lede {
     font-size: 20px !important;
     line-height: 27px !important;
@@ -508,7 +515,7 @@
 .editorial-page .github-activity { margin-top: 96px !important; }
 
 .editorial-page .work-history .library__title { margin-bottom: 0 !important; }
-.editorial-page .work-history__list { padding-top: 32px; min-height: 0; }
+.editorial-page .work-history__list { padding-top: 32px; padding-bottom: 10px; min-height: 0; }
 .editorial-page .work-history__rail { top: 65px; }
 .editorial-page .work-history__tick { top: 26px; }
 
@@ -520,7 +527,7 @@
   .editorial-page .github-activity { margin-top: 64px !important; }
 
   .editorial-page .library__title { margin-bottom: 24px !important; }
-  .editorial-page .work-history__list { padding-top: 24px; min-height: 0; }
+  .editorial-page .work-history__list { padding-top: 24px; padding-bottom: 10px; min-height: 0; }
   .editorial-page .work-history__rail { top: 57px; }
   .editorial-page .work-history__tick { top: 23px; }
   .editorial-page .github-activity__summary { margin-top: 25px !important; }
