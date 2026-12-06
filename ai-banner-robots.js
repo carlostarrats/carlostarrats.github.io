@@ -77,13 +77,13 @@
       '<line x1="12" y1="1.6" x2="12" y2="5" stroke="#151515" stroke-width="1.2"/>' +
       '<circle class="ai-bot__light" cx="12" cy="1.8" r="1.5"/>' +
       '<path d="M5 12a7 7 0 0 1 14 0z" fill="#FFFFFF" stroke="#151515" stroke-width="1.2" stroke-linejoin="round"/>' +
-      '<rect x="7.5" y="8.2" width="9" height="2.6" rx="1.3" fill="#2F6FDB"/>' +
-      '<circle cx="10" cy="9.5" r="0.75" fill="#FFFFFF"/>' +
-      '<circle cx="14" cy="9.5" r="0.75" fill="#FFFFFF"/>' +
+      '<rect x="7.5" y="8.2" width="9" height="2.6" rx="1.3" fill="#FFFFFF" stroke="#151515" stroke-width="1"/>' +
+      '<circle cx="10" cy="9.5" r="0.75" fill="#151515"/>' +
+      '<circle cx="14" cy="9.5" r="0.75" fill="#151515"/>' +
       '<rect x="6.5" y="12.6" width="11" height="6.4" rx="3.2" fill="#FFFFFF" stroke="#151515" stroke-width="1.2"/>' +
       '<line x1="9" y1="15.8" x2="15" y2="15.8" stroke="#151515" stroke-width="1" stroke-linecap="round"/>' +
       '<path d="M6.8 15.5 L3.6 19.6 M17.2 15.5 L20.4 19.6" stroke="#151515" stroke-width="1.2" stroke-linecap="round"/>' +
-      '<path class="ai-bot__jet" d="M10.4 19.4 L12 23.2 L13.6 19.4z" fill="#FF8A3D"/>' +
+      '<path class="ai-bot__jet" d="M10.4 19.4 L12 23.2 L13.6 19.4z" fill="#FFFFFF" stroke="#151515" stroke-width="1" stroke-linejoin="round"/>' +
     '</svg>';
 
   var BOT_W = 28;      // rendered robot width (px)

@@ -298,6 +298,65 @@ body.home {
   margin: 0;
   padding: 0;
   border-top: 1px solid #D4D4D4;
+  position: relative;
+}
+
+/* The More work peeker (home-monster.js). Desktop only. A little worker in a
+   hard hat sits behind the list's first line; everything below the line is
+   clipped, so at rest only his hat and eyes show. */
+.home .more-monster {
+  position: absolute;
+  top: -1px;
+  right: 120px;
+  width: 52px;
+  height: 46.8px;
+  transform: translateY(-100%);
+  clip-path: inset(-100px -100px 0 -100px);
+  pointer-events: none;
+}
+.home .more-monster svg { display: block; width: 52px; height: 46.8px; overflow: visible; }
+.home .more-monster .mm-body { transform-box: view-box; transform: translateY(18%); animation: mm-peek 12s infinite; will-change: transform; }
+.home .more-monster .mm-hat { animation: mm-hat 12s infinite; }
+.home .more-monster .mm-look { transform: translate(-3.2px, -3.4px); animation: mm-look 12s infinite; }
+.home .more-monster .mm-eyes { transform-box: view-box; transform-origin: 40px 48.6px; animation: mm-blink 12s infinite; }
+.home .more-monster .mm-ink { fill: none; stroke: #151515; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+.home .more-monster .mm-thin { stroke-width: 1.6; }
+.home .more-monster .mm-paper { fill: #FFFFFF; stroke: none; }
+
+/* One 12s cycle. He rests low, only his hat and eyes above the line, looking
+   up and over at "More work" (blinking once). Then he pops up (quick, small bounce)
+   as his eyes come to the front, blinks at you, stays up a moment, and pops
+   back down: a little hop, a quick drop, a small bounce, and his hat bounces
+   on top. Then he looks back over at "More work". */
+@keyframes mm-peek {
+  0%, 54.17% { transform: translateY(18%); animation-timing-function: cubic-bezier(0.22, 0.9, 0.3, 1); }
+  58.67% { transform: translateY(-5%); animation-timing-function: ease-in-out; }
+  60.92%, 83.33% { transform: translateY(0); animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1); }
+  84.83% { transform: translateY(-6%); animation-timing-function: cubic-bezier(0.55, 0, 0.9, 0.5); }
+  87.33% { transform: translateY(20%); animation-timing-function: ease-in-out; }
+  88.83%, 100% { transform: translateY(18%); }
+}
+/* the hat lifts a touch each time he lands and settles */
+@keyframes mm-hat {
+  0%, 57.92% { transform: translateY(0); animation-timing-function: ease-out; }
+  60.17% { transform: translateY(-2.2px); animation-timing-function: ease-in-out; }
+  63.17%, 86.4% { transform: translateY(0); animation-timing-function: ease-out; }
+  88.2% { transform: translateY(-2.6px); animation-timing-function: ease-in-out; }
+  90.6%, 100% { transform: translateY(0); }
+}
+/* eyes up and over at "More work" while low, to the front while up */
+@keyframes mm-look {
+  0%, 52.92% { transform: translate(-3.2px, -3.4px); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  55.42%, 90% { transform: translate(0, 0); animation-timing-function: ease-in-out; }
+  93.33%, 100% { transform: translate(-3.2px, -3.4px); }
+}
+@keyframes mm-blink {
+  0%, 20.83%, 22.67%, 65.83%, 67.67%, 100% { transform: scaleY(1); }
+  21.75%, 66.75% { transform: scaleY(0.08); }
+}
+
+@media (max-width: 799px), (prefers-reduced-motion: reduce) {
+  .home .more-monster { display: none; }
 }
 
 .home .more__row {
@@ -743,7 +802,9 @@ body.home {
 .ai-bot__ch { position: absolute; }
 
 .ai-bot__light {
-  fill: #FF4D4D;
+  fill: #151515;
+  stroke: #151515;
+  stroke-width: 1;
   animation: ai-bot-blink 0.9s steps(1) infinite;
 }
 
@@ -753,7 +814,7 @@ body.home {
 }
 
 @keyframes ai-bot-bob { from { transform: translateY(0); } to { transform: translateY(-1.5px); } }
-@keyframes ai-bot-blink { 50% { fill: #FFD0D0; } }
+@keyframes ai-bot-blink { 50% { fill: #FFFFFF; } }
 @keyframes ai-bot-jet { from { transform: scaleY(0.7); } to { transform: scaleY(1.15); } }
 
 @media (max-width: 799px) {
