@@ -677,6 +677,85 @@ body.home {
   font-weight: 500;
 }
 
+/* Falling letters + repair robots (ai-banner-robots.js, desktop only).
+   Letters fall in a page-wide layer under the AdaptiveShop video, so they drop
+   behind it; robots fly in a layer over the page. Both layers clip at the
+   browser edges so nothing adds a sideways scroll. */
+.home .ai-fall__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.home .ai-fall__word { white-space: nowrap; }
+.home .ai-fall__ch { display: inline-block; white-space: pre; }
+.home .ai-fall__ch.is-gone { visibility: hidden; }
+
+.ai-fall-layer,
+.ai-bot-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ai-fall-layer { z-index: 2; }
+.ai-bot-layer { z-index: 30; }
+
+/* The video sits above the falling letters. */
+.home.ai-fall-on .work--adaptiveshop .work__media {
+  position: relative;
+  z-index: 3;
+}
+
+.ai-fall__ghost,
+.ai-bot {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.ai-fall__ghost,
+.ai-bot__ch {
+  white-space: pre;
+  transform-origin: 50% 80%;
+}
+
+.ai-bot {
+  width: 28px;
+  height: 28px;
+  transform-origin: 50% 50%;
+}
+
+.ai-bot__svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  overflow: visible;
+  animation: ai-bot-bob 0.5s ease-in-out infinite alternate;
+}
+
+.ai-bot__ch { position: absolute; }
+
+.ai-bot__light {
+  fill: #FF4D4D;
+  animation: ai-bot-blink 0.9s steps(1) infinite;
+}
+
+.ai-bot__jet {
+  transform-origin: 12px 19.4px;
+  animation: ai-bot-jet 0.12s linear infinite alternate;
+}
+
+@keyframes ai-bot-bob { from { transform: translateY(0); } to { transform: translateY(-1.5px); } }
+@keyframes ai-bot-blink { 50% { fill: #FFD0D0; } }
+@keyframes ai-bot-jet { from { transform: scaleY(0.7); } to { transform: scaleY(1.15); } }
+
 @media (max-width: 799px) {
   .home .ai-banner {
     flex-direction: column;
