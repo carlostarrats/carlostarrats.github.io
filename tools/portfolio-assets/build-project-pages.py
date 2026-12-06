@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261206-pp30'
+CSS_V = '20261206-pp31'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [

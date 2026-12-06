@@ -497,8 +497,8 @@ body.home {
   .home .home-hero { gap: 24px; padding: 72px 0; }
 
   .home .home-hero__title {
-    font-size: 34px !important;
-    line-height: 38px !important;
+    font-size: 30px !important;
+    line-height: 34px !important;
   }
 
   .home .home-hero__note { gap: 4px; }
@@ -559,8 +559,8 @@ body.home {
 
   .home .more__title {
     padding-bottom: 24px;
-    font-size: 34px !important;
-    line-height: 38px !important;
+    font-size: 30px !important;
+    line-height: 34px !important;
     color: #000000 !important;
   }
 
