@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261205-c25');
+  css.href = asset('chat-modal.css?v=20261205-c26');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
@@ -19,6 +19,9 @@
      each new answer keeps the color the dot was on when it arrived.
      Reduced motion stays on green. */
   var COLORS = ['#2FC15E', '#4DA8FF', '#BE80FE', '#F37F04'];
+  // Deeper versions of the same four for the light (white) chat on phones,
+  // each at least 4.5:1 on white so the answers stay readable.
+  var COLORS_LIGHT = ['#1A8040', '#1F6FD1', '#8A4FE0', '#B65A00'];
   var colorIndex = 0;
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     setInterval(function () {
@@ -102,7 +105,10 @@
     var el = document.createElement('div');
     el.className = 'ask-msg ask-msg--' + role;
     el.textContent = text;
-    if (role === 'bot' && text) el.style.color = COLORS[colorIndex];
+    if (role === 'bot' && text) {
+      el.style.setProperty('--msg-color', COLORS[colorIndex]);
+      el.style.setProperty('--msg-color-light', COLORS_LIGHT[colorIndex]);
+    }
     messagesEl.appendChild(el);
     messagesEl.scrollTop = messagesEl.scrollHeight;
     return el;

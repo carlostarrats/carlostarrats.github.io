@@ -267,7 +267,7 @@ html.ask-open { overflow: hidden; }
   color: #151515;
 }
 
-.ask-msg--bot { align-self: flex-start; color: #2FC15E; }
+.ask-msg--bot { align-self: flex-start; color: var(--msg-color, #2FC15E); }
 .ask-msg--error { align-self: flex-start; color: #FF8A80; font-size: 14px; }
 
 .ask-typing { display: inline-flex; gap: 4px; padding: 6px 0; }
@@ -352,6 +352,31 @@ html.ask-open { overflow: hidden; }
     color: #fff;
   }
   .ask-input { margin-bottom: max(16px, env(safe-area-inset-bottom)); }
+}
+
+/* Phones in light mode: the full-screen chat turns white with dark text, and
+   answers use deeper versions of the dot colors. It follows the phone's own
+   Light/Dark setting, so with Appearance on Automatic it is white by day and
+   stays dark at night. */
+@media (max-width: 599px) and (prefers-color-scheme: light) {
+  .ask-phone,
+  .ask-screen { background: #FFFFFF; color: #151515; }
+  .ask-header__name span,
+  .ask-welcome__hint { color: #6E6E6E; }
+  .ask-reset { background: #F2F2F2; color: #6E6E6E; }
+  .ask-reset:hover { background: #E6E6E6; color: #151515; }
+  .ask-close { background: #F2F2F2; color: #151515; }
+  .ask-close:hover { background: #E6E6E6; }
+  .ask-screen :focus-visible { outline-color: #151515; }
+  .ask-msg--bot { color: var(--msg-color-light, #1A8040); }
+  .ask-msg--error { color: #C62828; }
+  .ask-typing span { background: #8E8E8E; }
+  .ask-input { background: #F2F2F2; }
+  .ask-input input { color: #151515; }
+  .ask-input input::placeholder { color: #767676; }
+  .ask-input:focus-within { box-shadow: 0 0 0 1px #C8C8C8; }
+  .ask-input button { background: #151515; color: #FFFFFF; }
+  .ask-input button:disabled { background: #E0E0E0; color: #8E8E8E; }
 }
 
 @media (prefers-reduced-motion: reduce) {

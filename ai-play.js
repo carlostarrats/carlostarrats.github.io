@@ -89,13 +89,18 @@
     card.setAttribute('role', 'status');
     card.innerHTML = '<span class="play-card__title">Looks like a show on Saturday.</span>' +
       '<span class="play-card__actions"><span>Buy 2 tickets</span><span>Invite friends</span></span>';
-    el.appendChild(card);
-    // keep the card on screen when the emoji sits near an edge (phones)
-    var r = card.getBoundingClientRect();
+    // The card lives on the page, not inside the emoji: the emoji grows and
+    // tilts on hover (and stays hovered after a tap on phones), which would
+    // stretch the card past the screen edge. Center it over the emoji and keep
+    // it 16px inside the screen.
+    document.body.appendChild(card);
+    var r = el.getBoundingClientRect();
     var edge = 16;
     var vw = document.documentElement.clientWidth;
-    if (r.right > vw - edge) card.style.marginLeft = (vw - edge - r.right) + 'px';
-    else if (r.left < edge) card.style.marginLeft = (edge - r.left) + 'px';
+    var w = card.offsetWidth;
+    var left = Math.min(Math.max(r.left + r.width / 2 - w / 2, edge), vw - edge - w);
+    card.style.left = Math.round(left + window.scrollX) + 'px';
+    card.style.top = Math.round(r.top + window.scrollY - card.offsetHeight - 12) + 'px';
     requestAnimationFrame(function () { card && card.classList.add('is-in'); });
   }
   function snapStop() {

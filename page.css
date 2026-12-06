@@ -597,13 +597,14 @@
 
 .play-card {
   position: absolute;
-  left: 50%;
-  bottom: calc(100% + 12px);
+  top: 0;
+  left: 0;
   z-index: 5;
   display: flex;
   flex-direction: column;
   gap: 10px;
   width: max-content;
+  max-width: calc(100vw - 32px);
   padding: 14px 16px;
   border-radius: 14px;
   background: #fff;
@@ -614,12 +615,12 @@
   letter-spacing: -0.02em;
   text-align: left;
   opacity: 0;
-  transform: translate(-50%, 6px);
+  transform: translateY(6px);
   transition: opacity 0.2s ease, transform 0.25s ease;
   pointer-events: none;
 }
 
-.play-card.is-in { opacity: 1; transform: translate(-50%, 0); }
+.play-card.is-in { opacity: 1; transform: none; }
 
 .play-card__actions { display: flex; gap: 6px; }
 
