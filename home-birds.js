@@ -156,25 +156,38 @@
 
   function run() { if (!raf) raf = requestAnimationFrame(step); }
 
+  // Each bird starts just out of sight on whichever window edge is nearer
+  // its perch (the top, or the right side, which on wide windows is a long
+  // way off). Worked out at the moment it takes off, from where the list is
+  // on screen right then, so a scroll can't carry it far out of view first.
+  function launch(b) {
+    var r = list.getBoundingClientRect();
+    var px = b.perch * W;
+    var fromTop = r.top + 6;                               // up to just past the top edge
+    var fromRight = window.innerWidth - r.left + 18 - px;  // across to just past the right edge
+    if (fromTop <= fromRight) {
+      b.x = px + 120 + Math.random() * 160;
+      b.y = -fromTop - Math.random() * 10;
+    } else {
+      b.x = px + fromRight + Math.random() * 10;
+      b.y = -90 - Math.random() * 120;
+    }
+    var dx = px - b.x, dy = -b.y, d = Math.sqrt(dx * dx + dy * dy) || 1;
+    b.vx = dx / d * 6; b.vy = dy / d * 6;
+    b.state = 'land';
+    fly(b);
+    draw(b);
+    run();
+  }
+
   function arrive() {
     if (arrived) return;
     arrived = true;
     W = list.clientWidth;
-    var r = list.getBoundingClientRect();
-    birds.forEach(function (b, i) {
-      // start off the top right of the window
-      b.x = window.innerWidth - r.left + 60 + i * 40;
-      b.y = -r.top - 80 - Math.random() * 160;
-    });
     pickPerches(null);
     birds.forEach(function (b, i) {
-      setTimeout(function () {
-        b.state = 'land';
-        fly(b);
-        b.vx = -6; b.vy = 3;
-        draw(b);
-        run();
-      }, i * 260 + Math.random() * 200);
+      // the first one right away, the rest close behind
+      setTimeout(function () { launch(b); }, i ? i * 220 + Math.random() * 120 : 0);
     });
   }
 
@@ -224,9 +237,21 @@
       birds.forEach(sit);
       return;
     }
+    // Come in once the list is on screen and the page has stopped scrolling
+    // (a fast scroll keeps going for a moment after the list shows up).
+    var visible = false, lastScroll = 0, waitT = 0;
+    function tryArrive() {
+      clearTimeout(waitT);
+      if (!visible || arrived) return;
+      var quiet = performance.now() - lastScroll;
+      if (quiet >= 80) arrive();
+      else waitT = setTimeout(tryArrive, 80 - quiet);
+    }
+    window.addEventListener('scroll', function () { lastScroll = performance.now(); if (visible) tryArrive(); }, { passive: true });
     new IntersectionObserver(function (entries, io) {
-      if (entries[0].isIntersecting) { io.disconnect(); arrive(); }
-    }, { threshold: 0, rootMargin: '0px 0px -25% 0px' }).observe(list);
+      visible = entries[0].isIntersecting;
+      if (visible) { tryArrive(); if (arrived) io.disconnect(); }
+    }, { threshold: 0 }).observe(list);
   }
   start();
 }());
