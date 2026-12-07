@@ -316,6 +316,7 @@ URL: https://tarrats.xyz/projects/eloquii.html
 - Role: Design Director
 - When: 2016–2019
 - Type: Web + iOS · Brand
+- Acquired: By Walmart, 2018
 - Image: Fashion website layout
 
 ### The story
@@ -336,7 +337,7 @@ We started with customer interviews, observation and personas. Many women who fo
 
 The old site had so few slots that brand had to fight for every one. I treated the business team as a client: we were a small company, and design and engineering couldn’t be pulled into every promotion. So we restructured navigation and category discovery, rebuilt the design system from product pages to a faster checkout, and made pages modular, with far more room for imagery. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team ran promotions and placements themselves.
 
-In October 2018 Walmart acquired Eloquii. Its announcement cited a Net Promoter Score near 80 and three times the revenue since 2015.
+In October 2018 Walmart acquired Eloquii, citing a Net Promoter Score near 80 and three times the revenue since 2015. I stayed on as a Walmart employee until I left in March 2019.
 
 
 ### A homepage for everyday and for big days

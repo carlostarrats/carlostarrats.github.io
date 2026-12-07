@@ -45,6 +45,14 @@
               Web + iOS · Brand
             </div>
           </div>
+          <div id="2I0-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', width: '200px' }}>
+            <div id="2I2-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+              Acquired
+            </div>
+            <div id="2I1-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Medium", "TASA Orbiter", system-ui, sans-serif', fontSize: '16px', fontWeight: 500, letterSpacing: '-0.02em', lineHeight: '21px' }}>
+              By Walmart, 2018
+            </div>
+          </div>
         </div>
       </div>
       <div id="1BJ-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '70px', paddingInline: '68px', width: '100%' }}>
@@ -89,7 +97,7 @@
               The old site had so few slots that brand had to fight for every one. I treated the business team as a client: we were a small company, and design and engineering couldn’t be pulled into every promotion. So we restructured navigation and category discovery, rebuilt the design system from product pages to a faster checkout, and made pages modular, with far more room for imagery. We also replaced a third-party checkout, which took a cut of every sale, with one we built and owned. Brand got space, and the business team ran promotions and placements themselves.
             </div>
             <div id="1JF-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.04em', lineHeight: '34px' }}>
-              In October 2018 Walmart acquired Eloquii. Its announcement cited a Net Promoter Score near 80 and three times the revenue since 2015.
+              In October 2018 Walmart acquired Eloquii, citing a Net Promoter Score near 80 and three times the revenue since 2015. I stayed on as a Walmart employee until I left in March 2019.
             </div>
           </div>
         </div>
