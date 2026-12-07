@@ -253,6 +253,11 @@ body.pp {
   .pp .pp-row { flex-direction: column; align-items: center !important; gap: 16px; }
   .pp .pp-row > * { flex: none !important; width: 100% !important; max-width: var(--w, 100%) !important; }
 
+  /* Rating + reviews row (Eloquii): the rating column is narrower than the
+     review columns, so centering it pushed "4.3" in from the stars below.
+     Stacked text reads down one left edge, so every column fills the row. */
+  .pp .pp-row:has(> .pp-col > svg + .pp-body) > .pp-col { max-width: none !important; }
+
   /* Two narrow items (phones) stay side by side. */
   .pp .pp-row--pair { flex-direction: row; align-items: flex-start !important; gap: 12px; }
   .pp .pp-row--pair > * { flex: 1 1 0 !important; width: auto !important; min-width: 0; }
