@@ -672,3 +672,22 @@
 @media (prefers-reduced-motion: reduce) {
   .play-emoji, .play-card { transition: none; }
 }
+
+/* About page doodling (about-draw.js), desktop only. The cursor is a pencil
+   everywhere except links, buttons, scrollers and the nav, which keep their
+   own cursors. Near those, JS adds .draw-near and the cursor is a plain arrow. The ink
+   tiles sit on the page (they scroll with it) but never take the pointer. */
+.about-draw {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  z-index: 50;
+  pointer-events: none;
+}
+.about-draw canvas { position: absolute; left: 0; display: block; }
+.draw-on body { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cg fill="none" stroke="%23151515" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"%3E%3Cpath d="M3 25 L5.2 18.6 L19.6 4.2 a2.6 2.6 0 0 1 3.7 0 l0.5 0.5 a2.6 2.6 0 0 1 0 3.7 L9.4 22.8 Z" fill="%23fff"/%3E%3Cpath d="M5.2 18.6 L9.4 22.8"/%3E%3Cpath d="M17.2 6.6 L21.4 10.8"/%3E%3Cpath d="M3 25 L4.1 21.8 L6.2 23.9 Z" fill="%23151515"/%3E%3C/g%3E%3C/svg%3E') 3 25, crosshair; }
+.draw-on.draw-near body { cursor: default; }
+:where(.draw-on) :where(.top-bar, .work-history__viewport, .github-activity__scroll, label, summary, [role="button"]) { cursor: auto; }
+.is-drawing, .is-drawing * { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cg fill="none" stroke="%23151515" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"%3E%3Cpath d="M3 25 L5.2 18.6 L19.6 4.2 a2.6 2.6 0 0 1 3.7 0 l0.5 0.5 a2.6 2.6 0 0 1 0 3.7 L9.4 22.8 Z" fill="%23fff"/%3E%3Cpath d="M5.2 18.6 L9.4 22.8"/%3E%3Cpath d="M17.2 6.6 L21.4 10.8"/%3E%3Cpath d="M3 25 L4.1 21.8 L6.2 23.9 Z" fill="%23151515"/%3E%3C/g%3E%3C/svg%3E') 3 25, crosshair !important; user-select: none; }

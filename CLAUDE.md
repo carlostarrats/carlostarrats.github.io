@@ -231,6 +231,12 @@ Interactive 3D music visualization (React + Three.js + Vite). Live at https://ta
 - Desktop only (800px+, mouse): `home-birds.js` (styles in `home.css`, `.more-birds`). Five small hand-drawn line birds (like the TL;DR cat) fly in when the More work list scrolls into view and perch on its top line in two groups, then sit still. A mouse near a perched bird sends them up for one loop around that spot, flapping; they land back on the line away from it. Reduced motion: they just sit.
 - Replaced the hard-hat worker peeker (`home-monster.js`, removed 2026-12-06; in git history).
 
+## About page drawing
+- Desktop only (800px+, mouse): `about-draw.js` (styles at the end of `page.css`, `.about-draw`, `.draw-on`, `.is-drawing`). The cursor is a pencil; press and drag to draw anywhere except links, buttons, the nav, and the Library / Experience / GitHub scrollers, which keep their normal cursors. A buffer around links (20px) and scrollers (28px) shows a plain arrow and does not draw.
+- The line starts black and runs purple → blue → green → yellow → orange → red → black (looping) the longer the button is held. The pen runs dry after 12s (it thins over the last 2s); let go and press again to keep drawing.
+- Ink is painted on 1024px-tall canvas tiles laid on the page, so it scrolls natively with the page. Gone on reload.
+- Drawings bend when the text rewraps (window resized within desktop): across, each point keeps its share of `main`'s width; down, it keeps its place between the nearest block edges above and below (tops/bottoms of headings, paragraphs, rows, photos, scrollers). Widening again restores the original.
+
 ## Preloader
 - "Thinking" screen with animated card stack
 - Currently disabled (`if (true || ...)` bypass in index.html)
