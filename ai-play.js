@@ -1,5 +1,5 @@
 /* Designing with AI: small moments tied to the copy.
-   [data-play="rain"]    little robots fall briefly
+   [data-play="rain"]    little line-drawn robots fall briefly
    [data-play="glitch"]  the section's paragraph scrambles through glyphs, then settles
    [data-play="snap"]    a suggestion card, like the screenshot-a-show-listing
                          example in the text
@@ -25,11 +25,14 @@
     var layer = document.createElement('div');
     layer.className = 'play-rain';
     layer.setAttribute('aria-hidden', 'true');
+    // the same line-drawn robot as the button, on its blue circle's color
+    var robot = (document.querySelector('.play-emoji--robot .play-icon') || {}).outerHTML || '';
     for (var i = 0; i < 40; i++) {
       var s = document.createElement('span');
-      s.textContent = '🤖';
+      s.innerHTML = robot;
+      var size = 24 + Math.random() * 28;
       s.style.left = (Math.random() * 100) + 'vw';
-      s.style.fontSize = (20 + Math.random() * 26) + 'px';
+      s.style.width = s.style.height = size + 'px';
       s.style.animationDuration = (1.2 + Math.random() * 1) + 's';
       s.style.animationDelay = (Math.random() * 0.6) + 's';
       s.style.setProperty('--spin', (Math.random() * 90 - 45) + 'deg');

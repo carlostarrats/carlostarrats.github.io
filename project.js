@@ -110,10 +110,15 @@
       '<defs><filter id="pp-cat-hand" x="-10%" y="-10%" width="120%" height="120%">' +
         '<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="11"/>' +
         '<feDisplacementMap in="SourceGraphic" scale="1.6"/>' +
-      '</filter></defs>' +
+      '</filter>' +
+      // the open eye's shape, so the pupil never leaves it
+      '<clipPath id="pp-cat-eye"><path d="M48 105 C51 99.6 59 99 63.4 103.8 C58.4 108 52 107.4 48 105 Z"/></clipPath>' +
+      '</defs>' +
+      '<g class="cat-zs">' +
       '<g transform="translate(48 60)"><path class="cat-z" style="animation-delay:0s" d="M0 0 L7 0 L0 7 L7 7"/></g>' +
       '<g transform="translate(48 60)"><path class="cat-z" style="animation-delay:-2s" d="M0 0 L7 0 L0 7 L7 7"/></g>' +
       '<g transform="translate(48 60)"><path class="cat-z" style="animation-delay:-4s" d="M0 0 L7 0 L0 7 L7 7"/></g>' +
+      '</g>' +
       '<g filter="url(#pp-cat-hand)">' +
         // tail first, so it hangs out from behind the body
         '<g class="cat-tail">' +
@@ -143,7 +148,14 @@
           '<path ' + I + ' d="M104 76 C110.4 88 111 100 108 110 C104 122 92 128 76 130 C60 132 46 130 38 122 C31 116 29.6 106 32.6 96.4"/>' +
           '<path ' + T + ' d="M30.4 83 L28.6 76.4 L37 79.6"/>' +
           // closed eyes: one flat, one tilted with the head
-          '<path ' + I + ' d="M48 105 C52 107.4 58.4 108 63.4 106.6"/>' +
+          '<path class="cat-ink cat-eye-shut" d="M48 105 C52 107.4 58.4 108 63.4 106.6"/>' +
+          // ...the flat one opens when the cursor is over the box and
+          // its pupil follows the cursor
+          '<g class="cat-eye-open">' +
+            '<path ' + P + ' d="M48 105 C51 99.6 59 99 63.4 103.8 C58.4 108 52 107.4 48 105 Z"/>' +
+            '<g clip-path="url(#pp-cat-eye)"><ellipse class="cat-pupil" cx="55.8" cy="104" rx="2.3" ry="2.9" fill="#151515"/></g>' +
+            '<path ' + I + ' d="M48 105 C51 99.6 59 99 63.4 103.8 C58.4 108 52 107.4 48 105"/>' +
+          '</g>' +
           '<path ' + I + ' d="M80.6 102.4 C85 100 88.6 96.6 90.6 92.6"/>' +
           // nose low on the face
           '<path ' + T + ' d="M72.6 116.4 L80.6 114.6 L77.8 121 Z" fill="#151515"/>' +
@@ -210,4 +222,29 @@
   window.addEventListener('resize', function () { clearTimeout(resizeT); resizeT = setTimeout(layGrass, 150); });
   box.appendChild(wrap);
   layGrass();
+
+  // Wakes (one eye) while a mouse is over the box and watches the cursor;
+  // dozes off again a moment after it leaves.
+  var svg = wrap.querySelector('svg'), pupil = wrap.querySelector('.cat-pupil'), sleepT;
+  function look(e) {
+    var r = svg.getBoundingClientRect(), s = r.width / 220;
+    var dx = e.clientX - (r.left + 55.8 * s), dy = e.clientY - (r.top + (104 - 45) * s);
+    var d = Math.sqrt(dx * dx + dy * dy) || 1, k = Math.min(1, d / 120);
+    pupil.style.transform = 'translate(' + (dx / d * k * 3.6).toFixed(2) + 'px,' +
+      Math.max(-1.4, Math.min(1.8, dy / d * k * 1.8)).toFixed(2) + 'px)';
+  }
+  box.addEventListener('pointerenter', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    clearTimeout(sleepT);
+    look(e);
+    wrap.classList.add('is-awake');
+  });
+  box.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse') look(e); });
+  box.addEventListener('pointerleave', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    sleepT = setTimeout(function () {
+      wrap.classList.remove('is-awake');
+      pupil.style.transform = '';
+    }, 500);
+  });
 }());

@@ -227,6 +227,10 @@ Interactive 3D music visualization (React + Three.js + Vite). Live at https://ta
 - Project pages have a full-width light green TL;DR under "The story" (`TLDR` dict in the build script); American Apparel and the AI page have none
 - Desktop only (800px+): a hand-drawn cat sleeps on the TL;DR's top edge, 20px right of 70% across, with Zzz's, breathing, ear/tail twitches and light green grass (#D7F4DB) fading out on both sides. Added by `project.js`, styled in `project.css` (`.pp-cat`); not in Paper or the build script
 
+## More work birds
+- Desktop only (800px+, mouse): `home-birds.js` (styles in `home.css`, `.more-birds`). Five small hand-drawn line birds (like the TL;DR cat) fly in when the More work list scrolls into view and perch on its top line in two groups, then sit still. A mouse near a perched bird sends them up for one loop around that spot, flapping; they land back on the line away from it. Reduced motion: they just sit.
+- Replaced the hard-hat worker peeker (`home-monster.js`, removed 2026-12-06; in git history).
+
 ## Preloader
 - "Thinking" screen with animated card stack
 - Currently disabled (`if (true || ...)` bypass in index.html)

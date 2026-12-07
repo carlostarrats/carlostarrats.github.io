@@ -416,8 +416,12 @@
 
 .about-photos img {
   display: block;
-  width: 328px;
-  height: 328px;
+  /* 328px square at full width; shrinks (still square) in narrower windows
+     instead of pushing the page sideways */
+  flex: 0 1 328px;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
   object-fit: cover;
   background: #E3E3E3;
 }
@@ -456,8 +460,11 @@
 
 .about-records img {
   display: block;
-  width: 240px;
-  height: 240px;
+  /* 240px square at full width; shrinks (still square) in narrower windows */
+  flex: 0 1 240px;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
   object-fit: cover;
   background: #E3E3E3;
 }
@@ -549,31 +556,52 @@
 }
 
 /* ============================================
-   DESIGNING WITH AI: small interactions (ai-play.js), one per emoji:
-   ✨ robots rain, ⚡ the paragraph glitches, 📸 a suggestion card.
+   DESIGNING WITH AI: small interactions (ai-play.js), one per icon:
+   robot, robots rain; lightning, the paragraph glitches; camera, a
+   suggestion card. The icons are drawn in line like the TL;DR cat and sit
+   on circles in the chat dot's colors (yellow for the lightning), so they
+   read as something to press. (The paler banner/TL;DR tints were tried
+   and were too faint to see.)
    ============================================ */
 .play-emoji {
-  display: inline-block;
+  --play-bg: #CDE4FF;
+  --play-bg-hover: #B3D6FF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   position: relative;
-  margin: 0 0 0 0.18em;
+  width: 1.3em;
+  height: 1.3em;
+  margin: 0 0.1em 0 0.22em;
   padding: 0;
   border: 0;
-  background: none;
+  border-radius: 50%;
+  background: var(--play-bg);
   font: inherit;
-  font-size: 0.85em;
   line-height: 1;
-  vertical-align: 0.05em;
+  vertical-align: -0.24em;
   cursor: pointer;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
+.play-emoji--robot { --play-bg: #CDE4FF; --play-bg-hover: #B3D6FF; }  /* chat blue #4DA8FF, light */
+.play-emoji--bolt  { --play-bg: #FFEA8A; --play-bg-hover: #FFE065; }  /* yellow */
+.play-emoji--snap  { --play-bg: #C6EED3; --play-bg-hover: #AAE5BE; }  /* chat green #2FC15E, light */
+
+.play-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.play-emoji .play-icon { display: block; width: 0.98em; height: 0.98em; overflow: visible; }
+.play-icon .pi-ink,
+.play-rain .pi-ink { fill: none; stroke: #151515; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.play-icon .pi-paper,
+.play-rain .pi-paper { fill: #FFFFFF; }
+.play-icon .pi-dot,
+.play-rain .pi-dot { fill: #151515; }
 
 .play-emoji:hover,
-.play-emoji:focus-visible { transform: scale(1.25) rotate(-8deg); }
+.play-emoji:focus-visible { transform: scale(1.2) rotate(-8deg); background: var(--play-bg-hover); }
 
 .play-emoji:focus-visible {
   outline: 2px solid #151515;
   outline-offset: 3px;
-  border-radius: 4px;
 }
 
 .play-rain {
@@ -584,12 +612,12 @@
   pointer-events: none;
 }
 
+.play-rain span svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
 .play-rain span {
   position: absolute;
   top: -60px;
-  font-family: 'TASA Orbiter', sans-serif;
-  font-weight: 500 !important;
-  line-height: 1;
+  line-height: 0;
   animation-name: play-fall;
   animation-timing-function: cubic-bezier(0.4, 0, 0.7, 1);
   animation-fill-mode: both;

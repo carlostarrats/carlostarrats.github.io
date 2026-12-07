@@ -248,15 +248,17 @@ body.pp {
   .pp .pp-panel { padding: 24px 16px !important; gap: 16px; }
 
   /* Rows stack on phones. Each item keeps its Paper width as a cap. */
-  .pp .pp-row { flex-direction: column; align-items: center; gap: 16px; }
+  /* !important: rows carry an inline align-items from Paper (flex-start),
+     which would pin stacked items to the left. */
+  .pp .pp-row { flex-direction: column; align-items: center !important; gap: 16px; }
   .pp .pp-row > * { flex: none !important; width: 100% !important; max-width: var(--w, 100%) !important; }
 
   /* Two narrow items (phones) stay side by side. */
-  .pp .pp-row--pair { flex-direction: row; align-items: flex-start; gap: 12px; }
+  .pp .pp-row--pair { flex-direction: row; align-items: flex-start !important; gap: 12px; }
   .pp .pp-row--pair > * { flex: 1 1 0 !important; width: auto !important; min-width: 0; }
 
   /* Four or more items wrap two to a row. */
-  .pp .pp-row--many { flex-direction: row; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 12px; }
+  .pp .pp-row--many { flex-direction: row; flex-wrap: wrap; align-items: flex-start !important; justify-content: center; gap: 12px; }
   .pp .pp-row--many > * { width: calc(50% - 6px) !important; max-width: none !important; }
 
   /* Stacked rows of many (DDS public projects, AA catalogs) flow as one grid,
@@ -264,6 +266,12 @@ body.pp {
   .pp .pp-col:has(> .pp-row--many + .pp-row--many) { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 12px; }
   .pp .pp-col:has(> .pp-row--many + .pp-row--many) > .pp-row--many { display: contents; }
   .pp .pp-col:has(> .pp-row--many + .pp-row--many) > :not(.pp-row--many) { width: 100%; }
+
+  /* Masonry rows (AA posters: columns of stacked images) pour every image
+     into one two-column masonry, so no column is left alone as small singles. */
+  .pp .pp-row--many:has(> .pp-col) { display: block; column-count: 2; column-gap: 12px; }
+  .pp .pp-row--many:has(> .pp-col) > .pp-col { display: contents; }
+  .pp .pp-row--many:has(> .pp-col) > .pp-col > * { width: 100% !important; max-width: none !important; margin: 0 0 12px; break-inside: avoid; }
 
   .pp .pp-title { font-size: 30px !important; line-height: 34px !important; }
   .pp .pp-lede { font-size: 20px !important; line-height: 27px !important; }
@@ -348,6 +356,21 @@ body.pp {
   12% { opacity: 1; transform: translate(-3.6px, -6px) scale(0.68); animation-timing-function: linear; }
   100% { opacity: 0; transform: translate(-30px, -50px) scale(1.3); }
 }
+
+/* Awake: with the cursor over the box, the flat eye opens (the lid lifts
+   from its lower edge) and its pupil follows the cursor; the Zzz's fade. */
+.pp-cat .cat-zs { transition: opacity 0.3s ease; }
+.pp-cat .cat-eye-shut { transition: opacity 0.12s ease 0.1s; }
+.pp-cat .cat-eye-open {
+  transform-box: view-box;
+  transform-origin: 55.7px 106px;
+  transform: scaleY(0);
+  transition: transform 0.18s ease-in;
+}
+.pp-cat .cat-pupil { transition: transform 0.12s ease-out; }
+.pp-cat.is-awake .cat-zs { opacity: 0; }
+.pp-cat.is-awake .cat-eye-shut { opacity: 0; transition-delay: 0s; }
+.pp-cat.is-awake .cat-eye-open { transform: scaleY(1); transition: transform 0.22s cubic-bezier(0.3, 1.4, 0.5, 1); }
 
 /* Grass under and around the cat, sitting on the box edge, drawn behind it. */
 .pp-cat svg.pp-grass {
