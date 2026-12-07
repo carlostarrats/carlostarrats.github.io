@@ -283,8 +283,12 @@ body.pp {
   .pp .pp-h2 { font-size: 22px !important; line-height: 26px !important; }
   .pp .pp-body { font-size: 16px !important; line-height: 23px !important; }
   .pp .pp-cap { font-size: 13px !important; line-height: 17px !important; }
-  .pp .pp-meta { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 20px 32px; }
-  .pp .pp-meta > * { width: auto !important; max-width: none !important; flex: 0 0 auto !important; }
+  /* Meta (Role, When, Type, Live): two equal columns so labels and left
+     edges line up row to row. Long values wrap to a second line. */
+  .pp .pp-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start !important; gap: 20px; }
+  .pp .pp-meta > * { width: auto !important; max-width: none !important; min-width: 0; }
+  /* Long domains (surfacecamera.app) break instead of spilling at 320px. */
+  .pp .pp-meta .pp-value { overflow-wrap: anywhere; }
   .pp .pp-next__arrow { font-size: 22px !important; }
 
   .pp .home-footer { padding: 0 20px 40px; }
