@@ -89,6 +89,10 @@
     // match birds to the nearest spots, so they don't cross over each other
     var order = birds.slice().sort(function (a, b) { return a.x - b.x; });
     order.forEach(function (b, k) { b.perch = spots[k] / W; });
+    // which way each one sits once it lands: a mix, never all the same way
+    var faces = [1, -1, 1, -1, Math.random() < 0.5 ? 1 : -1];
+    for (var f = faces.length - 1; f > 0; f--) { var g = Math.floor(Math.random() * (f + 1)), t = faces[f]; faces[f] = faces[g]; faces[g] = t; }
+    birds.forEach(function (b, k) { b.landFace = faces[k]; });
   }
 
   function draw(b) {
@@ -142,7 +146,7 @@
         var high = Math.abs(b.x - px) > 26 || b.y < -40;
         var d = high ? steer(b, px + side * 18, -34, 6, 0.08 * n, true)
                      : steer(b, px, 0, 3.6, 0.14 * n, true);
-        if (!high && d < 1.2) { b.face = -side; sit(b); return; }
+        if (!high && d < 1.2) { b.face = b.landFace || -side; sit(b); return; }
       }
       // wingbeats: quick while climbing or looping, slower coming down to land
       b.flapT += dt;
