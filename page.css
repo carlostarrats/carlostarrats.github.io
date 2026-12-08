@@ -673,7 +673,7 @@
   .play-emoji, .play-card { transition: none; }
 }
 
-/* About page doodling (about-draw.js), desktop only. The cursor is a pencil
+/* About page doodling (about-draw.js), desktop only. The cursor is a brush
    everywhere except links, buttons, scrollers and the nav, which keep their
    own cursors. Near those, JS adds .draw-near and the cursor is a plain arrow. The ink
    tiles sit on the page (they scroll with it) but never take the pointer. */
@@ -687,7 +687,145 @@
   pointer-events: none;
 }
 .about-draw canvas { position: absolute; left: 0; display: block; }
-.draw-on body { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cg fill="none" stroke="%23151515" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"%3E%3Cpath d="M3 25 L5.2 18.6 L19.6 4.2 a2.6 2.6 0 0 1 3.7 0 l0.5 0.5 a2.6 2.6 0 0 1 0 3.7 L9.4 22.8 Z" fill="%23fff"/%3E%3Cpath d="M5.2 18.6 L9.4 22.8"/%3E%3Cpath d="M17.2 6.6 L21.4 10.8"/%3E%3Cpath d="M3 25 L4.1 21.8 L6.2 23.9 Z" fill="%23151515"/%3E%3C/g%3E%3C/svg%3E') 3 25, crosshair; }
+.draw-on body { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cg stroke="%23151515" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"%3E%3Cpath d="M23.6 2.2 L25.8 4.4 L14.8 16.2 L11.8 13.2 Z" fill="%23fff"/%3E%3Cpath d="M11.8 13.2 L14.8 16.2 L12.6 18.4 L9.6 15.4 Z" fill="%23fff"/%3E%3Cpath d="M10.7 14.3 L13.7 17.3" fill="none"/%3E%3Cpath d="M9.6 15.4 L12.6 18.4 C11.4 21.6 7.6 24.6 3 25 C3.4 20.4 6.4 16.6 9.6 15.4 Z" fill="%23151515"/%3E%3C/g%3E%3C/svg%3E') 3 25, crosshair; }
 .draw-on.draw-near body { cursor: default; }
 :where(.draw-on) :where(.top-bar, .work-history__viewport, .github-activity__scroll, label, summary, [role="button"]) { cursor: auto; }
-.is-drawing, .is-drawing * { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cg fill="none" stroke="%23151515" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"%3E%3Cpath d="M3 25 L5.2 18.6 L19.6 4.2 a2.6 2.6 0 0 1 3.7 0 l0.5 0.5 a2.6 2.6 0 0 1 0 3.7 L9.4 22.8 Z" fill="%23fff"/%3E%3Cpath d="M5.2 18.6 L9.4 22.8"/%3E%3Cpath d="M17.2 6.6 L21.4 10.8"/%3E%3Cpath d="M3 25 L4.1 21.8 L6.2 23.9 Z" fill="%23151515"/%3E%3C/g%3E%3C/svg%3E') 3 25, crosshair !important; user-select: none; }
+.is-drawing, .is-drawing * { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cg stroke="%23151515" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"%3E%3Cpath d="M23.6 2.2 L25.8 4.4 L14.8 16.2 L11.8 13.2 Z" fill="%23fff"/%3E%3Cpath d="M11.8 13.2 L14.8 16.2 L12.6 18.4 L9.6 15.4 Z" fill="%23fff"/%3E%3Cpath d="M10.7 14.3 L13.7 17.3" fill="none"/%3E%3Cpath d="M9.6 15.4 L12.6 18.4 C11.4 21.6 7.6 24.6 3 25 C3.4 20.4 6.4 16.6 9.6 15.4 Z" fill="%23151515"/%3E%3C/g%3E%3C/svg%3E') 3 25, crosshair !important; user-select: none; }
+
+/* About drawing: pen colors (about-draw.js). A small white watercolor tray
+   (light and shadow, no outlines) rises at the bottom center of the window
+   (40px above the bottom) every time you start to draw, and the paint pops
+   into its tall oval pans one by one. It has an empty brush groove (you're
+   holding the pen) and a hang tag on the right. It pauses, then goes away; the next
+   press brings it back. */
+.draw-palette {
+  position: fixed;
+  left: 50%;
+  bottom: 40px;
+  width: 238px;
+  height: 60px;
+  margin-left: -119px;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(24px) scale(0.85);
+  transform-origin: 50% 100%;
+  transition: transform 0.22s ease-in, opacity 0.18s ease-in;
+}
+.draw-palette.is-open {
+  opacity: 1;
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.15s ease;
+}
+.draw-palette.is-open { transform: none; }
+
+/* The tray: white, lit from above, with a soft shadow under it */
+.draw-palette__case {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 218px;
+  height: 60px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F2F1EE 100%);
+  box-shadow:
+    0 14px 30px -8px rgba(0, 0, 0, 0.2),
+    0 2px 6px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.06);
+}
+.is-open .draw-palette__case { pointer-events: auto; }
+.draw-palette__floor {
+  position: absolute;
+  inset: 5px;
+  border-radius: 8px;
+  background: #F6F5F2;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), inset 0 -1px 0 rgba(255, 255, 255, 0.85);
+}
+/* the empty brush groove (you're holding the pen) */
+.draw-palette__slot {
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  top: 5px;
+  height: 4px;
+  border-radius: 2px;
+  background: #EAE9E5;
+  box-shadow: inset 0 1px 1.5px rgba(0, 0, 0, 0.16), 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+/* a sunken pan under each cake */
+.draw-palette__pan {
+  position: absolute;
+  width: 23px;
+  height: 29px;
+  margin: -14.5px 0 0 -11.5px;
+  border-radius: 50%;
+  background: #ECEBE7;
+  box-shadow: inset 0 1.5px 3px rgba(0, 0, 0, 0.17), 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+/* the hang tag, tucked behind the tray, with a hole through it */
+.draw-palette__tag {
+  position: absolute;
+  left: 204px;
+  top: 15px;
+  width: 33px;
+  height: 30px;
+  border-radius: 0 9px 9px 0;
+  background: linear-gradient(180deg, #FFFFFF 0%, #EFEEEB 100%);
+  box-shadow: 0 8px 16px -6px rgba(0, 0, 0, 0.18), 0 1px 3px rgba(0, 0, 0, 0.08), inset 0 1px 0 #fff;
+}
+.draw-palette__hole {
+  position: absolute;
+  left: 19px;
+  top: 9px;
+  width: 6px;
+  height: 12px;
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: inset 0 1px 2.5px rgba(0, 0, 0, 0.28);
+}
+
+/* The paint in a pan: an oval that pops in */
+.draw-palette__dot {
+  position: absolute;
+  width: 19px;
+  height: 25px;
+  margin: -12.5px 0 0 -9.5px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: none;
+}
+.is-open .draw-palette__dot { pointer-events: auto; }
+.draw-palette__paint {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  /* a softly domed cake of paint: lighter where the light hits, deeper at the rim */
+  background: radial-gradient(ellipse 75% 60% at 42% 32%,
+    color-mix(in srgb, var(--c) 78%, #fff) 0%,
+    var(--c) 55%,
+    color-mix(in srgb, var(--c) 82%, #000) 100%);
+  box-shadow: inset 0 -1.5px 2px rgba(0, 0, 0, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.22);
+  transform: scale(0);
+  transition: transform 0.14s ease-in, scale 0.15s ease, box-shadow 0.15s ease;
+}
+.draw-palette__dot[aria-pressed="true"] .draw-palette__paint {
+  box-shadow: inset 0 -1.5px 2px rgba(0, 0, 0, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.22),
+    0 0 0 2px #F6F5F2, 0 0 0 3.5px var(--c);
+}
+.is-open .draw-palette__paint { transform: scale(1); }
+.is-open .draw-palette__paint {
+  transition: transform 0.34s cubic-bezier(0.34, 1.7, 0.64, 1) calc(140ms + var(--i) * 50ms), scale 0.15s ease, box-shadow 0.15s ease;
+}
+.is-open .draw-palette__dot:hover .draw-palette__paint { scale: 1.1; }
+
+.draw-palette__dot:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .draw-palette,
+  .draw-palette.is-open,
+  .draw-palette__paint,
+  .is-open .draw-palette__paint { transition-duration: 0.01s; transition-delay: 0s; }
+}
