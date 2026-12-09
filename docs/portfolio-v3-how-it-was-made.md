@@ -143,4 +143,4 @@ Hand-built from the Paper artboards "About – Desktop", "Designing with AI – 
 
 ## Deploy
 
-Push to `main`; GitHub Pages builds in about a minute (`gh api repos/carlostarrats/carlostarrats.github.io/pages/builds/latest`). Work happens on a branch first, then `main` is fast-forwarded to it.
+Push to `main`; Cloudflare Pages (project `carlos-portfolio`) serves tarrats.xyz and builds in about a minute (check https://carlos-portfolio-8nt.pages.dev). GitHub Pages also builds, but carlostarrats.github.io only redirects to tarrats.xyz. Work happens on a branch first, then `main` is fast-forwarded to it.
