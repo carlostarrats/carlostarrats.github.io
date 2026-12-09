@@ -13,3 +13,4 @@ tools/portfolio-assets/*-page/
 
 # Raw source media used to make the v3 pages and reels (local only, large)
 tools/portfolio-assets/sources-v3/
+.wrangler/
