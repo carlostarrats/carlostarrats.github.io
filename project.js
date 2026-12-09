@@ -29,8 +29,11 @@
         img.style.display = '';
         vid.style.display = 'none';
       }
+      // a button that is about to be disabled can't keep focus: hand it to close
+      var lostFocus = (document.activeElement === prev && i === 0) || (document.activeElement === next && i === items.length - 1);
       prev.disabled = i === 0;
       next.disabled = i === items.length - 1;
+      if (lostFocus) closeBtn.focus();
     }
 
     function open(i) {
@@ -39,7 +42,13 @@
       box.classList.add('is-open');
       box.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
-      closeBtn.focus();
+      // The box fades in from visibility:hidden, and a hidden button can't
+      // take focus yet: retry for a few frames until the close button has it.
+      var tries = 0;
+      (function focusClose() {
+        closeBtn.focus();
+        if (document.activeElement !== closeBtn && index >= 0 && ++tries < 30) requestAnimationFrame(focusClose);
+      })();
     }
 
     function close() {
@@ -69,6 +78,15 @@
     });
     document.addEventListener('keydown', function (e) {
       if (index < 0) return;
+      // Keep Tab inside the open viewer (prev, close, next).
+      if (e.key === 'Tab') {
+        var stops = [prev, closeBtn, next].filter(function (b) { return !b.disabled; });
+        var at = stops.indexOf(document.activeElement);
+        e.preventDefault();
+        if (at < 0) { closeBtn.focus(); return; }
+        stops[(at + (e.shiftKey ? -1 : 1) + stops.length) % stops.length].focus();
+        return;
+      }
       if (e.key === 'Escape') close();
       if (e.key === 'ArrowLeft') show(index - 1);
       if (e.key === 'ArrowRight') show(index + 1);

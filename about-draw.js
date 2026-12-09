@@ -78,8 +78,11 @@
   function buildPalette() {
     palette = document.createElement('div');
     palette.className = 'draw-palette';
-    palette.setAttribute('role', 'group');
+    // a labelled region, so it isn't stray content outside the landmarks
+    palette.setAttribute('role', 'region');
     palette.setAttribute('aria-label', 'Pen color');
+    // closed, it is invisible (opacity 0): keep its buttons out of the tab order
+    palette.inert = true;
     palette.innerHTML = trayArt();
     // positions set through the style object: the page's CSP blocks inline style text
     Array.prototype.forEach.call(palette.querySelectorAll('.draw-palette__pan'), function (el, i) {
@@ -120,6 +123,7 @@
     if (palette.classList.contains('is-open')) return;
     void palette.offsetWidth;   // settle the closed state so the pop animates
     palette.classList.add('is-open');
+    palette.inert = false;
     mark();
   }
   function closeRing() {
@@ -127,6 +131,7 @@
     if (!palette) return;
     if (palette.contains(document.activeElement)) document.activeElement.blur();
     palette.classList.remove('is-open');   // after the pause, it always goes away
+    palette.inert = true;
   }
   function choose(i) {
     pen = i;

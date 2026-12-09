@@ -22,6 +22,28 @@
 
   function hideTooltip() { tooltip.classList.remove('is-visible'); }
 
+  // Keyboard: the grid is one tab stop (roving tabindex). Up/Down move a day,
+  // Left/Right a week, Home/End jump to the first/last day. Esc hides the tooltip.
+  var cells = [];
+  function showFor(cell) {
+    var r = cell.getBoundingClientRect();
+    showTooltip({ currentTarget: cell, clientX: r.left + r.width / 2, clientY: r.top });
+  }
+  function moveTo(i) {
+    i = Math.max(0, Math.min(cells.length - 1, i));
+    cells.forEach(function (c, k) { c.tabIndex = k === i ? 0 : -1; });
+    cells[i].focus();
+  }
+  grid.addEventListener('keydown', function (e) {
+    var i = cells.indexOf(document.activeElement);
+    if (i < 0) return;
+    var step = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }[e.key];
+    if (step) { e.preventDefault(); moveTo(i + step); return; }
+    if (e.key === 'Home') { e.preventDefault(); moveTo(0); return; }
+    if (e.key === 'End') { e.preventDefault(); moveTo(cells.length - 1); return; }
+    if (e.key === 'Escape') hideTooltip();
+  });
+
   function render(data) {
     var today = new Date();
     today.setHours(23, 59, 59, 999);
@@ -61,10 +83,14 @@
       cell.addEventListener('mouseenter', showTooltip);
       cell.addEventListener('mousemove', positionTooltip);
       cell.addEventListener('mouseleave', hideTooltip);
-      cell.addEventListener('focus', showTooltip);
+      cell.addEventListener('focus', function () { showFor(cell); });
       cell.addEventListener('blur', hideTooltip);
+      cell.tabIndex = -1;
+      cells.push(cell);
       grid.appendChild(cell);
     });
+    // the most recent day is the grid's one tab stop
+    if (cells.length) cells[cells.length - 1].tabIndex = 0;
 
     var total = data.total.lastYear || contributions.reduce(function (sum, day) { return sum + day.count; }, 0);
     summary.textContent = total.toLocaleString() + ' contributions in the last year';

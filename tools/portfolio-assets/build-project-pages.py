@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261207-pp35'
+CSS_V = '20261209-contrast'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -528,7 +528,8 @@ class Builder:
         if cls is None:
             w = str(st.get('fontWeight', '400'))
             cls = 'pp-text pp-w%s' % w[0]
-            css = [css_from(st, TEXT_PROPS)] + css
+            # WCAG AA: Paper's #8E8E8E is 3.28:1 on white; #767676 is the lightest grey at 4.5:1.
+            css = [css_from(st, TEXT_PROPS).replace('color:#8E8E8E', 'color:#767676')] + css
         style = (' style="%s"' % ';'.join(c for c in css if c)) if css else ''
         return '%s<%s class="%s"%s>%s</%s>' % (ind, tag, cls, style, inner, tag)
 
@@ -727,7 +728,7 @@ HEAD = '''<!DOCTYPE html>
 
   <link rel="preload" href="../fonts/TASAOrbiter-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="../fonts/TASAOrbiter-Medium.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../styles.css?v=20261203-home-v8">
+  <link rel="stylesheet" href="../styles.css?v=20261209-contrast">
   <link rel="stylesheet" href="../project.css?v={cssv}">
 
   <!-- Structured Data -->
@@ -736,6 +737,7 @@ HEAD = '''<!DOCTYPE html>
   </script>
 </head>
 <body class="pp">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="top-bar">
     <a class="site-name" href="../index.html" aria-label="Carlos Tarrats — Work">Carlos Tarrats</a>
     <nav class="site-nav" aria-label="Primary navigation">
@@ -744,7 +746,6 @@ HEAD = '''<!DOCTYPE html>
       <a href="../contact.html">Contact</a>
     </nav>
   </header>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
   <main id="main-content" class="pp-main">
     <article class="pp-col">
 '''
@@ -757,22 +758,22 @@ FOOT = '''    </article>
   </footer>
 
   <div class="project-lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
-    <button class="project-lightbox__nav project-lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">
+    <button type="button" class="project-lightbox__nav project-lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
     </button>
     <div class="project-lightbox__content">
-      <button class="project-lightbox__close" aria-label="Close image viewer">
+      <button type="button" class="project-lightbox__close" aria-label="Close image viewer">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
       <img id="project-lightbox-img" src="data:," alt="">
       <video id="project-lightbox-video" loop muted playsinline></video>
     </div>
-    <button class="project-lightbox__nav project-lightbox__nav--next" id="lightbox-next" aria-label="Next image">
+    <button type="button" class="project-lightbox__nav project-lightbox__nav--next" id="lightbox-next" aria-label="Next image">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
     </button>
   </div>
   <script src="../project.js?v={cssv}" defer></script>
-  <script src="../chat-modal.js?v=20261206-c30" defer></script>
+  <script src="../chat-modal.js?v=20261209-contrast" defer></script>
 </body>
 </html>
 '''

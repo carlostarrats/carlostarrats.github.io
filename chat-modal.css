@@ -29,7 +29,7 @@
   cursor: pointer;
 }
 
-.ask-trigger:hover { opacity: 0.55; }
+.ask-trigger:hover { opacity: 0.59; } /* was 0.55 (about #7E7E7E, 4.06:1); 0.59 is the lightest at 4.5:1 */
 
 .ask-trigger:focus-visible {
   outline: 2px solid #151515;
