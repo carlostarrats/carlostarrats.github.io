@@ -1,0 +1,9 @@
+name = "tarrats-agent-edge"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+account_id = "63e8b365af8322283707e36333d58a62"
+workers_dev = false
+
+routes = [
+  { pattern = "tarrats.xyz/*", zone_name = "tarrats.xyz" }
+]
