@@ -39,6 +39,17 @@
   }
 
   books.forEach(function (book) {
+    // The summary is shown in a hover tooltip (aria-hidden); give screen
+    // readers the same text inside the book itself, visually hidden.
+    if (book.dataset.summary && !book.querySelector('.visually-hidden')) {
+      var sr = document.createElement('span');
+      sr.className = 'visually-hidden';
+      sr.textContent = '. ' + book.dataset.summary;
+      book.appendChild(sr);
+    }
+    book.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') hideTooltip();
+    });
     book.addEventListener('pointerdown', function (event) {
       lastPointerType = event.pointerType || '';
     });

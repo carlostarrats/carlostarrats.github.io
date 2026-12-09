@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; frame-src https://player.vimeo.com; connect-src 'self' https://carlos-chat-proxy.vercel.app;">
   <title>Carlos Tarrats - Product Designer</title>
   <meta name="description" content="Carlos Tarrats is a Product Designer simplifying complex systems. Explore projects in 0-1 product development, enterprise systems, and digital transformation.">
@@ -35,8 +35,8 @@
   <script>
     (function(){var t=sessionStorage.getItem('siteTheme');if(t&&t!=='default')document.documentElement.setAttribute('data-theme',t);})();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261203-home-v8">
-  <link rel="stylesheet" href="home.css?v=20261206-home-v41">
+  <link rel="stylesheet" href="styles.css?v=20261209-contrast">
+  <link rel="stylesheet" href="home.css?v=20261209-contrast">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -54,6 +54,7 @@
   </script>
 </head>
 <body class="home">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="top-bar">
     <a class="site-name" href="index.html" aria-label="Carlos Tarrats — Work">Carlos Tarrats</a>
     <nav class="site-nav" aria-label="Primary navigation">
@@ -62,7 +63,6 @@
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
   <main id="main-content" class="home-main">
     <section class="home-hero">
       <h1 class="home-hero__title">Product designer making complex systems feel clear, useful, and human. <span class="home-hero__muted">I’ve designed products across startups, enterprise, and public-interest technology.</span></h1>
@@ -83,7 +83,7 @@
 
     <h2 id="selected-work" class="home-label">Selected work <span class="home-label__muted">Publicly shareable</span></h2>
 
-    <div class="home-work" aria-labelledby="selected-work">
+    <div class="home-work" role="region" aria-labelledby="selected-work">
 
       <!-- 1. AdaptiveShop: Remotion reel (walkthrough, no text) -->
       <a class="work work--adaptiveshop" href="projects/adaptiveshop.html">
@@ -315,6 +315,6 @@
   <script src="ai-banner-robots.js?v=20261206-r3" defer></script>
 
   <script src="home-birds.js?v=20261206-b9" defer></script>
-  <script src="chat-modal.js?v=20261206-c30" defer></script>
+  <script src="chat-modal.js?v=20261209-contrast" defer></script>
 </body>
 </html>

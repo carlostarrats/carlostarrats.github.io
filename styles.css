@@ -326,7 +326,10 @@ a {
 
 .skip-link:focus {
   top: 20px;
-  outline: 2px solid #ffffff;
+  /* above the header (also z-index 9999, later in the DOM), with a ring
+     that shows on the white page */
+  z-index: 10001;
+  outline: 2px solid #151515;
   outline-offset: 2px;
 }
 
@@ -2160,6 +2163,9 @@ h1.section-brand {
 }
 
 .library__book {
+  /* containing block for the visually hidden summary (library.js), so it
+     stays inside the scroller instead of widening the page */
+  position: relative;
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -2171,6 +2177,13 @@ h1.section-brand {
 .library__book:focus .library__cover,
 .library__book:focus-visible .library__cover {
   outline: 1px solid rgba(255, 255, 255, 0.45);
+  outline-offset: 3px;
+}
+
+/* Keyboard focus on a book: a dark ring the white page can show
+   (the white ring above was for the old dark theme). */
+.library__book:focus-visible .library__cover {
+  outline: 2px solid #151515;
   outline-offset: 3px;
 }
 
@@ -3001,7 +3014,8 @@ textarea {
 .site-name:hover,
 .site-nav a:hover,
 .site-nav a[aria-current='page'] {
-  opacity: 0.55;
+  /* was 0.55 (#151515 shows as about #7E7E7E, 4.06:1); 0.59 is the lightest at 4.5:1 */
+  opacity: 0.59;
 }
 
 .site-nav a[aria-current='page'] {
@@ -4743,10 +4757,10 @@ h6 * {
 .archive__status { color: #8a8a8a !important; font-size: 12px !important; }
 .archive .see-more-tag { display: none !important; }
 
-.library__label { color: #8a8a8a !important; }
+.library__label { color: #767676 !important; } /* was #8a8a8a (3.45:1) */
 .library__book-title { color: #151515 !important; }
 .library__book-author,
-.library__more { color: #777 !important; }
+.library__more { color: #767676 !important; } /* was #777 (4.48:1) */
 .library__tooltip {
   color: #151515 !important;
   background: #fff !important;
@@ -5137,7 +5151,7 @@ h2.library__title {
 .github-activity__months {
   min-height: 18px;
   margin-bottom: 5px;
-  color: #777;
+  color: #767676; /* was #777 (4.48:1) */
   font-size: 11px;
 }
 
@@ -5180,7 +5194,7 @@ h2.library__title {
   justify-content: flex-end;
   gap: 5px;
   margin-top: 12px;
-  color: #777;
+  color: #767676; /* was #777 (4.48:1) */
   font-size: 11px;
 }
 
@@ -5291,11 +5305,11 @@ h2.library__title {
 }
 
 .editorial-content .work-history__details p {
-  color: #8a8a8a !important;
+  color: #767676 !important; /* was #8a8a8a (3.45:1) */
 }
 
 .editorial-content .work-history__dates {
-  color: #8a8a8a !important;
+  color: #767676 !important; /* was #8a8a8a (3.45:1) */
 }
 
 /* Walkthroughs use the same site navigation and place their project link under the title. */

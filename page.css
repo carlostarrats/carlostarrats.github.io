@@ -376,7 +376,7 @@
 
 .about-label {
   margin: 0;
-  color: #8E8E8E;
+  color: #767676; /* was #8E8E8E (3.28:1); lightest grey at 4.5:1 on white */
   font-size: 12px;
   line-height: 14px;
   letter-spacing: 0.04em;
@@ -407,7 +407,7 @@
   transition: color 0.2s ease;
 }
 
-.about-link:hover { color: #8E8E8E; }
+.about-link:hover { color: #767676; } /* was #8E8E8E (3.28:1) */
 
 .about-photos {
   display: flex;

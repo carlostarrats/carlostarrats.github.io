@@ -85,7 +85,7 @@ body.pp {
 
 .pp .pp-label {
   margin: 0 !important;
-  color: #8E8E8E !important;
+  color: #767676 !important; /* was #8E8E8E (3.28:1); lightest grey at 4.5:1 on white */
   font-size: 12px !important;
   line-height: 14px !important;
   letter-spacing: 0.04em !important;
@@ -103,7 +103,7 @@ body.pp {
 }
 
 .pp a.pp-value { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.pp a.pp-value:hover { color: #8E8E8E !important; }
+.pp a.pp-value:hover { color: #767676 !important; } /* was #8E8E8E (3.28:1) */
 
 .pp .pp-lede {
   margin: 0 !important;
@@ -134,7 +134,7 @@ body.pp {
 
 .pp .pp-cap {
   margin: 0 !important;
-  color: #8E8E8E !important;
+  color: #6D6D6D !important; /* was #8E8E8E (2.87:1 on the #F0F0F0 panels); lightest grey at 4.5:1 on #F0F0F0 */
   font-size: 14px !important;
   line-height: 18px !important;
   letter-spacing: -0.01em !important;
@@ -281,6 +281,9 @@ body.pp {
   .pp .pp-title { font-size: 30px !important; line-height: 34px !important; }
   .pp .pp-lede { font-size: 20px !important; line-height: 27px !important; }
   .pp .pp-h2 { font-size: 22px !important; line-height: 26px !important; }
+  /* At 22px the muted part is normal-size text and needs 4.5:1 (#8B8B8B is 3.41:1);
+     at the desktop 25px it is large text and #8B8B8B passes 3:1. */
+  .pp .pp-h2 .pp-muted { color: #767676 !important; }
   .pp .pp-body { font-size: 16px !important; line-height: 23px !important; }
   .pp .pp-cap { font-size: 13px !important; line-height: 17px !important; }
   /* Meta (Role, When, Type, Live): two equal columns so labels and left

@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261206-c30');
+  css.href = asset('chat-modal.css?v=20261209-contrast');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
@@ -46,25 +46,30 @@
   var overlay = document.createElement('div');
   overlay.className = 'ask-overlay';
   overlay.hidden = true;
+  // The dialog is the whole overlay, so the close button (outside the phone)
+  // is inside the modal for screen readers too.
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-label', 'Chat with Carlos’s AI');
   overlay.innerHTML = [
     '<button class="ask-close" type="button" aria-label="Close chat">',
-      '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+      '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
     '</button>',
-    '<div class="ask-phone" role="dialog" aria-modal="true" aria-label="Chat with Carlos’s AI">',
+    '<div class="ask-phone">',
       '<div class="ask-screen">',
         '<div class="ask-island" aria-hidden="true"></div>',
         '<div class="ask-header">',
           '<img class="ask-header__avatar" src="' + asset('images/carlos-avatar-about.jpg') + '" alt="">',
           '<div class="ask-header__name">Carlos LLM<span>Answers from my portfolio</span></div>',
           '<button class="ask-reset" type="button" aria-label="Start over">',
-            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
+            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
           '</button>',
         '</div>',
         '<div class="ask-messages" role="log" aria-live="polite"></div>',
         '<form class="ask-input">',
           '<input type="text" placeholder="Ask me anything" aria-label="Type a message" maxlength="500" autocomplete="off">',
           '<button type="submit" aria-label="Send message" disabled>',
-            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>',
+            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>',
           '</button>',
         '</form>',
       '</div>',
