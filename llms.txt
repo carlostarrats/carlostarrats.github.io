@@ -41,7 +41,7 @@ How to read it: this file is the index, https://tarrats.xyz/llms-full.txt has th
 ## Optional
 
 - [About](https://tarrats.xyz/about.html): Background (photography and art before design), how he works, where he learned it, experience, records and reading list.
-- [Designing with AI](https://tarrats.xyz/designing-with-ai.html): How he uses AI (prototyping, research, small decisions, disposable tools like Frank and Kuato), AI in products, where interfaces are going, and what concerns him.
+- [Designing with AI](https://tarrats.xyz/designing-with-ai.html): Taste and how it shapes his AI use, how he uses AI (prototyping, research, small decisions, disposable tools like Frank and Kuato), AI as a baseline, tuning out tool hype, AI in products, where interfaces are going, and what concerns him.
 - [Contact](https://tarrats.xyz/contact.html): Email, LinkedIn, GitHub, X.
 - [Privacy](https://tarrats.xyz/privacy.html): No analytics, cookies or accounts; what hosting and the Ask my AI chat see.
 - [Mood Atlas](https://mood-atlas.tarrats.xyz): Apple Music mapped through Thayer's mood model (web experiment).

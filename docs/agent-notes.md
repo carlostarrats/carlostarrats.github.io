@@ -50,6 +50,8 @@ Loading states shown before images/videos are ready:
 ## Designing with AI interactions
 
 - `ai-play.js`: ✨ rains robots, ⚡ glitches the "Faster isn't the same as better" paragraph, 📸 shows a suggestion card
+- Added 2026-12-09: 🎧 in the "Tuning out the hype" heading floats 7 music notes up in tinted bubbles that pop, then the notes fall down the page out of view (skipped with reduced motion); "slider" in "A baseline" is a working `role="slider"` (drag or arrow keys), with no readout text and no text selection while dragging. The snail that was here first was cut
+- "Taste is personal" names (Paula Scher, Push Pin, David Carson; Chris Ashworth was cut 2026-12-09 because he overlapped with Carson) are buttons in Fraunces Black Italic (soft, 144pt, static instance subset to letters: `fonts/Fraunces-BlackItalic-Soft.woff`, 10 KB, declared in `page.css` so it only downloads where used). The site-wide `body *` font rule is `!important`, so `.taste-name` needs `!important` too. Hover previews, click pins a hand-drawn cloud card with one image from `images/ai/taste/` (Carlos's picks; full-size originals in `sources/`, not for commit) and a short caption (no source links, by choice); Escape or an outside click closes it (no X, by choice)
 - Project pages have a full-width light green TL;DR under "The story" (`TLDR` dict in the build script); American Apparel and the AI page have none
 - Desktop only (800px+): a hand-drawn cat sleeps on the TL;DR's top edge, 20px right of 70% across, with Zzz's, breathing, ear/tail twitches and light green grass (#D7F4DB) fading out on both sides. Added by `project.js`, styled in `project.css` (`.pp-cat`); not in Paper or the build script
 
