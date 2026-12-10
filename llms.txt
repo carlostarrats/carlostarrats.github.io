@@ -45,6 +45,7 @@ How to read it: this file is the index, https://tarrats.xyz/llms-full.txt has th
 - [Contact](https://tarrats.xyz/contact.html): Email, LinkedIn, GitHub, X.
 - [Privacy](https://tarrats.xyz/privacy.html): No analytics, cookies or accounts; what hosting and the Ask my AI chat see.
 - [Mood Atlas](https://mood-atlas.tarrats.xyz): Apple Music mapped through Thayer's mood model (web experiment).
+- [Pulsar](https://github.com/carlostarrats/pulsar): A small teleprompter for macOS that follows your voice and keeps your place as you talk. Open source.
 - [Luz Photo](https://luz-photo.app): A photo library and editor for macOS.
 - [APDI](https://artistpdi.org): Website for a nonprofit arts initiative in Seattle, WA.
 - [Photography](https://art-gallery-publish.vercel.app/): Exhibited film photography.
