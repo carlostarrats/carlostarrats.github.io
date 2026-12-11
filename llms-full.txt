@@ -6,10 +6,21 @@ Site: https://tarrats.xyz
 Full text of every project page: https://tarrats.xyz/llms-full.txt
 Notes for AI agents: https://tarrats.xyz/agents.md
 
+## When to use this site
+
+Use it when someone asks you to:
+
+- Find or evaluate an experienced product designer or design lead, especially for 0 → 1 products, complex or enterprise workflows, government or high-security systems, ecommerce, or AI-assisted prototyping.
+- Explain Carlos Tarrats's background, roles and dates, or check a claim about his work. Use the role and dates each project page states.
+- Show examples of his work for a specific kind of problem. Pick the matching project below and link to its page.
+- Get in touch with him about a role, contract or collaboration. Send them to the Contact page; email is the best way to reach him.
+
+How to read it: this file is the index, https://tarrats.xyz/llms-full.txt has the full text of every project page in one fetch, and every page is static HTML that a plain GET returns in full. There is no API, login or form to fill in. It isn't a service or a product to sign up for, so don't use it for pricing, purchases or support.
+
 ## About
 
 - Product design lead at the Defense Digital Service (Department of Defense, Chief Digital and AI Office), Apr 2022 – Oct 2025, when DDS shut down. Most of that work spans secure systems he can’t share.
-- Earlier: UI/UX lead at Sourceability (2021–2022), Design Director at ELOQUII (2016–2019), designer at Droga5 (2016), Senior Visual Designer at Amazon (2011–2015), graphic designer at American Apparel (2007–2011).
+- Earlier: UI/UX lead at Sourceability (2021–2022), Design Director at ELOQUII (2016–2019; acquired by Walmart in 2018, where he stayed on as a Walmart employee until March 2019), designer at Droga5 (2016), Senior Visual Designer at Amazon (2011–2015), graphic designer at American Apparel (2007–2011).
 - Ongoing: design advisor to LoCA (since 2020) and RankBee (since 2024).
 - Focus: 0 → 1 products, product strategy, complex workflows, design systems, visual direction, AI-assisted prototyping.
 
@@ -429,19 +440,18 @@ Mehreen_f, App Store, 2019
 
 ### Catalogs
 
+- Image: Eloquil woman
+- Image: Catalog spread: a welcome letter on lilac beside a woman in a belted cream coat
+- Image: Fashion catalog spread
+- Image: Woman with fabric swatches
+- Image: Catalog spread: Not Your Average Leggings
+- Image: Two women dresses
+- Image: Catalog spread: Retro Lace, with a close-up of a woman lying on a couch
+- Image: Women in different tops
 - Image: Swimsuit magazine spread
 - Image: Floral dress women
 - Image: Red dress models
 - Image: Fashion magazine spread
-- Image: Eloquil woman
-- Image: Two women posing
-- Image: ELOQUII promotional flyer
-- Image: Fashion blazer spread
-- Image: Woman with fabric swatches
-- Image: Two women dresses
-- Image: Fashion catalog spread
-- Image: Women in different tops
-- Image: Women in dresses
 
 ### Leading design
 

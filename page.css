@@ -968,3 +968,84 @@
   .draw-palette__paint,
   .is-open .draw-palette__paint { transition-duration: 0.01s; transition-delay: 0s; }
 }
+
+/* About: "Designers who inspire me". Names are pills in two groups;
+   each one previews a piece of that designer's work on hover, focus or
+   tap (inspo.js). */
+.inspo__group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inspo__names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Names as pills so they read as things to hover or tap. */
+.inspo-name {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 7px 16px;
+  border: 0;
+  border-radius: 100px;
+  background: #F2F2F2;
+  color: #151515;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.inspo-name:hover { background: #E4E4E4; }
+.inspo-name[aria-expanded="true"] { background: #151515; color: #FFFFFF; }
+.inspo-name:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
+
+/* Preview card: white, black outline and 6px corners like the More work
+   previews; the artwork has its own outline like the AI page's taste cards.
+   inspo.js sets --art-w so every piece covers about the same area. */
+.inspo-card {
+  position: absolute;
+  z-index: 20;
+  width: calc(var(--art-w, 300px) + 26px);
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 12px 12px 14px;
+  border: 1px solid #151515;
+  border-radius: 6px;
+  background: #FFFFFF;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  pointer-events: none;
+}
+.inspo-card.is-in { opacity: 1; transform: none; }
+.inspo-card img,
+.inspo-card video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #151515;
+  background: #F2F2F2;
+}
+.inspo-card figcaption {
+  margin-top: 12px;
+  color: #151515;
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: -0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inspo-card { transition: none; transform: none; }
+}
