@@ -473,6 +473,13 @@ body.pp {
   margin-top: 40px;
 }
 .pp .pp-brand__specs p { margin: 0; font-size: 14px; line-height: 18px; white-space: pre; }
+/* The AI page's taste-name colors (orange, purple, blue). Orange and blue are a
+   shade darker to reach 4.5:1 on the #F0F0F0 panel. */
+.pp .pp-brand__link { display: inline-block; margin-top: 8px; color: var(--brand-link, #151515) !important; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pp .pp-brand__link:hover { text-decoration-style: wavy; }
+.pp .pp-brand__link--orange { --brand-link: #B04D0E; }
+.pp .pp-brand__link--purple { --brand-link: #7B4FD9; }
+.pp .pp-brand__link--blue   { --brand-link: #2C68CC; }
 
 .pp .pp-brand__stack { margin-top: 24px; font-size: min(64px, 100cqi / 10.4); line-height: 1; text-transform: uppercase; }
 .pp .pp-brand__stack p { margin: 0; white-space: nowrap; }

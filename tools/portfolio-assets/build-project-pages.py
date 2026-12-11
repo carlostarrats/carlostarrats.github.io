@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261210-brand2'
+CSS_V = '20261210-brand4'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -131,7 +131,8 @@ EXTRA_SECTIONS = {
           <div class="pp-brand__specs">
             <p>Departure Mono
 Helena Zhang
-2024</p>
+2024
+<a class="pp-brand__link pp-brand__link--orange" href="https://departuremono.com" target="_blank" rel="noopener">departuremono.com</a></p>
             <p>R  Regular 400
    One weight only</p>
             <p>SIL Open Font
@@ -170,7 +171,8 @@ This way up</p>
           <div class="pp-brand__specs" style="margin-top:32px">
             <p>Geist Mono
 Vercel with
-Basement Studio, 2023</p>
+Basement Studio, 2023
+<a class="pp-brand__link pp-brand__link--blue" href="https://vercel.com/font" target="_blank" rel="noopener">vercel.com/font</a></p>
             <p>400 Body text
 500 Buttons
 600 Labels</p>
@@ -196,7 +198,8 @@ Body text and interface</p>
           <div class="pp-brand__specs" style="margin-top:32px">
             <p>Alpha Lyrae
 Fontfabric for
-Vega Protocol, 2021</p>
+Vega Protocol, 2021
+<a class="pp-brand__link pp-brand__link--purple" href="https://github.com/vegaprotocol/alpha-lyrae" target="_blank" rel="noopener">Alpha Lyrae on GitHub</a></p>
             <p>Sans with pixel
 alternates built in</p>
             <p>SIL Open Font

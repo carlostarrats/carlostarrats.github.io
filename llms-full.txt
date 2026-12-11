@@ -94,6 +94,8 @@ Adapt
 ↳ In the logo Pixel letters mixed in with smooth ones
 
 - Image: The AdaptiveShop logo: smooth and pixel letters mixed, with a barcode under it
+departuremono.com
+
 For everything else I chose Geist Mono because it’s a proven font. It’s also a mono, but a bit more normal, and I liked the contrast between the two. It still has character in the letterforms, like the l’s, which are a little funky in some ways. It’s just a really thought-out font.
 
 B Body and interface font Geist Mono Monospace, nine weights
@@ -101,6 +103,8 @@ B Body and interface font Geist Mono Monospace, nine weights
 GM
 
 $7.99/mo
+
+vercel.com/font
 
 **The logo**
 
@@ -112,6 +116,8 @@ The logo mixes Departure Mono with Alpha Lyrae, a font Fontfabric made for Vega 
 - Image: Logo version 4: Adaptive in a brush script, Shop in pixel letters
 - Image: Logo version 5: Adaptive in a serif, Shop in pixel letters
 - Image: The final logo: Alpha Lyrae mixed with pixel letters, with a barcode
+Alpha Lyrae on GitHub
+
 **The photos**
 
 The imagery is about the world around you adapting. It’s a little surreal, what we know and what we don’t coming together, with nature sprouting up all around us. Technology as something universal.
