@@ -66,11 +66,20 @@
   var botLayer = layer('ai-bot-layer');
   document.body.classList.add('ai-fall-on');
 
+  // The layers count toward scrollHeight themselves, so clear them before
+  // measuring; otherwise they keep the page as tall as it was before the
+  // window narrowed and leave a gap under the footer.
   function sizeLayers() {
+    fallLayer.style.height = botLayer.style.height = '0px';
     var h = document.documentElement.scrollHeight + 'px';
     fallLayer.style.height = h;
     botLayer.style.height = h;
   }
+  var sizeQueued = 0;
+  window.addEventListener('resize', function () {
+    if (sizeQueued) return;
+    sizeQueued = requestAnimationFrame(function () { sizeQueued = 0; sizeLayers(); });
+  });
 
   var ROBOT =
     '<svg class="ai-bot__svg" viewBox="0 0 24 24" aria-hidden="true">' +
