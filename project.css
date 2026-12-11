@@ -507,6 +507,23 @@ body.pp {
 .pp .pp-brand__tile span { position: absolute; left: 12px; top: 10px; font-size: 12px; line-height: 16px; color: #6D6D6D; }
 .pp .pp-brand__tile--final span { color: #151515; }
 .pp .pp-brand__tile img { width: 76%; height: auto; }
+/* LoCA: site type in the panels instead of Geist Mono. */
+.pp .pp-brand__panel--site,
+.pp .pp-brand__panel--site * { font-family: 'TASA Orbiter', Arial, sans-serif !important; font-weight: 500 !important; }
+.pp .pp-brand__panel--site { padding: 40px; }
+.pp .pp-brand__logos--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pp .pp-brand__tile--final span { color: #151515; }
+.pp .pp-brand__context { margin-top: 40px; }
+.pp .pp-brand__ctx { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.pp .pp-brand__ctx .pp-img { width: 100%; height: auto; aspect-ratio: 223 / 319; object-fit: cover; border-radius: 4px; }
+.pp .pp-brand__ctx figcaption { font-size: 12px; line-height: 16px; color: #767676; }
+.pp .pp-brand__ctx figcaption.is-chosen { color: #151515; }
+.pp .pp-brand__inuse { display: flex; flex-direction: row; align-items: flex-start; gap: 20px; }
+.pp .pp-brand__col { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.pp .pp-brand__inuse .pp-img { width: 100%; height: auto; border-radius: 4px; object-fit: cover; }
+.pp .pp-brand__cardslot { aspect-ratio: 344 / 195; display: flex; align-items: center; justify-content: center; }
+.pp .pp-brand__cardslot .pp-img { width: 78.5%; }
+.pp .pp-brand__paper { box-shadow: #00000014 0 0 0 1px; }
 
 .pp .pp-brand__photos { display: flex; flex-direction: column; gap: 20px; padding: 56px 40px; }
 .pp .pp-brand__pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -524,6 +541,13 @@ body.pp {
   .pp .pp-brand__weights span:last-child { font-size: 28px; line-height: 28px; }
   .pp .pp-brand__weights span:first-child { font-size: 11px; line-height: 14px; }
   .pp .pp-brand__logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .pp .pp-brand__panel--site { padding: 16px; }
+  .pp .pp-brand__logos--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pp .pp-brand__context { margin-top: 24px; }
+  .pp .pp-brand__inuse, .pp .pp-brand__col { gap: 8px; }
+  .pp .pp-brand__logos--four .pp-brand__tile { padding-top: 14px; }
+  .pp .pp-brand__logos--four .pp-brand__tile span { left: 8px; top: 6px; font-size: 10px; line-height: 12px; }
+  .pp .pp-brand__logos--four .pp-brand__tile img { max-width: 80%; transform: scale(0.88); }
   .pp .pp-brand__photos { padding: 24px 16px; gap: 12px; }
   .pp .pp-brand__pair { gap: 12px; }
 }

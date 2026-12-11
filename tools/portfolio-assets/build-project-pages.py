@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261210-brand4'
+CSS_V = '20261210-loca10'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -89,6 +89,54 @@ EXTRA_SECTIONS = {
             <source media="(max-width: 799px)" srcset="../images/surface/v3/surface-icons-mobile.webp" width="504" height="408">
             <img class="pp-img pp-img--plain" src="../images/surface/v3/surface-icons.webp" alt="Twenty of Surface Camera's app icons: Default, Splatter, Thread, Sunset, Sunrise, Sol, Halftone, Prism, Bokeh, Terrazzo, Nebula, Ink, Patch, Voyage, Sprinkles, Arcade, Notebook, Pop, Dial and 8-Bit" width="984" height="216" loading="lazy" decoding="async" style="width:100%;aspect-ratio:984/216">
           </picture>
+        </div>
+      </section>''',
+    # Branding: logo discovery rounds (R1-R3 PDFs in Carlos's iCloud Archive/Saved Work/LoCA)
+    # and the palette the shape came from. Styles: .pp-brand in project.css.
+    'loca': '''      <section class="pp-brand" aria-labelledby="brand-h">
+        <h2 class="pp-h2" id="brand-h">Branding</h2>
+        <div class="pp-brand__text">
+          <p class="pp-label">The logo</p>
+          <p class="pp-body">LoCA stands for local artists. The shape comes from a painter’s palette, the board an artist holds by the thumb hole with the paint around the edge. The colors work like a palette too, so they can change with the marketing.</p>
+        </div>
+        <div class="pp-brand__panel pp-brand__panel--site">
+          <img class="pp-img" src="../images/loca/v3/brand-palette.jpg" alt="A painter’s palette with paint around the edge, next to the LoCA wordmark ringed by the logo shape in eight colors" width="1904" height="720" loading="lazy" decoding="async" style="width:100%;border-radius:4px">
+        </div>
+        <div class="pp-brand__text pp-brand__text--after">
+          <p class="pp-label">The rounds</p>
+          <p class="pp-body">These are a few of the directions from the process, each on its own and on a banner and a business card, to see how it holds up outside a white page. The first one carried through to the end, and it’s the one they chose.</p>
+        </div>
+        <div class="pp-brand__panel pp-brand__panel--site">
+          <div class="pp-brand__logos pp-brand__logos--four">
+            <div class="pp-brand__tile pp-brand__tile--final" style="aspect-ratio:223 / 120"><span>01 Chosen</span><img src="../images/loca/v3/brand-logo-01.webp" alt="Logo direction 01: A palette-shaped blob beside LoCA in a thin sans serif" width="319" height="110" loading="lazy" decoding="async" style="width:71.5%"></div>
+            <div class="pp-brand__tile" style="aspect-ratio:223 / 120"><span>02</span><img src="../images/loca/v3/brand-logo-02.webp" alt="Logo direction 02: LoCA built from one repeated, broken shape" width="330" height="102" loading="lazy" decoding="async" style="width:74.0%"></div>
+            <div class="pp-brand__tile" style="aspect-ratio:223 / 120"><span>05</span><img src="../images/loca/v3/brand-logo-05.webp" alt="Logo direction 05: LoCA in rough, mixed typefaces" width="272" height="110" loading="lazy" decoding="async" style="width:61.0%"></div>
+            <div class="pp-brand__tile" style="aspect-ratio:223 / 120"><span>06</span><img src="../images/loca/v3/brand-logo-06.webp" alt="Logo direction 06: LoCA in Eames type on a box drawn in perspective" width="143" height="110" loading="lazy" decoding="async" style="width:32.1%"></div>
+          </div>
+          <div class="pp-brand__logos pp-brand__logos--four pp-brand__context">
+            <figure class="pp-brand__ctx"><img class="pp-img" src="../images/loca/v3/brand-context-01.jpg" alt="Direction 01 on a dark banner over a stone archway, with art photos inside the shapes, and on a white business card" width="900" height="1287" loading="lazy" decoding="async"><figcaption class="is-chosen">01 Chosen</figcaption></figure>
+            <figure class="pp-brand__ctx"><img class="pp-img" src="../images/loca/v3/brand-context-02.jpg" alt="Direction 02 on a coral and landscape banner with broken arcs around it, and on a business card with arcs at the corners" width="900" height="1287" loading="lazy" decoding="async"><figcaption>02</figcaption></figure>
+            <figure class="pp-brand__ctx"><img class="pp-img" src="../images/loca/v3/brand-context-05.jpg" alt="Direction 05 in a purple paint splatter on an autumn forest banner, and in a green splatter on a business card" width="900" height="1287" loading="lazy" decoding="async"><figcaption>05</figcaption></figure>
+            <figure class="pp-brand__ctx"><img class="pp-img" src="../images/loca/v3/brand-context-06.jpg" alt="Direction 06 framed in teal on a classical painting banner, and in heavy black type on a business card" width="900" height="1287" loading="lazy" decoding="async"><figcaption>06</figcaption></figure>
+          </div>
+        </div>
+        <div class="pp-brand__text pp-brand__text--after">
+          <p class="pp-label">In use</p>
+          <p class="pp-body">The shape frames the art on each artist’s poster and shows up on the label next to every piece, where a QR code lets people buy it right off the wall.</p>
+        </div>
+        <div class="pp-brand__panel pp-brand__panel--site pp-brand__inuse">
+          <div class="pp-brand__col" style="flex:344">
+            <div class="pp-brand__cardslot"><img class="pp-img pp-brand__paper" src="../images/loca/v3/brand-print-card.jpg" alt="A LoCA business card for a chief curator, with the logo reversed out of the black shape" width="447" height="255" loading="lazy" decoding="async" style="aspect-ratio:270/154"></div>
+            <img class="pp-img pp-brand__paper" src="../images/loca/v3/brand-print-tonight.jpg" alt="A poster: Tonight 4 to 7pm, The Collective Seattle, Meet the Artist Eliaichi Kimaro, Come on in and join us, over a yellow brushstroke" width="694" height="884" loading="lazy" decoding="async" style="aspect-ratio:344/438">
+          </div>
+          <div class="pp-brand__col" style="flex:288">
+            <img class="pp-img" src="../images/loca/v3/brand-print-space.jpg" alt="An artist sitting under three of her paintings in a café that hosts a LoCA show, with a QR label beside each piece" width="576" height="366" loading="lazy" decoding="async" style="aspect-ratio:288/183">
+            <img class="pp-img pp-brand__paper" src="../images/loca/v3/brand-print-artist.jpg" alt="An artist poster for Eliaichi Kimaro, with her painting in the logo shape and a QR code to view and buy the collection" width="314" height="491" loading="lazy" decoding="async" style="aspect-ratio:288/450">
+          </div>
+          <div class="pp-brand__col" style="flex:280">
+            <img class="pp-img pp-brand__paper" src="../images/loca/v3/brand-print-flyer.jpg" alt="A flyer with Show and sell your art, Create fine art prints, Host an art show and Find art you love written around the logo shape" width="376" height="582" loading="lazy" decoding="async" style="aspect-ratio:280/433">
+            <img class="pp-img" src="../images/loca/v3/brand-print-bar.jpg" alt="A LoCA wall label in a bar for the piece Weirdo by Duplici Alveari, with price, payment logos and a QR code" width="560" height="400" loading="lazy" decoding="async" style="aspect-ratio:280/200">
+          </div>
         </div>
       </section>''',
     # Branding: the product's own fonts (Departure Mono, Geist Mono, Alpha Lyrae in
