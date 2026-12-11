@@ -15,7 +15,7 @@ Per-feature details (hero flicker, birds, About drawing, preloader, chat UI, ske
 - Static HTML/CSS/JS, no build process.
 - Cloudflare Pages hosting (project `carlos-portfolio`), plus one Pages Function: `functions/_middleware.js`.
 - Fonts are all self-hosted in `fonts/` and preloaded via `<link rel="preload">` on every page; no external font dependencies. Nyght Serif Light (h1), Instrument Serif (h2, labels, project titles), Baskervville (chat panel, see-more tags), Geist Pixel (preloader).
-- `mood-atlas-src/` is gitignored and local only; `mood-atlas/` is its compiled output.
+- `mood-atlas-src/` is ignored by this repo because it is its own git repo, pushed to https://github.com/carlostarrats/mood-atlas (public). `mood-atlas/` is its compiled output.
 
 ## Project Pages (v3)
 - Full rebuild and backup map: `docs/portfolio-v3-how-it-was-made.md`.
@@ -50,10 +50,10 @@ Keep these on every page: meta description, canonical URL, Open Graph tags (og:t
 - The chat proxy (`carlos-chat-proxy.vercel.app`) only answers requests from the live domain, so the chat can't be tested on localhost. Test it on the live site after deploy.
 
 ## Mood Atlas
-Interactive 3D music visualization (React + Three.js + Vite). Live at https://tarrats.xyz/mood-atlas/ and https://mood-atlas.tarrats.xyz/. Read `mood-atlas-src/CLAUDE.md` (local only) before working on it: it covers the emotion-analysis pipeline (`enrich.js` → `blend.js`), data refresh, and the two-target build/deploy (Vercel primary + GitHub Pages bundled copy).
+Interactive 3D music visualization (React + Three.js + Vite). Live at https://tarrats.xyz/mood-atlas/ and https://mood-atlas.tarrats.xyz/. Read `mood-atlas-src/CLAUDE.md` before working on it: it covers the emotion-analysis pipeline (`enrich.js` → `blend.js`), data refresh, and the two-target build/deploy (Vercel primary + GitHub Pages bundled copy).
 
 ## Deployment
 - Push to `main` auto-deploys. tarrats.xyz is served by **Cloudflare Pages** (project `carlos-portfolio`, account "Carlostarrats@icloud.com's Account", DNS on Cloudflare), which builds from this repo's `main` in about a minute; check it at https://carlos-portfolio-8nt.pages.dev.
 - GitHub Pages also builds `main`, but carlostarrats.github.io only redirects to tarrats.xyz.
 - Keep the `.nojekyll` file: GitHub Pages needs it for proper asset loading.
-- Cloudflare access: `wrangler` is logged in through OAuth. The shell's `CLOUDFLARE_API_TOKEN` can't deploy Workers or read zone rules, so run wrangler with `env -u CLOUDFLARE_API_TOKEN`.
+- Cloudflare access: `wrangler` is logged in through OAuth.
