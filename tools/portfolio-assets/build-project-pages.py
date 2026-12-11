@@ -262,7 +262,7 @@ Departure Mono</p>
           <p class="pp-body">The imagery is about the world around you adapting. It’s a little surreal, what we know and what we don’t coming together, with nature sprouting up all around us. Technology as something universal.</p>
         </div>
         <div class="pp-panel pp-brand__photos">
-          <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-01.jpg" alt="A row of sellers holding boxes of flowers against a wall" width="1024" height="388" loading="lazy" decoding="async">
+          <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-06.jpg" alt="People sitting on chairs in a field of orange and pink flowers against a sunlit wall" width="1024" height="388" loading="lazy" decoding="async">
           <div class="pp-brand__pair">
             <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-04.jpg" alt="A seller in a rust sweater lying on a sofa with a laptop, seen from above, beside flowers" width="932" height="354" loading="lazy" decoding="async">
             <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-03.jpg" alt="A seller at a laptop beside stacked shipping boxes and dried flowers" width="932" height="354" loading="lazy" decoding="async">
@@ -271,7 +271,7 @@ Departure Mono</p>
             <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-02.jpg" alt="A seller reading at a desk with a laptop, surrounded by dried flowers" width="932" height="354" loading="lazy" decoding="async">
             <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-05.jpg" alt="A hand holding a card over a laptop among flowers" width="932" height="354" loading="lazy" decoding="async">
           </div>
-          <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-06.jpg" alt="People sitting on chairs in a field of orange and pink flowers against a sunlit wall" width="1024" height="388" loading="lazy" decoding="async">
+          <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-01.jpg" alt="A row of sellers holding boxes of flowers against a wall" width="1024" height="388" loading="lazy" decoding="async">
         </div>
       </section>''',
 }
