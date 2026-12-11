@@ -71,6 +71,57 @@ It’s live at adaptiveshop.ai, with plans from $7.99 a month.
 - Image: Web page sections
 - Image: Analytics dashboard
 
+### Branding
+
+**The type**
+
+I wanted a pixel font, but one that’s still readable. A lot of pixel fonts fall apart. Departure Mono is structured well, so it looks great big and still looks good small. It’s monospaced too, which I really like. I looked at a bunch of other fonts, and even the AdaptiveShop logo mixes in other letterforms. This one works well as a contrast against other things.
+
+A Headline font Departure Mono Pixel monospace, one weight
+
+DM
+
+Adapt
+
+↳ Big and small Still readable at 11px
+
+44Start simple.
+
+22Start simple. Add what you need.
+
+11Start simple. Add what you need: AI descriptions, smart links, analytics.
+
+↳ In the logo Pixel letters mixed in with smooth ones
+
+- Image: The AdaptiveShop logo: smooth and pixel letters mixed, with a barcode under it
+For everything else I chose Geist Mono because it’s a proven font. It’s also a mono, but a bit more normal, and I liked the contrast between the two. It still has character in the letterforms, like the l’s, which are a little funky in some ways. It’s just a really thought-out font.
+
+B Body and interface font Geist Mono Monospace, nine weights
+
+GM
+
+$7.99/mo
+
+**The logo**
+
+The logo mixes Departure Mono with Alpha Lyrae, a font Fontfabric made for Vega Protocol. These are some of the versions I went through to get there.
+
+- Image: Logo version 1: a palm and sun emblem beside a serif wordmark
+- Image: Logo version 2: a barcode over the word AdaptiveShop
+- Image: Logo version 3: a barcode over the word Adaptive, then Shop in pixel letters
+- Image: Logo version 4: Adaptive in a brush script, Shop in pixel letters
+- Image: Logo version 5: Adaptive in a serif, Shop in pixel letters
+- Image: The final logo: Alpha Lyrae mixed with pixel letters, with a barcode
+**The photos**
+
+The imagery is about the world around you adapting. It’s a little surreal, what we know and what we don’t coming together, with nature sprouting up all around us. Technology as something universal.
+
+- Image: A row of sellers holding boxes of flowers against a wall
+- Image: A seller packing orders at a table among flowers and shipping boxes
+- Image: A seller at a laptop beside stacked shipping boxes and dried flowers
+- Image: A seller on a sofa with a laptop, surrounded by flowers
+- Image: A hand holding a card over a laptop among flowers
+
 
 ## DDS (DoD) — Modern product design in high-security government systems
 

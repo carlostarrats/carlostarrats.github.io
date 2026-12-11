@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261209-contrast'
+CSS_V = '20261210-brand2'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -89,6 +89,137 @@ EXTRA_SECTIONS = {
             <source media="(max-width: 799px)" srcset="../images/surface/v3/surface-icons-mobile.webp" width="504" height="408">
             <img class="pp-img pp-img--plain" src="../images/surface/v3/surface-icons.webp" alt="Twenty of Surface Camera's app icons: Default, Splatter, Thread, Sunset, Sunrise, Sol, Halftone, Prism, Bokeh, Terrazzo, Nebula, Ink, Patch, Voyage, Sprinkles, Arcade, Notebook, Pop, Dial and 8-Bit" width="984" height="216" loading="lazy" decoding="async" style="width:100%;aspect-ratio:984/216">
           </picture>
+        </div>
+      </section>''',
+    # Branding: the product's own fonts (Departure Mono, Geist Mono, Alpha Lyrae in
+    # the logo), logo versions from the "AdaptiveShop Logos" Paper file and the
+    # marketing site's photos. Styles: .pp-brand in project.css. Mirrors Part 4 of
+    # the Paper AdaptiveShop artboard (skipped above).
+    'adaptiveshop': '''      <section class="pp-brand" aria-labelledby="brand-h">
+        <div class="pp-brand__text">
+          <h2 class="pp-h2" id="brand-h">Branding</h2>
+        </div>
+        <div class="pp-brand__text">
+          <p class="pp-label">The type</p>
+          <p class="pp-body">I wanted a pixel font, but one that’s still readable. A lot of pixel fonts fall apart. Departure Mono is structured well, so it looks great big and still looks good small. It’s monospaced too, which I really like. I looked at a bunch of other fonts, and even the AdaptiveShop logo mixes in other letterforms. This one works well as a contrast against other things.</p>
+        </div>
+        <div class="pp-brand__panel">
+          <div class="pp-brand__top">
+            <p class="pp-brand__mono">A  Headline font
+   Departure Mono
+   Pixel monospace, one weight</p>
+            <p class="pp-brand__mono" aria-hidden="true">DM</p>
+          </div>
+          <p class="pp-brand__word pp-brand__dm" aria-hidden="true">Adapt</p>
+          <div class="pp-brand__row">
+            <p class="pp-brand__mono">↳ Big and small
+  Still readable
+  at 11px</p>
+            <div class="pp-brand__sizes pp-brand__dm">
+              <p class="pp-brand__size"><span>44</span><span style="font-size:44px;line-height:48px">Start simple.</span></p>
+              <p class="pp-brand__size"><span>22</span><span style="font-size:22px;line-height:28px">Start simple. Add what you need.</span></p>
+              <p class="pp-brand__size"><span>11</span><span style="font-size:11px;line-height:16px">Start simple. Add what you need: AI descriptions, smart links, analytics.</span></p>
+            </div>
+          </div>
+          <div class="pp-brand__row">
+            <p class="pp-brand__mono">↳ In the logo
+  Pixel letters
+  mixed in with
+  smooth ones</p>
+            <img class="pp-brand__logo" src="../images/adaptiveshop/v3/brand-logo.svg" alt="The AdaptiveShop logo: smooth and pixel letters mixed, with a barcode under it" width="1699" height="321" loading="lazy" decoding="async">
+          </div>
+          <div class="pp-brand__specs">
+            <p>Departure Mono
+Helena Zhang
+2024</p>
+            <p>R  Regular 400
+   One weight only</p>
+            <p>SIL Open Font
+License, free to use</p>
+            <p>Used for
+Headlines and display</p>
+          </div>
+        </div>
+        <div class="pp-brand__text pp-brand__text--after">
+          <p class="pp-body">For everything else I chose Geist Mono because it’s a proven font. It’s also a mono, but a bit more normal, and I liked the contrast between the two. It still has character in the letterforms, like the l’s, which are a little funky in some ways. It’s just a really thought-out font.</p>
+        </div>
+        <div class="pp-brand__panel">
+          <div class="pp-brand__top">
+            <p class="pp-brand__mono">B  Body and interface font
+   Geist Mono
+   Monospace, nine weights</p>
+            <p class="pp-brand__mono" aria-hidden="true">GM</p>
+          </div>
+          <div class="pp-brand__stack" aria-hidden="true">
+            <p>Start simple</p>
+            <p>Add what you need</p>
+            <p class="pp-brand__price"><span>$7.99</span><span>/mo</span></p>
+          </div>
+          <div class="pp-brand__label" aria-hidden="true">
+            <span>↥</span>
+            <p>Ship and store
+This way up</p>
+          </div>
+          <div class="pp-brand__weights" aria-label="Geist Mono weights from Thin to Black">
+            <div><span>100 Thin</span><span style="font-weight:100 !important">Ll</span></div>
+            <div><span>300 Light</span><span style="font-weight:300 !important">Ll</span></div>
+            <div><span>400 Regular</span><span style="font-weight:400 !important">Ll</span></div>
+            <div><span>600 SemiBold</span><span style="font-weight:600 !important">Ll</span></div>
+            <div><span>900 Black</span><span style="font-weight:900 !important">Ll</span></div>
+          </div>
+          <div class="pp-brand__specs" style="margin-top:32px">
+            <p>Geist Mono
+Vercel with
+Basement Studio, 2023</p>
+            <p>400 Body text
+500 Buttons
+600 Labels</p>
+            <p>SIL Open Font
+License, free to use</p>
+            <p>Used for
+Body text and interface</p>
+          </div>
+        </div>
+        <div class="pp-brand__text pp-brand__text--after">
+          <p class="pp-label">The logo</p>
+          <p class="pp-body">The logo mixes Departure Mono with Alpha Lyrae, a font Fontfabric made for Vega Protocol. These are some of the versions I went through to get there.</p>
+        </div>
+        <div class="pp-brand__panel" style="padding:40px">
+          <div class="pp-brand__logos">
+            <div class="pp-brand__tile"><span>01</span><img src="../images/adaptiveshop/v3/brand-logo-01.webp" alt="Logo version 1: a palm and sun emblem beside a serif wordmark" width="464" height="75" loading="lazy" decoding="async"></div>
+            <div class="pp-brand__tile"><span>02</span><img src="../images/adaptiveshop/v3/brand-logo-02.webp" alt="Logo version 2: a barcode over the word AdaptiveShop" width="464" height="87" loading="lazy" decoding="async"></div>
+            <div class="pp-brand__tile"><span>03</span><img src="../images/adaptiveshop/v3/brand-logo-03.webp" alt="Logo version 3: a barcode over the word Adaptive, then Shop in pixel letters" width="464" height="91" loading="lazy" decoding="async"></div>
+            <div class="pp-brand__tile"><span>04</span><img src="../images/adaptiveshop/v3/brand-logo-04.webp" alt="Logo version 4: Adaptive in a brush script, Shop in pixel letters" width="464" height="96" loading="lazy" decoding="async"></div>
+            <div class="pp-brand__tile"><span>05</span><img src="../images/adaptiveshop/v3/brand-logo-05.webp" alt="Logo version 5: Adaptive in a serif, Shop in pixel letters" width="464" height="81" loading="lazy" decoding="async"></div>
+            <div class="pp-brand__tile pp-brand__tile--final"><span>06 Final</span><img src="../images/adaptiveshop/v3/brand-logo-06.webp" alt="The final logo: Alpha Lyrae mixed with pixel letters, with a barcode" width="464" height="88" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="pp-brand__specs" style="margin-top:32px">
+            <p>Alpha Lyrae
+Fontfabric for
+Vega Protocol, 2021</p>
+            <p>Sans with pixel
+alternates built in</p>
+            <p>SIL Open Font
+License, free to use</p>
+            <p>Used for
+The logo, with
+Departure Mono</p>
+          </div>
+        </div>
+        <div class="pp-brand__text pp-brand__text--after">
+          <p class="pp-label">The photos</p>
+          <p class="pp-body">The imagery is about the world around you adapting. It’s a little surreal, what we know and what we don’t coming together, with nature sprouting up all around us. Technology as something universal.</p>
+        </div>
+        <div class="pp-panel pp-brand__photos">
+          <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-01.jpg" alt="A row of sellers holding boxes of flowers against a wall" width="1024" height="388" loading="lazy" decoding="async">
+          <div class="pp-brand__pair">
+            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-02.jpg" alt="A seller packing orders at a table among flowers and shipping boxes" width="932" height="354" loading="lazy" decoding="async">
+            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-03.jpg" alt="A seller at a laptop beside stacked shipping boxes and dried flowers" width="932" height="354" loading="lazy" decoding="async">
+          </div>
+          <div class="pp-brand__pair">
+            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-04.jpg" alt="A seller on a sofa with a laptop, surrounded by flowers" width="932" height="354" loading="lazy" decoding="async">
+            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-05.jpg" alt="A hand holding a card over a laptop among flowers" width="932" height="354" loading="lazy" decoding="async">
+          </div>
         </div>
       </section>''',
 }
@@ -797,7 +928,7 @@ def build(slug, infos):
     for i, sec in enumerate(body):
         # The Paper mockup also has the code-added sections (e.g. Surface's "App icons");
         # EXTRA_SECTIONS renders them (with a phone-sized image), so skip Paper's copy.
-        if slug in EXTRA_SECTIONS and sec.text().startswith('App icons'):
+        if slug in EXTRA_SECTIONS and sec.text().startswith(('App icons', 'Branding')):
             continue
         is_head = find(sec, lambda n: is_text(n) and px(n.style.get('fontSize')) == 47) is not None
         if is_head:
