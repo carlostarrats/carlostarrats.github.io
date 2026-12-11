@@ -117,13 +117,31 @@
     requestAnimationFrame(function () { card.classList.add('is-in'); });
   }
 
+  // A tap also fires emulated mouse and focus events right before the click,
+  // which used to open the card and then let the click close it again. So
+  // hover only listens to a real mouse, and a tap simply toggles.
+  var lastPointer = 'mouse';
   document.querySelectorAll('[data-inspo]').forEach(function (el) {
-    el.addEventListener('mouseenter', function () { show(el); });
-    el.addEventListener('mouseleave', function () { timer = setTimeout(close, 120); });
-    el.addEventListener('focus', function () { show(el); });
-    el.addEventListener('blur', close);
-    el.addEventListener('click', function () { open && open.el === el ? close() : show(el); });
+    el.addEventListener('pointerdown', function (e) { lastPointer = e.pointerType; });
+    el.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(el); });
+    el.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') timer = setTimeout(close, 120); });
+    el.addEventListener('focus', function () { if (el.matches(':focus-visible')) show(el); });
+    el.addEventListener('blur', function () { if (lastPointer === 'mouse') close(); });
+    el.addEventListener('click', function () {
+      if (lastPointer === 'mouse') { show(el); lastPointer = 'mouse'; return; }
+      open && open.el === el ? close() : show(el);
+      lastPointer = 'mouse';
+    });
+  });
+  // Tapping anywhere else closes it.
+  document.addEventListener('pointerdown', function (e) {
+    if (open && !e.target.closest('[data-inspo]') && !open.card.contains(e.target)) close();
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-  window.addEventListener('resize', close);
+  // Phones fire resize when the address bar slides while scrolling; only a
+  // real width change should close the card.
+  var lastW = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth !== lastW) { lastW = window.innerWidth; close(); }
+  });
 })();
