@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261210-loca10'
+CSS_V = '20261210-as5'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -264,13 +264,14 @@ Departure Mono</p>
         <div class="pp-panel pp-brand__photos">
           <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-01.jpg" alt="A row of sellers holding boxes of flowers against a wall" width="1024" height="388" loading="lazy" decoding="async">
           <div class="pp-brand__pair">
-            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-02.jpg" alt="A seller packing orders at a table among flowers and shipping boxes" width="932" height="354" loading="lazy" decoding="async">
+            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-04.jpg" alt="A seller in a rust sweater lying on a sofa with a laptop, seen from above, beside flowers" width="932" height="354" loading="lazy" decoding="async">
             <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-03.jpg" alt="A seller at a laptop beside stacked shipping boxes and dried flowers" width="932" height="354" loading="lazy" decoding="async">
           </div>
           <div class="pp-brand__pair">
-            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-04.jpg" alt="A seller on a sofa with a laptop, surrounded by flowers" width="932" height="354" loading="lazy" decoding="async">
+            <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-02.jpg" alt="A seller reading at a desk with a laptop, surrounded by dried flowers" width="932" height="354" loading="lazy" decoding="async">
             <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-05.jpg" alt="A hand holding a card over a laptop among flowers" width="932" height="354" loading="lazy" decoding="async">
           </div>
+          <img class="pp-img" src="../images/adaptiveshop/v3/brand-photo-06.jpg" alt="People sitting on chairs in a field of orange and pink flowers against a sunlit wall" width="1024" height="388" loading="lazy" decoding="async">
         </div>
       </section>''',
 }

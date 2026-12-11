@@ -123,10 +123,11 @@ Alpha Lyrae on GitHub
 The imagery is about the world around you adapting. It’s a little surreal, what we know and what we don’t coming together, with nature sprouting up all around us. Technology as something universal.
 
 - Image: A row of sellers holding boxes of flowers against a wall
-- Image: A seller packing orders at a table among flowers and shipping boxes
+- Image: A seller in a rust sweater lying on a sofa with a laptop, seen from above, beside flowers
 - Image: A seller at a laptop beside stacked shipping boxes and dried flowers
-- Image: A seller on a sofa with a laptop, surrounded by flowers
+- Image: A seller reading at a desk with a laptop, surrounded by dried flowers
 - Image: A hand holding a card over a laptop among flowers
+- Image: People sitting on chairs in a field of orange and pink flowers against a sunlit wall
 
 
 ## DDS (DoD) — Modern product design in high-security government systems
