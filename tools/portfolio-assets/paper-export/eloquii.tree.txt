@@ -173,6 +173,7 @@ Frame "Project – Eloquii – Desktop" (16I-0) 1440×13620
         Rectangle "Eloquii metro station ad" (1JD-0) 464×309
   Frame "Part – catalogs" (1DB-0) 1032×2224
     Text "Catalogs" (1DC-0) 1032×30 "Catalogs"
+    Text "Link: www.youtube.com/watch?v=N5Vs-uTVdwU" (a2XP) 680×26 "Not the exact press these ran on, but this video shows how h"...
     Frame "Panel – catalog spreads" (1EJ-0) 1032×684
       Frame "Frame" (1EK-0) 952×282
         Rectangle "Swimsuit magazine spread" (1EL-0) 446×282

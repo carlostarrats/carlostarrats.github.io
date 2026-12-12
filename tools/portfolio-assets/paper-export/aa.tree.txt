@@ -136,8 +136,9 @@ Frame "Project – American Apparel – Desktop" (TJ-0) 1440×8112
       Rectangle "Pink blue poster woman" (13U-0) 194×273
       Rectangle "Yellow poster woman" (13W-0) 194×274
   Frame "Catalogs" (143-0) 1032×1814
-    Frame "Frame" (144-0) 1032×54
+    Frame "Frame" (144-0) 1032×96
       Text "Catalogs" (145-0) 1032×30 "Catalogs"
+      Text "Link: www.youtube.com/watch?v=N5Vs-uTVdwU" (a2XQ) 680×26 "Not the exact press these ran on, but this video shows how h"...
     Frame "Row 1" (15C-0) 1032×254
       Rectangle "Black and white portrait" (15D-0) 194×254
       Rectangle "Color paint swatches" (15E-0) 194×254

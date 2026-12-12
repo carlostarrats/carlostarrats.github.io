@@ -348,6 +348,9 @@
         <div id="1DC-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
           Catalogs
         </div>
+        <div id="a2XP" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
+          Not the exact press these ran on, but <span style={{ textDecoration: 'underline 1px', textUnderlinePosition: 'from-font' }}>this video</span> shows how huge these machines are.
+        </div>
         <div id="1EJ-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '24px', paddingBlock: '48px', paddingInline: '40px', width: '100%' }}>
           <div id="1EK-0" style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', width: '100%' }}>
             <div id="1EL-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3CRM7FFP6HZA1S8BBPQWGFJGMB.jpg)', backgroundPosition: '50%', backgroundSize: 'cover', borderRadius: '2px', boxSizing: 'border-box', flexShrink: '0', height: '282px', width: '446px' }} />

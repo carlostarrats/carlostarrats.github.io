@@ -182,9 +182,12 @@
         </div>
       </div>
       <div id="143-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '16px', paddingBottom: '140px', width: '100%' }}>
-        <div id="144-0" style={{ boxSizing: 'border-box', paddingBottom: '24px' }}>
+        <div id="144-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '16px', paddingBottom: '24px' }}>
           <div id="145-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
             Catalogs
+          </div>
+          <div id="a2XQ" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px', width: '680px' }}>
+            Not the exact press these ran on, but <span style={{ textDecoration: 'underline 1px', textUnderlinePosition: 'from-font' }}>this video</span> shows how huge these machines are.
           </div>
         </div>
         <div id="15C-0" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px', width: '100%' }}>

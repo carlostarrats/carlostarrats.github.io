@@ -104,6 +104,9 @@ body.pp {
 
 .pp a.pp-value { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .pp a.pp-value:hover { color: #767676 !important; } /* was #8E8E8E (3.28:1) */
+/* Inline text links in body copy (Paper layers named "Link: <url>"). */
+.pp a.pp-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pp a.pp-link:hover { color: #767676 !important; }
 
 .pp .pp-lede {
   margin: 0 !important;

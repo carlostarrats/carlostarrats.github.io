@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261210-as5'
+CSS_V = '20261211-link'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -444,6 +444,11 @@ def jsx_text(raw):
     return raw if raw.strip() else (' ' if raw else '')
 
 
+def link_html(url, inner):
+    href = url if url.startswith('http') else 'https://' + url
+    return '<a class="pp-link" href="%s" target="_blank" rel="noopener">%s</a>' % (html.escape(href), inner)
+
+
 def parse_tree(path):
     names, sizes = {}, {}
     if not os.path.exists(path):
@@ -653,7 +658,7 @@ class Builder:
             ind, cls, rel, html.escape(alt), round(w or iw), round(h or ih), load, ';'.join(css))
 
     # text ------------------------------------------------------------
-    def inline_html(self, node):
+    def inline_html(self, node, link=None):
         out = []
         for c in node.children:
             if isinstance(c, str):
@@ -663,7 +668,9 @@ class Builder:
             else:
                 inner = self.inline_html(c)
                 color = (c.style.get('color') or '').upper()
-                if color in ('#8B8B8B', '#8E8E8E'):
+                if link and 'underline' in (c.style.get('textDecoration') or ''):
+                    out.append(link_html(link, inner))
+                elif color in ('#8B8B8B', '#8E8E8E'):
                     out.append('<span class="pp-muted">%s</span>' % inner)
                 elif c.style:
                     out.append('<span style="%s">%s</span>' % (css_from(c.style, TEXT_PROPS), inner))
@@ -676,7 +683,13 @@ class Builder:
         fs, lh = px(st.get('fontSize')), px(st.get('lineHeight'))
         upper = st.get('textTransform') == 'uppercase'
         color = (st.get('color') or '').upper()
-        inner = self.inline_html(node)
+        # A text layer named "Link: <url>" links its underlined words (or, with
+        # none underlined, the whole line), the same convention as About.
+        name = self.names.get(node.id, '')
+        link = name[len('Link: '):].strip() if name.startswith('Link: ') else None
+        inner = self.inline_html(node, link)
+        if link and 'pp-link' not in inner:
+            inner = link_html(link, inner)
         css = self.width_css(node, parent_row)
         if st.get('textAlign'):
             css.append('text-align:%s' % st['textAlign'])
