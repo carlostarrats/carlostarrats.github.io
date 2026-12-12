@@ -503,17 +503,19 @@ body.pp {
   align-items: center;
   justify-content: center;
   aspect-ratio: 304 / 144;
-  background: #FFFFFF;
+  background: #F7F7F7;
   border-radius: 4px;
 }
-.pp .pp-brand__tile--final { box-shadow: #151515 0 0 0 1px; }
+/* The chosen logo is the one white tile; the others are tinted toward the panel gray. */
+.pp .pp-brand__tile--final { background: #FFFFFF; }
 .pp .pp-brand__tile span { position: absolute; left: 12px; top: 10px; font-size: 12px; line-height: 16px; color: #6D6D6D; }
 .pp .pp-brand__tile--final span { color: #151515; }
-.pp .pp-brand__tile img { width: 76%; height: auto; }
+.pp .pp-brand__tile img { width: 76%; height: auto; mix-blend-mode: multiply; }
 /* LoCA: site type in the panels instead of Geist Mono. */
 .pp .pp-brand__panel--site,
 .pp .pp-brand__panel--site * { font-family: 'TASA Orbiter', Arial, sans-serif !important; font-weight: 500 !important; }
 .pp .pp-brand__panel--site { padding: 40px; }
+.pp .pp-brand__panel--logos { padding: 40px; }
 .pp .pp-brand__logos--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .pp .pp-brand__tile--final span { color: #151515; }
 .pp .pp-brand__context { margin-top: 40px; }
@@ -548,9 +550,11 @@ body.pp {
   .pp .pp-brand__logos--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pp .pp-brand__context { margin-top: 24px; }
   .pp .pp-brand__inuse, .pp .pp-brand__col { gap: 8px; }
-  .pp .pp-brand__logos--four .pp-brand__tile { padding-top: 14px; }
-  .pp .pp-brand__logos--four .pp-brand__tile span { left: 8px; top: 6px; font-size: 10px; line-height: 12px; }
-  .pp .pp-brand__logos--four .pp-brand__tile img { max-width: 80%; transform: scale(0.88); }
+  .pp .pp-brand__panel--logos { padding: 16px; }
+  /* Small tiles: push the logo down so the corner label clears it. */
+  .pp .pp-brand__tile { padding-top: 14px; }
+  .pp .pp-brand__tile span { left: 8px; top: 6px; font-size: 10px; line-height: 12px; }
+  .pp .pp-brand__tile img { max-width: 80%; transform: scale(0.88); }
   .pp .pp-brand__photos { padding: 24px 16px; gap: 12px; }
   .pp .pp-brand__pair { gap: 12px; }
 }

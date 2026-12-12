@@ -25,7 +25,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
-CSS_V = '20261211-link'
+CSS_V = '20261211-tiles2'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -234,7 +234,7 @@ Body text and interface</p>
           <p class="pp-label">The logo</p>
           <p class="pp-body">The logo mixes Departure Mono with Alpha Lyrae, a font Fontfabric made for Vega Protocol. These are some of the versions I went through to get there.</p>
         </div>
-        <div class="pp-brand__panel" style="padding:40px">
+        <div class="pp-brand__panel pp-brand__panel--logos">
           <div class="pp-brand__logos">
             <div class="pp-brand__tile"><span>01</span><img src="../images/adaptiveshop/v3/brand-logo-01.webp" alt="Logo version 1: a palm and sun emblem beside a serif wordmark" width="464" height="75" loading="lazy" decoding="async"></div>
             <div class="pp-brand__tile"><span>02</span><img src="../images/adaptiveshop/v3/brand-logo-02.webp" alt="Logo version 2: a barcode over the word AdaptiveShop" width="464" height="87" loading="lazy" decoding="async"></div>
