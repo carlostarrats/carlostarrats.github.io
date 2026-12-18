@@ -11,7 +11,7 @@ import {easeInOut, easeOut, prog} from './shared';
 // Knits, Glow Essentials, Elan Studio (smooth scrolls) -> fade back to the dashboard (loop).
 // See docs/portfolio-asset-pipeline.md, "AdaptiveShop reel v3".
 
-const img = (n: string) => staticFile(`adaptiveshop/stills/${n}.png`);
+const img = (n: string) => staticFile(`adaptiveshop-hd/stills/${n}.png`);
 const o = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeInOut} as const;
 
 // Scenes: a page image, when it appears (crossfade length), and its scroll keyframes [frame, y].
