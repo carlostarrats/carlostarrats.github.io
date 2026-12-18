@@ -340,6 +340,10 @@ Decisions from review:
 - **DDS public projects cards.** The second "public work" image shows the ten public project cards from the archived DDS Our Work page (Counter-UAS, Desert Architect, Combee, Code.mil, Bastion, Move.mil, 82nd Airborne AmmoOps, Magic Manifest, Hack the Pentagon, DDS at DEF CON), each with its title, description and image, two per row in five row frames inside the gray panel (464×195 each). The cards are cropped from `dds-page/work_raw.png` (inside the card border, 992 wide) and padded with the card color to one height (416), saved in `dds-page/cards/`. Carlos rejected an earlier version that showed only the cards' images as small tiles: without the text there was no context. On phones each card stacks full width. The `project.css` rule that flows stacked `pp-row--many` rows as one grid stays for the American Apparel catalogs.
 - **Dates carry the year** ("since July 2026", "fall 2026"), so pages don't go stale.
 - **All reels are encoded at 1376 wide** (the compositions' own width) from the 2× masters, `-preset veryslow`: CRF 26 for UI reels (Control, Surface, Lineform, RankBee), 29 for LoCA (paintings), 32 for AdaptiveShop, Eloquii and American Apparel (about 1.05–1.2MB). At 1032 wide they were upscaled on the 1096px column and looked soft. Every reel still loads only when it nears the viewport. The `data-src` URLs carry `?v=20261204-hq` so browsers fetch the new files.
+- **Sharp reels (2026-12-18).** Re-encoding the finished reels bigger barely helped (Carlos: "looks almost exactly the same"): the softness comes from the stills inside them. Lineform's were 1680-wide JPGs for a window shown about 1,800 px wide on Retina, then zoomed. The fix is to recapture the app screens at full Retina detail and rebuild. **Lineform is done this way** (see "Lineform reel v4"); the other reels still use their 2026-12-04 files.
+  - Web files: `<name>-home-hd.av1.mp4` (SVT-AV1 `-preset 4 -crf 44 -g 240`) and `<name>-home-hd.mp4` (H.264 fallback, `-preset veryslow -tune animation -crf 30`), both `scale=2192:-2:flags=lanczos` from a `--scale=2 --crf=10` Remotion render. 2192 is the 1096px column at 2x.
+  - In `index.html` the video has `data-src-av1` plus `data-src`; the deferred-video script adds an AV1 `<source>` (`codecs="av01.0.12M.08"`) before the H.264 one, so browsers without AV1 (Safari before M3/A17 chips) skip to H.264. HEVC was tried and was no better than x264 veryslow at these sizes.
+  - The old `<name>-home.mp4` files stay as a backup: to go back, point `data-src` at them and remove `data-src-av1`.
 
 ### Installed 2026-12-03 (Carlos: "these are good... put this all on the homepage")
 - Each block is now one reel video with `class="deferred-video media media--round media--reel-<name>"`:
@@ -406,6 +410,14 @@ The reel has to carry the product idea, not a feature list. Most camera apps lea
 - `src/Surface.tsx`: 1376×722, 601 frames (20s). Each beat is a `Seg` (source, from, to, rate), and actions are placed by video time with `fr()`.
 - Checked with a 3fps contact sheet: each finger lands on its control, and the screen changes right after.
 - Web encode 221KB → `images/surface/surface-home.mp4`.
+
+### Lineform reel v4 (2026-12-18): same reel, full-detail stills
+- Same beats, timing and cursor as v3; only the stills changed, in `remotion/public/lineform-hd/` (2720×1680 PNG; v3's 1680 JPGs stay in `public/lineform/`).
+- App: the App Store Lineform 2.0 (it has the quote-bar and toolbar fixes; its AI was already connected). Demo notes now live in `tools/portfolio-assets/sources-v3/lineform-demo/Notes/` (gitignored, lasting; the old scratchpad copy was gone). `field-notes-original.md` there resets the note after the AI take.
+- Setup: Files sidebar, Lineform and Desktop groups collapsed, Notes added with Change (folder picker needs full-screen control and ⌘⇧G). Text settings for the take, restored afterwards: Original theme SF Pro 17pt, line height 1.52 (normally 14 / 1.15); Calm Atkinson 18pt, 1.53, block spacing 12 (normally 14 / 1.05 / 0). Slider ranges: size 12–48, line height 0.5–1.8, block 0–24.
+- Capture: `screencapture -x -o -l<window>` in a loop (~8/s) during one take under full-screen control, then picked frames: start 10, read 30, o1 39, o2/o3 40, panel 44, calm 60, c1 71, c2 72, closed 78, write 100, sel 140, drawer 175, p0–p5 220/223/227/231/234/235, typed 245, card 280, chip 310, applied 325, sent 370, sugg 405, accepted 440, readEnd 470.
+- Positions that moved in 2.0 (app points): Calm (1197,264), selection line x 402→862 at y 547, the selection toolbar's ✦ (668,496), AI input (1160,809), "warmer" (1129,811).
+- Output: AV1 710KB, H.264 708KB (live v3 was 510KB). Text is crisp at Retina size.
 
 ### Lineform reel v3 (current, 2026-12-03, approved and installed)
 **Why v3.** Carlos on the v2 recapture: it opened on the warm Paper theme ("it should be white") and the themes card was missing ("we need to see the themes card"). No typing needed: start on a finished note in Write, go to Read, open the themes card and switch theme, then the AI, ending in Read. He picked Calm over Paper for the switch.

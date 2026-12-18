@@ -130,7 +130,7 @@
       <!-- 4. Lineform: Remotion reel (walkthrough, no text) -->
       <a class="work work--lineform" href="projects/lineform.html">
         <div class="work__media">
-          <video class="deferred-video media media--round media--reel-lineform" loop muted playsinline aria-hidden="true" data-src="images/lineform/lineform-home.mp4?v=20261204-hq"></video>
+          <video class="deferred-video media media--round media--reel-lineform" loop muted playsinline aria-hidden="true" data-src="images/lineform/lineform-home-hd.mp4" data-src-av1="images/lineform/lineform-home-hd.av1.mp4"></video>
         </div>
         <div class="work__caption">
           <div class="work__copy">
@@ -256,6 +256,14 @@
       var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function start(video) {
         if (!video.querySelector('source')) {
+          // Reels offer a sharper, smaller AV1 file first; browsers that can't
+          // play it skip to the H.264 file.
+          if (video.dataset.srcAv1) {
+            var av1 = document.createElement('source');
+            av1.src = video.dataset.srcAv1;
+            av1.type = 'video/mp4; codecs="av01.0.12M.08"';
+            video.appendChild(av1);
+          }
           var source = document.createElement('source');
           source.src = video.dataset.src;
           source.type = 'video/mp4';

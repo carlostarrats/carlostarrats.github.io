@@ -15,7 +15,7 @@ const FIELD = '#F0F0F0';
 
 // Window: the app's own 1360 x 840 point frame, drawn 1120 wide.
 const WW = 1120;
-const WH = Math.round((WW * 1038) / 1680);
+const WH = Math.round((WW * 1680) / 2720);
 const WX = (W - WW) / 2;
 const WY = (H - WH) / 2;
 const K = WW / 1360; // app points -> composition px
@@ -49,8 +49,8 @@ shots.push(
   {at: 692, img: 'start', fade: 14}, // back to the start: seamless loop
 );
 
-// Selection drag: the line runs x 405 -> 867 at y 539 (app points, Calm theme).
-const SEL = {x0: 405, x1: 867, y: 539, from: 220, to: 238};
+// Selection drag: the line runs x 402 -> 862 at y 547 (app points, Calm theme).
+const SEL = {x0: 402, x1: 862, y: 547, from: 220, to: 238};
 const SEL_SHOT = 242;
 
 // Zooms: [start, end, scale, originX, originY] in app points; in over 20 frames, out over 20.
@@ -77,8 +77,8 @@ const keys: Array<[number, number, number]> = [
   [52, 812, 26],
   [78, 964, 26], // Aa: themes card
   [90, 964, 26],
-  [110, 1196, 273], // Calm
-  [126, 1196, 273],
+  [110, 1197, 264], // Calm
+  [126, 1197, 264],
   [156, 1325, 79], // close the card
   [168, 1325, 79],
   [188, 732, 26], // Write
@@ -87,12 +87,12 @@ const keys: Array<[number, number, number]> = [
   [SEL.from, SEL.x0, SEL.y],
   [SEL.to, SEL.x1, SEL.y], // drag to the end
   [244, SEL.x1, SEL.y],
-  [258, 498, 488], // AI button on the selection toolbar
-  [270, 498, 488],
-  [292, 1145, 811], // AI input
-  [338, 1145, 811],
-  [352, 1127, 811], // "warmer"
-  [380, 1127, 811],
+  [258, 668, 496], // AI button on the selection toolbar
+  [270, 668, 496],
+  [292, 1160, 809], // AI input
+  [338, 1160, 809],
+  [352, 1129, 811], // "warmer"
+  [380, 1129, 811],
   [398, 1255, 609], // chip: use "you" and "we"
   [412, 1255, 609],
   [426, 1097, 752], // Apply
@@ -128,7 +128,7 @@ const Cursor: React.FC<{x: number; y: number; down: boolean}> = ({x, y, down}) =
 
 const Still: React.FC<{img: string; opacity?: number; clip?: string}> = ({img, opacity = 1, clip}) => (
   <Img
-    src={staticFile(`lineform/${img}.jpg`)}
+    src={staticFile(`lineform-hd/${img}.png`)}
     style={{position: 'absolute', inset: 0, width: WW, height: WH, opacity, clipPath: clip}}
   />
 );
