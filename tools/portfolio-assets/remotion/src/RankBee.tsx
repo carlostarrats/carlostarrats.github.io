@@ -37,5 +37,5 @@ const clicks = [72, 151, 214, 276, 327, 406, 487];
 const zooms: Zoom[] = [[122, 226, 1.6, 1440, 470]];
 
 export const RankBeeReel: React.FC = () => (
-  <BrowserReel dir="rankbee" lens={LENS} url="rankbee.ai" keys={keys} clicks={clicks} zooms={zooms} />
+  <BrowserReel dir="rankbee-hd" lens={LENS} url="rankbee.ai" keys={keys} clicks={clicks} zooms={zooms} />
 );

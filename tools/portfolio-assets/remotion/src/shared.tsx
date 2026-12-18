@@ -43,6 +43,9 @@ export const Phone: React.FC<{
         background: '#0B0B0B',
         boxShadow: '0 40px 80px -30px rgba(0,0,0,0.45), inset 0 0 0 2px #2A2A2A',
         boxSizing: 'border-box',
+        // Own compositing layer: without it Chrome clips the blurred shadow's left side when the
+        // phone is transformed, leaving a hard vertical line on the gray field.
+        willChange: 'transform',
         ...style,
       }}
     >

@@ -90,19 +90,20 @@ const Grain: React.FC<{amount: number}> = ({amount}) => {
 };
 
 // ---- segments (video seconds; lag from log to on-screen response is 1.52-1.57s) ----
-const OPEN: Seg = {src: 'surface/slow.mp4', from: 1.6, to: 3.27, rate: 1};
-// light leak: overlay on, then the strongest Randomizer results (red, orange, green, pastel)
-const LA: Seg = {src: 'surface/leak.mp4', from: 2.15, to: 5.5, rate: 1.8};
-const LB: Seg = {src: 'surface/leak.mp4', from: 7.0, to: 8.6, rate: 1.8};
-const LC: Seg = {src: 'surface/leak.mp4', from: 12.8, to: 14.35, rate: 1.8};
-const LD: Seg = {src: 'surface/leak.mp4', from: 18.6, to: 20.2, rate: 1.8};
+const OPEN: Seg = {src: 'surface-hd/slow.mp4', from: 2.37, to: 4.04, rate: 1};
+// light leak: overlay on, then the strongest Randomizer results. The Randomizer is random,
+// so these were picked from the 2026-12-18 take: orange flare, green, red, pastel.
+const LA: Seg = {src: 'surface-hd/leak.mp4', from: 2.13, to: 5.48, rate: 1.8};
+const LB: Seg = {src: 'surface-hd/leak.mp4', from: 5.52, to: 7.12, rate: 1.8};
+const LC: Seg = {src: 'surface-hd/leak.mp4', from: 11.29, to: 12.84, rate: 1.8};
+const LD: Seg = {src: 'surface-hd/leak.mp4', from: 18.55, to: 20.15, rate: 1.8};
 // selective blur: blur on, drag both band edges; then tilt, radial, plane
-const BB: Seg = {src: 'surface/blur.mp4', from: 12.9, to: 17.9, rate: 1.8};
-const BM: Seg = {src: 'surface/blur.mp4', from: 20.3, to: 25.0, rate: 2.0};
+const BB: Seg = {src: 'surface-hd/blur.mp4', from: 12.9, to: 17.9, rate: 1.8};
+const BM: Seg = {src: 'surface-hd/blur.mp4', from: 20.3, to: 25.0, rate: 2.0};
 // slow shutter: arm it (real), press the shutter and smear the frame (drawn)
-const SL: Seg = {src: 'surface/slow.mp4', from: 4.85, to: 7.9, rate: 1.1};
+const SL: Seg = {src: 'surface-hd/slow.mp4', from: 5.62, to: 8.67, rate: 1.1};
 // editor: grain, then warmth
-const ED: Seg = {src: 'surface/editor.mp4', from: 2.75, to: 10.95, rate: 2.0};
+const ED: Seg = {src: 'surface-hd/editor.mp4', from: 2.75, to: 10.95, rate: 2.0};
 const CLOSE_LEN = 56;
 
 const order = [OPEN, LA, LB, LC, LD, BB, BM, SL, ED];
@@ -137,7 +138,7 @@ const LongExposure: React.FC = () => {
       {Array.from({length: n}).map((_, i) => (
         <Img
           key={i}
-          src={staticFile('surface/vf-top.png')}
+          src={staticFile('surface-hd/vf-top.png')}
           style={{
             position: 'absolute',
             left: 0,
@@ -159,7 +160,7 @@ const LongExposure: React.FC = () => {
 const EditedPhoto: React.FC<{grain: number; warmth: number}> = ({grain, warmth}) => (
   <div style={{position: 'absolute', left: 14 * P, top: 123 * P, width: 374 * P, height: 499 * P, overflow: 'hidden'}}>
     <Img
-      src={staticFile('surface/photo.png')}
+      src={staticFile('surface-hd/photo.png')}
       style={{width: '100%', height: '100%', display: 'block', filter: `sepia(${warmth * 0.32}) saturate(${1 + warmth * 0.18})`}}
     />
     <div style={{position: 'absolute', inset: 0, background: '#ff9a3c', mixBlendMode: 'soft-light', opacity: warmth * 0.5}} />
@@ -215,20 +216,20 @@ export const SurfaceReel: React.FC = () => {
         </Sequence>
         <Sequence from={tLA} durationInFrames={len(LA)}>
           <Clip seg={LA} />
-          <T seg={LA} v={2.52} x={68} y={730} />
+          <T seg={LA} v={2.50} x={68} y={730} />
           <T seg={LA} v={4.26} x={84} y={638} />
         </Sequence>
         <Sequence from={tLB} durationInFrames={len(LB)}>
           <Clip seg={LB} />
-          <T seg={LB} v={7.19} x={84} y={638} />
+          <T seg={LB} v={5.71} x={84} y={638} />
         </Sequence>
         <Sequence from={tLC} durationInFrames={len(LC)}>
           <Clip seg={LC} />
-          <T seg={LC} v={12.99} x={84} y={638} />
+          <T seg={LC} v={11.48} x={84} y={638} />
         </Sequence>
         <Sequence from={tLD} durationInFrames={len(LD)}>
           <Clip seg={LD} />
-          <T seg={LD} v={18.79} x={84} y={638} />
+          <T seg={LD} v={18.74} x={84} y={638} />
         </Sequence>
         <Sequence from={tBB} durationInFrames={len(BB)}>
           <Clip seg={BB} />
@@ -244,7 +245,7 @@ export const SurfaceReel: React.FC = () => {
         </Sequence>
         <Sequence from={tSL} durationInFrames={len(SL)}>
           <Clip seg={SL} />
-          <T seg={SL} v={5.19} x={230} y={811} />
+          <T seg={SL} v={5.96} x={230} y={811} />
           <Tap x={304 * P} y={719 * P} at={SHUTTER_AT} />
           <LongExposure />
         </Sequence>

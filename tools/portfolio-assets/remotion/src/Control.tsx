@@ -164,14 +164,14 @@ export const ControlReel: React.FC = () => {
 
       <Phone screenW={SW} style={{left: phoneX, top: (820 - 678) / 2, transform: `scale(${zoom})`}}>
         <Sequence from={0} durationInFrames={80}>
-          <Clip src="control/raw.mp4" from={4 * 30} />
+          <Clip src="control-hd/raw.mp4" from={4 * 30} />
         </Sequence>
         <Sequence from={80} durationInFrames={45}>
-          <Clip src="control/raw.mp4" from={14 * 30} />
+          <Clip src="control-hd/raw.mp4" from={14 * 30} />
           <Tap x={300 * S} y={1152 * S} at={32} />
         </Sequence>
         <Sequence from={125} durationInFrames={75}>
-          <Clip src="control/raw.mp4" from={24 * 30} />
+          <Clip src="control-hd/raw.mp4" from={24 * 30} />
           <Tap x={300 * S} y={1132 * S} at={60} />
         </Sequence>
         <Sequence from={200} durationInFrames={220}>
@@ -179,7 +179,7 @@ export const ControlReel: React.FC = () => {
         </Sequence>
         <Sequence from={330} durationInFrames={90}>
           <AbsoluteFill style={{transform: `translateY(${(1 - sheet) * 100}%)`}}>
-            <Clip src="control/download.mp4" from={6 * 30} />
+            <Clip src="control-hd/download.mp4" from={6 * 30} />
           </AbsoluteFill>
         </Sequence>
       </Phone>

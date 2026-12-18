@@ -10,7 +10,7 @@ import {easeInOut, easeOut, prog} from './shared';
 // AdaptiveShop and RankBee reels. See docs/portfolio-asset-pipeline.md, "LoCA reel".
 
 export const LOCA_FRAMES = 282;
-const img = (n: string) => staticFile(`loca/${n}.png`);
+const img = (n: string) => staticFile(`loca-hd/${n}.png`);
 
 // Home scroll (page px): hold, then ease from 0 to 1700, where the Featured artists row sits.
 const SCROLL_FROM = 24;
