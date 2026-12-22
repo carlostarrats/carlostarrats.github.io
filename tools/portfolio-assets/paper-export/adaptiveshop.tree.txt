@@ -49,13 +49,37 @@ Frame "Project – AdaptiveShop – Desktop" (8Q-0) 1440×5739
     Frame "Panel – Edit Shop" (AH-0) 1032×688
       Frame "Frame" (AJ-0) 1032×688
         Rectangle "Website customization" (AK-0) 896×560
+  Frame "Part – Setup story" (a385) 1032×1731
+    Frame "Part header" (a384) 1032×30
+      Frame "Frame" (a383) 504×30
+        Text "When a tester got lo…" (a382) 504×30 "When a tester got lost"
+    Frame "What happened" (a388) 680×128
+      Text "What happened" (a386) 680×14 "What happened"
+      Text "An early tester set …" (a387) 680×104 "An early tester set up a shop and got stuck on the last step"...
+    Frame "Panel – dashboard before and after" (a38G) 1032×405
+      Frame "Frame" (a38F) 1032×405
+        Frame "Before" (a38B) 466×246
+          Text "Before" (a389) 466×14 "Before"
+          Rectangle "Old dashboard, with the Stripe step looking like the finished ones above a test-mode notice" (a38A) 466×218
+        Frame "After" (a38E) 466×293
+          Text "After" (a38C) 466×14 "After"
+          Rectangle "New dashboard during setup: a Finish these to start selling list with Set up Stripe as the one step left" (a38D) 466×265
+    Frame "What I changed" (a38J) 680×154
+      Text "What I changed" (a38H) 680×14 "What I changed"
+      Text "The tester suggested…" (a38I) 680×130 "The tester suggested graying out everything else. I hid it i"...
+    Frame "Looking further" (a38M) 680×154
+      Text "Looking further" (a38K) 680×14 "Looking further"
+      Text "Then I looked for an…" (a38L) 680×130 "Then I looked for anywhere else someone could get stuck. Eve"...
+    Frame "Panel – how do you sell it" (a38P) 1032×520
+      Frame "Frame" (a38O) 1032×520
+        Rectangle "Product form asking How do you sell it?, with choices for one of a kind, multiple copies, sizes and different versions" (a38N) 896×392
   Frame "Part 2" (AM-0) 1032×1626
     Frame "Part header" (AN-0) 1032×30
       Frame "Frame" (AO-0) 504×30
         Text "Running the shop" (AQ-0) 504×30 "Running the shop"
     Frame "Panel – orders" (AZ-0) 1032×688
       Frame "Frame" (B1-0) 1032×688
-        Rectangle "Shop inventory management" (B2-0) 896×560
+        Rectangle "Orders page with totals and a list of paid orders" (B2-0) 896×560
     Frame "Panel – dashboard and inventory" (B4-0) 1032×688
       Frame "Frame" (B6-0) 1032×688
         Rectangle "Shop inventory page" (B8-0) 896×560

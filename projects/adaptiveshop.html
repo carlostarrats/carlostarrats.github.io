@@ -141,17 +141,53 @@
       <section class="pp-col" style="--gap:40px;--pb:140px;width:100%">
         <div class="pp-row" style="--gap:24px;width:100%">
           <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
+            <h2 class="pp-h2">When a tester got lost</h2>
+          </div>
+        </div>
+        <div class="pp-col" style="--gap:10px;width:100%;max-width:680px;--w:680px">
+          <p class="pp-label">What happened</p>
+          <p class="pp-body">An early tester set up a shop and got stuck on the last step, connecting Stripe so they could get paid. The step was there, but it looked like the steps already done, and right under it sat a notice about test mode and all the analytics. They scrolled down looking for Stripe and found charts instead.</p>
+        </div>
+        <div class="pp-col" style="--gap:14px;width:100%">
+          <div class="pp-row pp-panel" style="--gap:20px;--pt:56px;--pr:40px;--pb:56px;--pl:40px;align-items:flex-start;justify-content:center;width:100%">
+            <div class="pp-col" style="--gap:14px;flex:0 1 466px;min-width:0;--w:466px">
+              <p class="pp-label">Before</p>
+              <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-05.jpg" alt="Old dashboard, with the Stripe step looking like the finished ones above a test-mode notice" width="466" height="218" loading="lazy" decoding="async" style="width:100%;max-width:466px;--w:466px;aspect-ratio:466/218;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            </div>
+            <div class="pp-col" style="--gap:14px;flex:0 1 466px;min-width:0;--w:466px">
+              <p class="pp-label">After</p>
+              <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-06.jpg" alt="New dashboard during setup: a Finish these to start selling list with Set up Stripe as the one step left" width="466" height="265" loading="lazy" decoding="async" style="width:100%;max-width:466px;--w:466px;aspect-ratio:466/265;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            </div>
+          </div>
+        </div>
+        <div class="pp-col" style="--gap:10px;width:100%;max-width:680px;--w:680px">
+          <p class="pp-label">What I changed</p>
+          <p class="pp-body">The tester suggested graying out everything else. I hid it instead, because grayed-out charts are still clutter, and sellers need Inventory and Settings to finish. Until a shop is set up, the dashboard shows only what’s left to do, and the analytics come back once it’s done. My first version also moved things around the page, and I threw it out. A new layout would just be a new kind of confusing.</p>
+        </div>
+        <div class="pp-col" style="--gap:10px;width:100%;max-width:680px;--w:680px">
+          <p class="pp-label">Looking further</p>
+          <p class="pp-body">Then I looked for anywhere else someone could get stuck. Even with every step done, shoppers saw Coming Soon until the seller pressed Push live, and the checklist never mentioned it, so it became the last step. Adding a first product was hard too. The form opened with jargon about global settings and variants and asked for a stock code first, so I rebuilt it around one question: How do you sell it?</p>
+        </div>
+        <div class="pp-col" style="--gap:14px;width:100%">
+          <div class="pp-row pp-panel" style="--pt:64px;--pr:40px;--pb:64px;--pl:40px;align-items:center;justify-content:center;width:100%">
+            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-07.jpg" alt="Product form asking How do you sell it?, with choices for one of a kind, multiple copies, sizes and different versions" width="896" height="392" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/392;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+          </div>
+        </div>
+      </section>
+      <section class="pp-col" style="--gap:40px;--pb:140px;width:100%">
+        <div class="pp-row" style="--gap:24px;width:100%">
+          <div class="pp-col" style="--gap:10px;flex:0 1 504px;min-width:0;--w:504px">
             <h2 class="pp-h2">Running the shop</h2>
           </div>
         </div>
         <div class="pp-col" style="--gap:14px;width:100%">
           <div class="pp-row pp-panel" style="--pt:64px;--pr:40px;--pb:64px;--pl:40px;align-items:center;justify-content:center;width:100%">
-            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-05.jpg" alt="Shop inventory management" width="896" height="560" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/560;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-08.jpg" alt="Orders page with totals and a list of paid orders" width="896" height="560" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/560;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
           </div>
         </div>
         <div class="pp-col" style="--gap:14px;width:100%">
           <div class="pp-row pp-panel" style="--gap:20px;--pt:64px;--pr:40px;--pb:64px;--pl:40px;align-items:center;justify-content:center;width:100%">
-            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-06.jpg" alt="Shop inventory page" width="896" height="560" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/560;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-09.jpg" alt="Shop inventory page" width="896" height="560" loading="lazy" decoding="async" style="flex:0 1 896px;min-width:0;--w:896px;aspect-ratio:896/560;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
           </div>
         </div>
       </section>
@@ -163,8 +199,8 @@
         </div>
         <div class="pp-col" style="--gap:14px;width:100%">
           <div class="pp-row pp-panel" style="--gap:20px;--pt:56px;--pr:40px;--pb:56px;--pl:40px;align-items:center;justify-content:center;width:100%">
-            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-07.jpg" alt="Web page sections" width="466" height="291" loading="lazy" decoding="async" style="flex:0 1 466px;min-width:0;--w:466px;aspect-ratio:466/291;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
-            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-08.jpg" alt="Analytics dashboard" width="466" height="291" loading="lazy" decoding="async" style="flex:0 1 466px;min-width:0;--w:466px;aspect-ratio:466/291;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-10.jpg" alt="Web page sections" width="466" height="291" loading="lazy" decoding="async" style="flex:0 1 466px;min-width:0;--w:466px;aspect-ratio:466/291;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
+            <img class="pp-img pp-img--fill" src="../images/adaptiveshop/v3/adaptiveshop-11.jpg" alt="Analytics dashboard" width="466" height="291" loading="lazy" decoding="async" style="flex:0 1 466px;min-width:0;--w:466px;aspect-ratio:466/291;border-radius:4px;box-shadow:#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px">
           </div>
         </div>
       </section>

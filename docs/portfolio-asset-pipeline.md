@@ -229,6 +229,12 @@ ffmpeg -i raw-cfr.mp4 -filter_complex "[0:v]trim=0:8,setpts=(PTS-STARTPTS)/2[a];
 - Web encode: `scale=1032:-2`, CRF 33 (679KB).
 - **v2 (Carlos's feedback on v1):** keep Adaptive Link Performance; cut AI Data Analysis; don't linger on the own-shop homepage ("you show other examples"): show it, then the Edit Shop panel. Clips now (all 1.75x unless noted): inventory 9.8–14.5, dashboard 2.1–6, link performance 18.5–21.5 (1.5x), own shop 45–48, Edit Shop 57.7–63, Luna Knits, Glow Essentials, Élan Studio as before. 523 frames (17.4s), CRF 31, 674KB.
 
+### AdaptiveShop project-page stills and setup story (2026-12-21)
+- Every app picture on the AdaptiveShop page was retaken on 2026-12-21 from the local app (`npm run dev` in adaptive-shop, port 3000), signed in as Carlos in a headed agent-browser window at 1440×900, 2× scale. Before each shot: remove `nextjs-portal` (the dev "N" button) and replace any text node matching the email with "Account". On the Adaptive link page, also swap `http://localhost:3000` for `https://app.adaptiveshop.ai` in the link field, which shows the local address otherwise.
+- The header says "Status: Setup Required" because his account's Stripe wasn't connected at the time; it's accurate.
+- New section "When a tester got lost" (between "Simple to start" and "Running the shop"): before = the old dashboard (cropped from a screenshot in the feedback thread, names and emails cut out), after = the live setup dashboard on the same shop. Source facts: `~/Desktop/AdaptiveShop setup redesign - portfolio/Story and image guide.md`. Never name the tester or LoCA.
+- Paper: the page was built from the artboard "Project – AdaptiveShop – Desktop – setup story draft", placed under the original, which was kept unchanged. Re-export from the draft. Raw crops are local only in `images/adaptiveshop/sources/setup-redesign/`.
+
 ### AdaptiveShop reel v3 (stills, 2026-12-03)
 - `src/AdaptiveShop.tsx` no longer plays clips: it draws full-page stills in `public/adaptiveshop/stills/` and Remotion does every scroll (eased, one value per frame), so nothing stutters. The old `s1..s8.mp4` clips were removed. 540 frames (18s).
 - Stills come from the signed-in agent-browser session `adaptiveshop` (`--headed`, Carlos signs in himself), at a 1440×900 viewport, with the email-hiding MutationObserver running; body text and inputs were checked for the email on every page (0 found).

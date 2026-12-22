@@ -115,7 +115,61 @@
         </div>
         <div id="AH-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="AJ-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
-            <div id="AK-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/202ZS52S6VAVAKH3TAS6E37BJD.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+            <div id="AK-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/6ZZ90YRTXPBNW6ERN96G9XXHE0.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+          </div>
+        </div>
+      </div>
+      <div id="a385" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '140px', width: '100%' }}>
+        <div id="a384" style={{ boxSizing: 'border-box', display: 'flex', gap: '24px', width: '100%' }}>
+          <div id="a383" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', width: '504px' }}>
+            <div id="a382" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASA Orbiter", system-ui', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+              When a tester got lost
+            </div>
+          </div>
+        </div>
+        <div id="a388" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', width: '680px' }}>
+          <div id="a386" style={{ boxSizing: 'border-box', color: '#767676', fontFamily: '"TASA Orbiter", system-ui', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+            What happened
+          </div>
+          <div id="a387" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASA Orbiter", system-ui', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px' }}>
+            An early tester set up a shop and got stuck on the last step, connecting Stripe so they could get paid. The step was there, but it looked like the steps already done, and right under it sat a notice about test mode and all the analytics. They scrolled down looking for Stripe and found charts instead.
+          </div>
+        </div>
+        <div id="a38G" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+          <div id="a38F" style={{ alignItems: 'start', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
+            <div id="a38B" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', width: '466px' }}>
+              <div id="a389" style={{ boxSizing: 'border-box', color: '#6E6E6E', fontFamily: '"TASA Orbiter", system-ui', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+                Before
+              </div>
+              <div id="a38A" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/3DMRSTR8CA8X06BFGB0GCM5ZTR.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '218px', width: '466px' }} />
+            </div>
+            <div id="a38E" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', width: '466px' }}>
+              <div id="a38C" style={{ boxSizing: 'border-box', color: '#6E6E6E', fontFamily: '"TASA Orbiter", system-ui', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+                After
+              </div>
+              <div id="a38D" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5K61PN5FVWX4ZAQ2455BBH88AP.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '265px', width: '466px' }} />
+            </div>
+          </div>
+        </div>
+        <div id="a38J" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', width: '680px' }}>
+          <div id="a38H" style={{ boxSizing: 'border-box', color: '#767676', fontFamily: '"TASA Orbiter", system-ui', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+            What I changed
+          </div>
+          <div id="a38I" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASA Orbiter", system-ui', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px' }}>
+            The tester suggested graying out everything else. I hid it instead, because grayed-out charts are still clutter, and sellers need Inventory and Settings to finish. Until a shop is set up, the dashboard shows only what’s left to do, and the analytics come back once it’s done. My first version also moved things around the page, and I threw it out. A new layout would just be a new kind of confusing.
+          </div>
+        </div>
+        <div id="a38M" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', width: '680px' }}>
+          <div id="a38K" style={{ boxSizing: 'border-box', color: '#767676', fontFamily: '"TASA Orbiter", system-ui', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>
+            Looking further
+          </div>
+          <div id="a38L" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASA Orbiter", system-ui', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px' }}>
+            Then I looked for anywhere else someone could get stuck. Even with every step done, shoppers saw Coming Soon until the seller pressed Push live, and the checklist never mentioned it, so it became the last step. Adding a first product was hard too. The form opened with jargon about global settings and variants and asked for a stock code first, so I rebuilt it around one question: How do you sell it?
+          </div>
+        </div>
+        <div id="a38P" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
+          <div id="a38O" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
+            <div id="a38N" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5MBDVFAW3QJ90ZR0RYBPW3ZPK9.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '392px', width: '896px' }} />
           </div>
         </div>
       </div>
@@ -129,12 +183,12 @@
         </div>
         <div id="AZ-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="B1-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
-            <div id="B2-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/4XEABK9JEYPDG1B2JFSG0KC2TR.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+            <div id="B2-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/291BQZG38YEEE72WPQW0TJCEX4.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
           </div>
         </div>
         <div id="B4-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="B6-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', paddingBlock: '64px', paddingInline: '40px', width: '100%' }}>
-            <div id="B8-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5JSEE4TZK7Q14SNCT4PQ3CZG7H.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
+            <div id="B8-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/40A5B1EH65X8DXGTDEXYEFTRJK.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '560px', width: '896px' }} />
           </div>
         </div>
       </div>
@@ -148,8 +202,8 @@
         </div>
         <div id="BN-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '14px', width: '100%' }}>
           <div id="BP-0" style={{ alignItems: 'center', backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'center', paddingBlock: '56px', paddingInline: '40px', width: '100%' }}>
-            <div id="BQ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/1F03JRD4RMD5XBET3DSTXXRCC2.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '291px', width: '466px' }} />
-            <div id="BR-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/54FXQFJY03EBPRR9VP85G2QYQN.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '291px', width: '466px' }} />
+            <div id="BQ-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/55J2NQW08W0ZDCV61K0R4Y9KY2.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '291px', width: '466px' }} />
+            <div id="BR-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/5VA2WHWVY4QM11726HTRKSRDDT.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', borderRadius: '4px', boxShadow: '#00000014 0px 0px 0px 1px, #00000047 0px 30px 60px -24px', boxSizing: 'border-box', flexShrink: 0, height: '291px', width: '466px' }} />
           </div>
         </div>
       </div>

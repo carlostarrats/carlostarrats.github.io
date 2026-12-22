@@ -61,9 +61,27 @@ It’s live at adaptiveshop.ai, with plans from $7.99 a month.
 - Image: Elan Studio website
 - Image: Website customization
 
+### When a tester got lost
+
+**What happened**
+
+An early tester set up a shop and got stuck on the last step, connecting Stripe so they could get paid. The step was there, but it looked like the steps already done, and right under it sat a notice about test mode and all the analytics. They scrolled down looking for Stripe and found charts instead.
+
+- Image: Old dashboard, with the Stripe step looking like the finished ones above a test-mode notice
+- Image: New dashboard during setup: a Finish these to start selling list with Set up Stripe as the one step left
+**What i changed**
+
+The tester suggested graying out everything else. I hid it instead, because grayed-out charts are still clutter, and sellers need Inventory and Settings to finish. Until a shop is set up, the dashboard shows only what’s left to do, and the analytics come back once it’s done. My first version also moved things around the page, and I threw it out. A new layout would just be a new kind of confusing.
+
+**Looking further**
+
+Then I looked for anywhere else someone could get stuck. Even with every step done, shoppers saw Coming Soon until the seller pressed Push live, and the checklist never mentioned it, so it became the last step. Adding a first product was hard too. The form opened with jargon about global settings and variants and asked for a stock code first, so I rebuilt it around one question: How do you sell it?
+
+- Image: Product form asking How do you sell it?, with choices for one of a kind, multiple copies, sizes and different versions
+
 ### Running the shop
 
-- Image: Shop inventory management
+- Image: Orders page with totals and a list of paid orders
 - Image: Shop inventory page
 
 ### Adaptive links
