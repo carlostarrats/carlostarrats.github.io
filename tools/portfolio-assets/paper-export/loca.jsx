@@ -133,6 +133,21 @@
           </div>
         </div>
       </div>
+      <div id="a3CC" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '140px', width: '100%' }}>
+        <div id="a3C9" style={{ boxSizing: 'border-box', display: 'flex', width: '100%' }}>
+          <div id="a3C8" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASA Orbiter", system-ui', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
+            Show cards
+          </div>
+        </div>
+        <div id="a3CF" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', width: '680px' }}>
+          <div id="a3CE" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASA Orbiter", system-ui', fontSize: '18px', letterSpacing: '-0.02em', lineHeight: '26px' }}>
+            Each piece on the wall needs a card with its QR code, and artists print their own. I designed a first version for the old site, but it never went into production. In December 2026 we picked it back up and I reworked it quickly: shows got dates and a status, the cards got dotted lines to cut along, and each PDF is named after its show. It isn’t live yet.
+          </div>
+        </div>
+        <div id="a3DA" style={{ backgroundColor: '#F0F0F0', borderRadius: '6px', boxSizing: 'border-box', display: 'flex', justifyContent: 'center', padding: '40px', width: '100%' }}>
+          <div id="a3DC" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01M8YNKGD5PWWHSFDR8NMXY3C9/4J67M2Z5P59K9MNAC0CXQ1TH7B.png)', backgroundPosition: '50%', backgroundRepeat: 'no-repeat', backgroundSize: '100% 100%', boxSizing: 'border-box', flexShrink: '0', height: '612px', width: '952px' }} />
+        </div>
+      </div>
       <div id="MX-0" style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between', width: '100%' }}>
         <div id="MZ-0" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px' }}>
           <div id="N1-0" style={{ boxSizing: 'border-box', color: '#8E8E8E', fontFamily: '"TASAOrbiter-SemiBold", "TASA Orbiter", system-ui, sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '0.04em', lineHeight: '14px', textTransform: 'uppercase' }}>

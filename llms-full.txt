@@ -577,6 +577,12 @@ With so little money for engineering, what got built often wasn’t what we desi
 - Image: Artist page
 - Image: Artwork page
 
+### Show cards
+
+Each piece on the wall needs a card with its QR code, and artists print their own. I designed a first version for the old site, but it never went into production. In December 2026 we picked it back up and I reworked it quickly: shows got dates and a status, the cards got dotted lines to cut along, and each PDF is named after its show. It isn’t live yet.
+
+- Image: Artist show manager with the show cards preview
+
 ### Branding
 
 **The logo**

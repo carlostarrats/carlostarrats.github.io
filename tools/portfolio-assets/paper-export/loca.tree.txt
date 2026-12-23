@@ -56,6 +56,13 @@ Frame "Project – LoCA – Desktop" (MW-0) 1440×4568
     Frame "Panel – Edit Shop" (N3-0) 1032×688
       Frame "Frame" (N4-0) 1032×688
         Rectangle "Artwork page" (N5-0) 896×560
+  Frame "Part – show cards" (a3CC) 1032×1072
+    Frame "Part header" (a3C9) 1032×30
+      Text "Show cards" (a3C8) 124×30 "Show cards"
+    Frame "Text – show cards" (a3CF) 680×130
+      Text "Each piece on the wa…" (a3CE) 680×130 "Each piece on the wall needs a card with its QR code, and ar"...
+    Frame "Panel – the cards" (a3DA) 1032×692
+      Rectangle "Artist show manager with the show cards preview" (a3DC) 952×612
   Frame "Next project" (MX-0) 1032×54
     Frame "Frame" (MZ-0) 604×54
       Text "Next" (N1-0) 604×14 "Next"
