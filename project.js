@@ -266,3 +266,18 @@
     }, 500);
   });
 }());
+
+/* Present mode: loads present.css and present.js on project pages. */
+(function () {
+  if (!document.querySelector('.pp-main article')) return;
+  var base = (document.currentScript && document.currentScript.src) || '';
+  var root = base ? base.replace(/project\.js.*$/, '') : '../';
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = root + 'present.css?v=20261222';
+  document.head.appendChild(css);
+  var js = document.createElement('script');
+  js.src = root + 'present.js?v=20261222';
+  js.defer = true;
+  document.body.appendChild(js);
+}());

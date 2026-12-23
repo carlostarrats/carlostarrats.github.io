@@ -96,3 +96,10 @@ Projects in v1: DDS (Defense Digital Service, DoD product & service design, CUI/
 git show archive/v1:<filename>      # e.g. git show archive/v1:index.html
 git ls-tree --name-only archive/v1  # list all files in the archive
 ```
+
+## Present mode
+Project pages have a Present button in the top bar (or press P, or add `?present` to the URL). `present.js` reads the page at that moment and builds the slides, so editing a page in Paper and rebuilding updates its deck; there is no separate deck to maintain. `project.js` loads `present.js` and `present.css`.
+- What it picks, and why, is in the comment at the top of `present.js`. In short: title, hero picture with premise then reality, the story as headline-plus-detail points, each section's pictures with the paragraph that explains them, live product last. TL;DR, branding sections (`.pp-brand`), section-heading-only slides and paragraphs with links are left out.
+- Carlos's goal for it: a good live presentation, not a copy of the page. Judge changes by whether the deck tells the story well, not by the rules alone. AdaptiveShop is the deck he approved as the reference (2026-12-22).
+- Each line is the page's own words in its own order; it only leaves words out. When a slide misses the point, the fix is usually to put the point first in that paragraph on the page.
+- One project per deck. Full screen is opt-in (button or F).
