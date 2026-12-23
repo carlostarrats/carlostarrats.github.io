@@ -26,6 +26,9 @@ from PIL import Image
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://tarrats.xyz'
 CSS_V = '20261211-tiles2'
+# project.js (which loads Present mode) has its own version: bump it after
+# changing project.js, present.js or present.css, or browsers keep the old copy.
+JS_V = '20261223-present'
 
 # Homepage order (featured, then More work). Next links follow this loop.
 PAGES = [
@@ -1048,7 +1051,7 @@ def build(slug, infos):
                  '%s  <p class="pp-tldr__text">%s</p>\n'
                  '%s</div>\n') % (ind, ind, ind, esc(tldr), ind)
         body = body[:m.end()] + block + body[m.end():]
-    page += body + '\n' + FOOT.format(cssv=CSS_V)
+    page += body + '\n' + FOOT.format(cssv=CSS_V, jsv=JS_V)
     path = os.path.join(ROOT, 'projects', file_)
     hook = os.path.join(JSX_DIR, slug + '.after.py')
     if os.path.exists(hook):  # page-specific additions (e.g. the DDS video)
