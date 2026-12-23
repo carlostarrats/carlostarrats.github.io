@@ -24,6 +24,7 @@ Per-feature details (hero flicker, birds, About drawing, preloader, chat UI, ske
   - Images are downloaded from Paper, resized to 2× display width, and written to `images/<project>/v3/`.
   - Next links follow the homepage order (PAGES list in the script).
 - Shared styles and behavior: `project.css`, `project.js` (lightbox with prev/next and keys, inline video play/pause).
+- Present mode (the Present button on project pages) builds slides from the page itself; read `docs/present-mode.md` before changing `present.js` / `present.css`.
 - About and Contact load `page.css` after `styles.css`, which matches them to the homepage column (1096 max), hero h1, body type and footer.
 
 ## SEO & Accessibility

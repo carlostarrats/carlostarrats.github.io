@@ -4,19 +4,8 @@
    it is right now, so editing a page edits its deck. Nothing is written new:
    it only picks from what the page already says and shows.
 
-   How it picks, so the deck tells the story instead of reading the page:
-   - Opening: the project name, then the hero picture with the premise and
-     the reality, one at a time.
-   - The story: the first sentence of each "How it went" paragraph, revealed
-     one at a time. The TL;DR is left out; it repeats the story.
-   - Each later section: its pictures, each with the line that explains it
-     (the first sentence of the paragraph next to it). A section heading is
-     never a slide of its own; it labels the section's pictures. Pictures with
-     no line are extras, two at most per section.
-   - Branding sections (type, logos, brand photos) are left out: worth having
-     on the page, but not what a product design audience is there for.
-   - Last, the live product, if the page links one. One project per deck:
-     to present another, open its page.
+   What it picks and why, the text and layout rules, and how to test a
+   change: docs/present-mode.md. Read it before changing this file.
 
    Keys: → / Space next, ← back, G all slides, F full screen,
    L open the live product, T restart the timer, Esc close.
