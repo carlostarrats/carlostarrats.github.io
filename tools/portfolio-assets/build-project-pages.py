@@ -971,7 +971,7 @@ FOOT = '''    </article>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
     </button>
   </div>
-  <script src="../project.js?v={cssv}" defer></script>
+  <script src="../project.js?v={jsv}" defer></script>
   <script src="../chat-modal.js?v=20261223-project" defer></script>
 </body>
 </html>
