@@ -210,6 +210,15 @@ html.ask-open { overflow: hidden; }
   font-weight: 400;
 }
 
+/* Project greetings ("Ask me about RankBee.") stay on one line: the phone's
+   width follows the window's height, so the type shrinks a little when it's
+   narrow. 10cqi fits the longest greeting with room to spare. */
+.ask-welcome { container-type: inline-size; }
+.ask-welcome__title--project {
+  font-size: min(30px, 10cqi);
+  white-space: nowrap;
+}
+
 .ask-welcome__hint {
   margin: 0 0 14px;
   color: #A3A3A3;

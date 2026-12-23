@@ -76,7 +76,7 @@
               The reality
             </div>
             <div id="9O-0" style={{ boxSizing: 'border-box', color: '#151515', fontFamily: '"TASAOrbiter-Regular", "TASA Orbiter", system-ui, sans-serif', fontSize: '25px', letterSpacing: '-0.05em', lineHeight: '30px' }}>
-              About six months, on and off, one person, and an MVP I’m still refining.
+              More than a year, one person, and an MVP I’m still building out.
             </div>
           </div>
         </div>

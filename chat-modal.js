@@ -9,7 +9,7 @@
 
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = asset('chat-modal.css?v=20261209-contrast');
+  css.href = asset('chat-modal.css?v=20261222-project');
   document.head.appendChild(css);
 
   var PROXY_URL = 'https://carlos-chat-proxy.vercel.app/api/chat';
@@ -29,12 +29,77 @@
       document.documentElement.style.setProperty('--ask-color', COLORS[colorIndex]);
     }, 10000);
   }
-  var STARTERS = [
+  var GENERAL_STARTERS = [
     'Tell me about your time at DDS',
     'What’s your design philosophy?',
     'How do you use AI in your work?',
     'What makes a great designer?'
   ];
+
+  /* On a project page the chat opens on that project: a one-line greeting
+     naming it (a short name where the full one would wrap), three questions about it, then one general question so it's
+     never a dead end. Keyed by the page's file name in projects/. */
+  var PROJECTS = {
+    'adaptiveshop': { title: 'Ask me about the shop.', starters: [
+      'Why start with the storefront?',
+      'What did the stuck tester change?',
+      'What’s next for it?'] },
+    'dds': { title: 'Ask me about DDS.', starters: [
+      'What was discovery on bases like?',
+      'How is government different?',
+      'What did DDS teach you?'] },
+    'eloquii': { title: 'Ask me about Eloquii.', starters: [
+      'Why wasn’t the hardest sale a dress?',
+      'How did you win over the new CTO?',
+      'Why replace the checkout?'] },
+    'control': { title: 'Ask me about Control.', starters: [
+      'Why run AI entirely on the phone?',
+      'What did you have to cut?',
+      'What would you change now?'] },
+    'surface-camera': { title: 'Ask me about Surface.', starters: [
+      'Why build a film camera?',
+      'How did you rebuild the film looks?',
+      'How is it different from a filter app?'] },
+    'lineform': { title: 'Ask me about Lineform.', starters: [
+      'Why build your own Markdown app?',
+      'How did dyslexic readers shape it?',
+      'Why borrow from Apple Books?'] },
+    'rankbee': { title: 'Ask me about RankBee.', starters: [
+      'What makes the data hard to design?',
+      'How do you advise without user data?',
+      'How has AI changed the work?'] },
+    'loca': { title: 'Ask me about LoCA.', starters: [
+      'How does buying off the wall work?',
+      'How do you design for a tiny budget?',
+      'Where does the logo come from?'] },
+    'frank': { title: 'Ask me about Frank.', starters: [
+      'Why did you build Frank?',
+      'Why keep everything local?',
+      'What would you cut now?'] },
+    'kikoff': { title: 'Ask me about Kikoff.', starters: [
+      'Why were people dropping off?',
+      'How did the weekly testing work?',
+      'Why was it paused?'] },
+    'american-apparel': { title: 'Ask me about AA.', starters: [
+      'What was the in-house team like?',
+      'What did American Apparel teach you?',
+      'What kind of work did you make?'] }
+  };
+  var slugMatch = location.pathname.match(/\/projects\/([a-z0-9-]+?)(?:\.html)?\/?$/);
+  var project = slugMatch && PROJECTS[slugMatch[1]];
+  var STARTERS = project
+    ? project.starters.concat('What’s your design philosophy?')
+    : GENERAL_STARTERS;
+
+  /* The page's own text goes with each question on a project page, so the
+     answers can go as deep as the page does. The chat server caps it at 10,000
+     characters. */
+  function pageText() {
+    if (!project) return '';
+    var main = document.querySelector('main');
+    if (!main) return '';
+    return main.innerText.replace(/\n{3,}/g, '\n\n').trim().slice(0, 9500);
+  }
 
   var trigger = document.createElement('button');
   trigger.type = 'button';
@@ -91,7 +156,14 @@
     messagesEl.innerHTML = '';
     var welcome = document.createElement('div');
     welcome.className = 'ask-welcome';
-    welcome.innerHTML = '<p class="ask-welcome__title">Hey, ask away.</p><p class="ask-welcome__hint">Ask me anything or try one of these:</p>';
+    var title = document.createElement('p');
+    title.className = project ? 'ask-welcome__title ask-welcome__title--project' : 'ask-welcome__title';
+    title.textContent = project ? project.title : 'Hey, ask away.';
+    var hint = document.createElement('p');
+    hint.className = 'ask-welcome__hint';
+    hint.textContent = project ? 'Anything about it, or try one of these:' : 'Ask me anything or try one of these:';
+    welcome.appendChild(title);
+    welcome.appendChild(hint);
     var list = document.createElement('div');
     list.className = 'ask-starters';
     STARTERS.forEach(function (text) {
@@ -176,7 +248,7 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       credentials: 'omit',
-      body: JSON.stringify({ messages: messages })
+      body: JSON.stringify(project ? { messages: messages, pageContext: pageText() } : { messages: messages })
     })
       .then(function (res) {
         if (!res.ok) throw new Error(res.status === 429 ? 'Slow down a bit, try again in a minute.' : 'Something went wrong. Try again.');

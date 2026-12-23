@@ -44,7 +44,7 @@ A store builder with what a small seller needs already built in, no plugins, fro
 
 **The premise:** A shop anyone can start without plugins or add-ons, with what a small seller needs already built in, for far less than the big platforms.
 
-**The reality:** About six months, on and off, one person, and an MVP I’m still refining.
+**The reality:** More than a year, one person, and an MVP I’m still building out.
 
 **How it went**
 
