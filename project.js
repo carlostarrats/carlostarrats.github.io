@@ -274,10 +274,10 @@
   var root = base ? base.replace(/project\.js.*$/, '') : '../';
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = root + 'present.css?v=20261222';
+  css.href = root + 'present.css?v=20261223';
   document.head.appendChild(css);
   var js = document.createElement('script');
-  js.src = root + 'present.js?v=20261222';
+  js.src = root + 'present.js?v=20261223';
   js.defer = true;
   document.body.appendChild(js);
 }());

@@ -46,7 +46,7 @@
       'What’s next for it?'] },
     'dds': { title: 'Ask me about DDS.', starters: [
       'What was discovery on bases like?',
-      'How is government different?',
+      'What’s it like designing in government?',
       'What did DDS teach you?'] },
     'eloquii': { title: 'Ask me about Eloquii.', starters: [
       'Why wasn’t the hardest sale a dress?',

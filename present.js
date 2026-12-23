@@ -338,7 +338,12 @@
     var cs = getComputedStyle(s);
     var availW = s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
     var fullH = s.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-    var w = CLONE_WIDTH;
+    // On a phone the picture is shown at the phone's width, unscaled: the page's
+    // own phone layout already applies (the viewport is the phone), and
+    // shrinking a 1032px panel to fit would make it unreadable.
+    var narrow = availW < 700;
+    var w = narrow ? availW : CLONE_WIDTH;
+    slide.wrap.style.width = w + 'px';
     var h = slide.wrap.scrollHeight || 1;
 
     function fitTo(textW) {
@@ -348,6 +353,7 @@
         textH = slide.textBlock.offsetHeight + 32;
       }
       var availH = fullH - textH;
+      if (narrow) return { scale: 1, tall: h > availH };
       var byWidth = Math.min(availW / w, 1.5);
       var scale = Math.min(byWidth, availH / h);
       var tall = h * byWidth > availH * 1.6;
@@ -358,7 +364,7 @@
     // Line the text up with the picture's left edge: size the picture, then
     // set the text to the picture's width, then size the picture again.
     var r = fitTo(Math.min(availW, 920));
-    r = fitTo(Math.max(Math.min(availW, 560), Math.round(w * r.scale)));
+    if (!narrow) r = fitTo(Math.max(Math.min(availW, 560), Math.round(w * r.scale)));
 
     if (r.tall) {
       s.classList.add('pp-slide--tall');

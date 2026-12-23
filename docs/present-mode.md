@@ -58,6 +58,13 @@ History of the text amount, so it isn't repeated: the first version put whole fi
 - The deck sits above the top bar (z-index 100000; the top bar is 9999).
 - Type and colors come from the project page styles, not from Paper: headline lines clamp 22–30px on pictures and 28–44px on text slides, detail 16–20px in #767676, labels 12px uppercase. They were never set in Paper; if Carlos wants exact values, design a slide in Paper and take them from there.
 
+## Phones
+
+Presenting is for a laptop or shared screen. On phones (600px and under) the top bar has no Present button: with it, "Carlos Tarrats" and "Ask my AI" wrapped onto two lines. A deck opened with `?present` on a phone still works:
+- Text slides scroll and sit at the top when they run long. Centering them cut off both the top and the bottom.
+- Pictures show at the phone's width, unscaled, in the page's own phone layout. A 1032px panel shrunk to fit a phone was unreadable.
+- The bar drops Full screen (iPhones don't support it) and doesn't wrap.
+
 ## Controls
 
 → / Space / click right two-thirds: next step or slide. ← / click left third: back (lands on the previous slide fully revealed). G: all slides grid. F or the bar button: full screen (opt-in; Carlos didn't want it forced). L: open the live product in a new tab from any slide; the deck stays where it was. T or click the timer: restart. Esc: close the grid, then the deck.
@@ -68,6 +75,7 @@ The timer counts time on the project and shows a small orange dot after 5 minute
 
 - Run the preview server (`.claude/launch.json` "portfolio", port 8765) and open `http://localhost:8765/projects/adaptiveshop.html?present`. Check at 1440×900 and a smaller window like 1280×760.
 - `window.ppPresent.read(doc, url)` returns a page's deck without opening it. Fetch each `projects/*.html`, parse it with `DOMParser`, and print the slides with their lines and details to read every deck as text. That's how the decks were reviewed; read them as a talk, against the full page text.
+- Also check at phone size (375×812). An iframe per page at that size, stepping through with ArrowRight key events, can check that no slide is cut off at the top, too wide, or overflowing without scroll.
 - Done when: every project page builds a deck without console errors, no slide's text crowds the top, each picture's line explains that picture, and the AdaptiveShop deck still matches the approved one (title, hero premise/reality, story, Simple to start, tester before/after, Looking further, Running the shop, Adaptive links, See it live).
 
 ## Open questions
